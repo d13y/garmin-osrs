@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <!--Sun-->
+    <bitmap id="eclipseSolar" filename="eclipse-solar.png" />
+    <bitmap id="eclipseLunar" filename="eclipse-lunar.png" />
+    <bitmap id="sunrise" filename="sunrise.png" />
+    <bitmap id="sunset" filename="sunset.png" />
+    <!--Personal-->
+    <bitmap id="birthday" filename="birthday.png" />
+    <bitmap id="anniversaryCalendar" filename="anniversary-calendar.png" />
+    <bitmap id="anniversaryRings" filename="anniversary-rings.png" />
+</drawables>

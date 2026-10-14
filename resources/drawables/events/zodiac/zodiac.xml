@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap id="zodiacAquarius" filename="zodiac-aquarius.png" />
+    <bitmap id="zodiacPisces" filename="zodiac-pisces.png" />
+    <bitmap id="zodiacAries" filename="zodiac-aries.png" />
+    <bitmap id="zodiacTaurus" filename="zodiac-taurus.png" />
+    <bitmap id="zodiacGemini" filename="zodiac-gemini.png" />
+    <bitmap id="zodiacCancer" filename="zodiac-cancer.png" />
+    <bitmap id="zodiacLeo" filename="zodiac-leo.png" />
+    <bitmap id="zodiacVirgo" filename="zodiac-virgo.png" />
+    <bitmap id="zodiacLibra" filename="zodiac-libra.png" />
+    <bitmap id="zodiacScorpio" filename="zodiac-scorpio.png" />
+    <bitmap id="zodiacSagittarius" filename="zodiac-sagittarius.png" />
+    <bitmap id="zodiacCapricorn" filename="zodiac-capricorn.png" />
+</drawables>

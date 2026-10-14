@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <!--Weather Units-->
+    <bitmap id="uv" filename="uv.png" />
+    <bitmap id="air" filename="air.png" />
+    <bitmap id="humid" filename="humid.png" />
+    <bitmap id="wind" filename="wind.png" />
+    <!--Weather Conditions-->
+    <bitmap id="cloud" filename="cloud.png" />
+    <bitmap id="cloudDark" filename="cloud-dark.png" />
+    <bitmap id="dust" filename="dust.png" />
+    <bitmap id="fog" filename="fog.png" />
+    <bitmap id="gust" filename="gust.png" />
+    <bitmap id="hail" filename="hail.png" />
+    <bitmap id="hurricane" filename="hurricane.png" />
+    <bitmap id="ice" filename="ice.png" />
+    <bitmap id="moon" filename="moon.png" />
+    <bitmap id="rain" filename="rain.png" />
+    <bitmap id="rainHeavy" filename="rain-heavy.png" />
+    <bitmap id="rainLight" filename="rain-light.png" />
+    <bitmap id="sandstorm" filename="sandstorm.png" />
+    <bitmap id="sleet" filename="sleet.png" />
+    <bitmap id="smoke" filename="smoke.png" />
+    <bitmap id="snow" filename="snow.png" />
+    <bitmap id="snowHeavy" filename="snow-heavy.png" />
+    <bitmap id="sun" filename="sun.png" />
+    <bitmap id="thunder" filename="thunder.png" />
+    <bitmap id="tornado" filename="tornado.png" />
+    <bitmap id="volcano" filename="volcano.png" />
+</drawables>

@@ -1,0 +1,1614 @@
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [power100,9,27,35]; @symbol_type<0> = [ResourceId,9,39,49]; ]
+        var power100 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 10; @position = 27; initialized = true; @symbol_vardef = [power75,10,27,34]; @symbol_type<0> = [ResourceId,10,38,48]; ]
+        var power75 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 11; @position = 27; initialized = true; @symbol_vardef = [power50,11,27,34]; @symbol_type<0> = [ResourceId,11,38,48]; ]
+        var power50 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 12; @position = 27; initialized = true; @symbol_vardef = [power25,12,27,34]; @symbol_type<0> = [ResourceId,12,38,48]; ]
+        var power25 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [power0,13,27,33]; @symbol_type<0> = [ResourceId,13,37,47]; ]
+        var power0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [powerUp,14,27,34]; @symbol_type<0> = [ResourceId,14,38,48]; ]
+        var powerUp as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; @symbol_vardef = [eclipseSolar,15,27,39]; @symbol_type<0> = [ResourceId,15,43,53]; ]
+        var eclipseSolar as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 16; @position = 27; initialized = true; @symbol_vardef = [eclipseLunar,16,27,39]; @symbol_type<0> = [ResourceId,16,43,53]; ]
+        var eclipseLunar as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 17; @position = 27; initialized = true; @symbol_vardef = [sunrise,17,27,34]; @symbol_type<0> = [ResourceId,17,38,48]; ]
+        var sunrise as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 18; @position = 27; initialized = true; @symbol_vardef = [sunset,18,27,33]; @symbol_type<0> = [ResourceId,18,37,47]; ]
+        var sunset as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 19; @position = 27; initialized = true; @symbol_vardef = [birthday,19,27,35]; @symbol_type<0> = [ResourceId,19,39,49]; ]
+        var birthday as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 20; @position = 27; initialized = true; @symbol_vardef = [anniversaryCalendar,20,27,46]; @symbol_type<0> = [ResourceId,20,50,60]; ]
+        var anniversaryCalendar as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 21; @position = 27; initialized = true; @symbol_vardef = [anniversaryRings,21,27,43]; @symbol_type<0> = [ResourceId,21,47,57]; ]
+        var anniversaryRings as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 22; @position = 27; initialized = true; @symbol_vardef = [moonNew,22,27,34]; @symbol_type<0> = [ResourceId,22,38,48]; ]
+        var moonNew as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 23; @position = 27; initialized = true; @symbol_vardef = [moonWaxingCrescent,23,27,45]; @symbol_type<0> = [ResourceId,23,49,59]; ]
+        var moonWaxingCrescent as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 24; @position = 27; initialized = true; @symbol_vardef = [moonQuarterFirst,24,27,43]; @symbol_type<0> = [ResourceId,24,47,57]; ]
+        var moonQuarterFirst as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 25; @position = 27; initialized = true; @symbol_vardef = [moonWaxingGibbous,25,27,44]; @symbol_type<0> = [ResourceId,25,48,58]; ]
+        var moonWaxingGibbous as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 26; @position = 27; initialized = true; @symbol_vardef = [moonFull,26,27,35]; @symbol_type<0> = [ResourceId,26,39,49]; ]
+        var moonFull as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 27; @position = 27; initialized = true; @symbol_vardef = [moonWaningGibbous,27,27,44]; @symbol_type<0> = [ResourceId,27,48,58]; ]
+        var moonWaningGibbous as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 28; @position = 27; initialized = true; @symbol_vardef = [moonQuarterLast,28,27,42]; @symbol_type<0> = [ResourceId,28,46,56]; ]
+        var moonQuarterLast as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 29; @position = 27; initialized = true; @symbol_vardef = [moonWaningCrescent,29,27,45]; @symbol_type<0> = [ResourceId,29,49,59]; ]
+        var moonWaningCrescent as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 30; @position = 27; initialized = true; @symbol_vardef = [zodiacAquarius,30,27,41]; @symbol_type<0> = [ResourceId,30,45,55]; ]
+        var zodiacAquarius as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 31; @position = 27; initialized = true; @symbol_vardef = [zodiacPisces,31,27,39]; @symbol_type<0> = [ResourceId,31,43,53]; ]
+        var zodiacPisces as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 32; @position = 27; initialized = true; @symbol_vardef = [zodiacAries,32,27,38]; @symbol_type<0> = [ResourceId,32,42,52]; ]
+        var zodiacAries as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 33; @position = 27; initialized = true; @symbol_vardef = [zodiacTaurus,33,27,39]; @symbol_type<0> = [ResourceId,33,43,53]; ]
+        var zodiacTaurus as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 34; @position = 27; initialized = true; @symbol_vardef = [zodiacGemini,34,27,39]; @symbol_type<0> = [ResourceId,34,43,53]; ]
+        var zodiacGemini as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 35; @position = 27; initialized = true; @symbol_vardef = [zodiacCancer,35,27,39]; @symbol_type<0> = [ResourceId,35,43,53]; ]
+        var zodiacCancer as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 36; @position = 27; initialized = true; @symbol_vardef = [zodiacLeo,36,27,36]; @symbol_type<0> = [ResourceId,36,40,50]; ]
+        var zodiacLeo as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 37; @position = 27; initialized = true; @symbol_vardef = [zodiacVirgo,37,27,38]; @symbol_type<0> = [ResourceId,37,42,52]; ]
+        var zodiacVirgo as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 38; @position = 27; initialized = true; @symbol_vardef = [zodiacLibra,38,27,38]; @symbol_type<0> = [ResourceId,38,42,52]; ]
+        var zodiacLibra as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 39; @position = 27; initialized = true; @symbol_vardef = [zodiacScorpio,39,27,40]; @symbol_type<0> = [ResourceId,39,44,54]; ]
+        var zodiacScorpio as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 40; @position = 27; initialized = true; @symbol_vardef = [zodiacSagittarius,40,27,44]; @symbol_type<0> = [ResourceId,40,48,58]; ]
+        var zodiacSagittarius as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 41; @position = 27; initialized = true; @symbol_vardef = [zodiacCapricorn,41,27,42]; @symbol_type<0> = [ResourceId,41,46,56]; ]
+        var zodiacCapricorn as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 42; @position = 27; initialized = true; @symbol_vardef = [miniMap,42,27,34]; @symbol_type<0> = [ResourceId,42,38,48]; ]
+        var miniMap as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 43; @position = 27; initialized = true; @symbol_vardef = [imageMap,43,27,35]; @symbol_type<0> = [ResourceId,43,39,49]; ]
+        var imageMap as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 44; @position = 27; initialized = true; @symbol_vardef = [compassOrb,44,27,37]; @symbol_type<0> = [ResourceId,44,41,51]; ]
+        var compassOrb as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 45; @position = 27; initialized = true; @symbol_vardef = [compassNeedle,45,27,40]; @symbol_type<0> = [ResourceId,45,44,54]; ]
+        var compassNeedle as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 46; @position = 27; initialized = true; @symbol_vardef = [notify,46,27,33]; @symbol_type<0> = [ResourceId,46,37,47]; ]
+        var notify as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 47; @position = 27; initialized = true; @symbol_vardef = [mapOrb,47,27,33]; @symbol_type<0> = [ResourceId,47,37,47]; ]
+        var mapOrb as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 48; @position = 27; initialized = true; @symbol_vardef = [metricOrb,48,27,36]; @symbol_type<0> = [ResourceId,48,40,50]; ]
+        var metricOrb as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 49; @position = 27; initialized = true; @symbol_vardef = [heart0,49,27,33]; @symbol_type<0> = [ResourceId,49,37,47]; ]
+        var heart0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 50; @position = 27; initialized = true; @symbol_vardef = [heart1,50,27,33]; @symbol_type<0> = [ResourceId,50,37,47]; ]
+        var heart1 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 51; @position = 27; initialized = true; @symbol_vardef = [steps0,51,27,33]; @symbol_type<0> = [ResourceId,51,37,47]; ]
+        var steps0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 52; @position = 27; initialized = true; @symbol_vardef = [steps1,52,27,33]; @symbol_type<0> = [ResourceId,52,37,47]; ]
+        var steps1 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 53; @position = 27; initialized = true; @symbol_vardef = [body0,53,27,32]; @symbol_type<0> = [ResourceId,53,36,46]; ]
+        var body0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 54; @position = 27; initialized = true; @symbol_vardef = [body1,54,27,32]; @symbol_type<0> = [ResourceId,54,36,46]; ]
+        var body1 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 55; @position = 27; initialized = true; @symbol_vardef = [energy0,55,27,34]; @symbol_type<0> = [ResourceId,55,38,48]; ]
+        var energy0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 56; @position = 27; initialized = true; @symbol_vardef = [energy1,56,27,34]; @symbol_type<0> = [ResourceId,56,38,48]; ]
+        var energy1 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 57; @position = 27; initialized = true; @symbol_vardef = [stress0,57,27,34]; @symbol_type<0> = [ResourceId,57,38,48]; ]
+        var stress0 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 58; @position = 27; initialized = true; @symbol_vardef = [stress1,58,27,34]; @symbol_type<0> = [ResourceId,58,38,48]; ]
+        var stress1 as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 59; @position = 27; initialized = true; @symbol_vardef = [uv,59,27,29]; @symbol_type<0> = [ResourceId,59,33,43]; ]
+        var uv as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 60; @position = 27; initialized = true; @symbol_vardef = [air,60,27,30]; @symbol_type<0> = [ResourceId,60,34,44]; ]
+        var air as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 61; @position = 27; initialized = true; @symbol_vardef = [humid,61,27,32]; @symbol_type<0> = [ResourceId,61,36,46]; ]
+        var humid as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 62; @position = 27; initialized = true; @symbol_vardef = [wind,62,27,31]; @symbol_type<0> = [ResourceId,62,35,45]; ]
+        var wind as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 63; @position = 27; initialized = true; @symbol_vardef = [cloud,63,27,32]; @symbol_type<0> = [ResourceId,63,36,46]; ]
+        var cloud as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 64; @position = 27; initialized = true; @symbol_vardef = [cloudDark,64,27,36]; @symbol_type<0> = [ResourceId,64,40,50]; ]
+        var cloudDark as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 65; @position = 27; initialized = true; @symbol_vardef = [dust,65,27,31]; @symbol_type<0> = [ResourceId,65,35,45]; ]
+        var dust as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 66; @position = 27; initialized = true; @symbol_vardef = [fog,66,27,30]; @symbol_type<0> = [ResourceId,66,34,44]; ]
+        var fog as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 67; @position = 27; initialized = true; @symbol_vardef = [gust,67,27,31]; @symbol_type<0> = [ResourceId,67,35,45]; ]
+        var gust as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 68; @position = 27; initialized = true; @symbol_vardef = [hail,68,27,31]; @symbol_type<0> = [ResourceId,68,35,45]; ]
+        var hail as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 69; @position = 27; initialized = true; @symbol_vardef = [hurricane,69,27,36]; @symbol_type<0> = [ResourceId,69,40,50]; ]
+        var hurricane as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 70; @position = 27; initialized = true; @symbol_vardef = [ice,70,27,30]; @symbol_type<0> = [ResourceId,70,34,44]; ]
+        var ice as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 71; @position = 27; initialized = true; @symbol_vardef = [moon,71,27,31]; @symbol_type<0> = [ResourceId,71,35,45]; ]
+        var moon as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 72; @position = 27; initialized = true; @symbol_vardef = [rain,72,27,31]; @symbol_type<0> = [ResourceId,72,35,45]; ]
+        var rain as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 73; @position = 27; initialized = true; @symbol_vardef = [rainHeavy,73,27,36]; @symbol_type<0> = [ResourceId,73,40,50]; ]
+        var rainHeavy as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 74; @position = 27; initialized = true; @symbol_vardef = [rainLight,74,27,36]; @symbol_type<0> = [ResourceId,74,40,50]; ]
+        var rainLight as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 75; @position = 27; initialized = true; @symbol_vardef = [sandstorm,75,27,36]; @symbol_type<0> = [ResourceId,75,40,50]; ]
+        var sandstorm as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 76; @position = 27; initialized = true; @symbol_vardef = [sleet,76,27,32]; @symbol_type<0> = [ResourceId,76,36,46]; ]
+        var sleet as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 77; @position = 27; initialized = true; @symbol_vardef = [smoke,77,27,32]; @symbol_type<0> = [ResourceId,77,36,46]; ]
+        var smoke as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 78; @position = 27; initialized = true; @symbol_vardef = [snow,78,27,31]; @symbol_type<0> = [ResourceId,78,35,45]; ]
+        var snow as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 79; @position = 27; initialized = true; @symbol_vardef = [snowHeavy,79,27,36]; @symbol_type<0> = [ResourceId,79,40,50]; ]
+        var snowHeavy as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 80; @position = 27; initialized = true; @symbol_vardef = [sun,80,27,30]; @symbol_type<0> = [ResourceId,80,34,44]; ]
+        var sun as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 81; @position = 27; initialized = true; @symbol_vardef = [thunder,81,27,34]; @symbol_type<0> = [ResourceId,81,38,48]; ]
+        var thunder as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 82; @position = 27; initialized = true; @symbol_vardef = [tornado,82,27,34]; @symbol_type<0> = [ResourceId,82,38,48]; ]
+        var tornado as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 83; @position = 27; initialized = true; @symbol_vardef = [volcano,83,27,34]; @symbol_type<0> = [ResourceId,83,38,48]; ]
+        var volcano as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 84; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,84,27,39]; @symbol_type<0> = [ResourceId,84,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 87; @symbol_moduledef = [Fonts,87,11,16]; ]
+    module Fonts {
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 87; ]
+        <init> {
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 88; @position = 27; initialized = true; @symbol_vardef = [osrsMetrics,88,27,38]; @symbol_type<0> = [ResourceId,88,42,52]; ]
+        var osrsMetrics as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 89; @position = 27; initialized = true; @symbol_vardef = [osrsTime,89,27,35]; @symbol_type<0> = [ResourceId,89,39,49]; ]
+        var osrsTime as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 90; @position = 27; initialized = true; @symbol_vardef = [osrsDate,90,27,35]; @symbol_type<0> = [ResourceId,90,39,49]; ]
+        var osrsDate as ResourceId;
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 91; @position = 27; initialized = true; @symbol_vardef = [osrsUnits,91,27,36]; @symbol_type<0> = [ResourceId,91,40,50]; ]
+        var osrsUnits as ResourceId;
+    }
+    [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 94; @symbol_moduledef = [Strings,94,11,18]; ]
+    module Strings {
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 94; ]
+        <init> {
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 95; @position = 27; initialized = true; @symbol_vardef = [AppName,95,27,34]; @symbol_type<0> = [ResourceId,95,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 98; @symbol_moduledef = [Styles,98,11,17]; ]
+    module Styles {
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 98; ]
+        <init> {
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 99; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,99,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 99; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 100; @position = 18; @symbol_constdef = [exclude,100,18,25]; @symbol_type<0> = [Boolean,100,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 103; @symbol_moduledef = [system_size__menu_header,103,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 103; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 104; @position = 18; @symbol_constdef = [width,104,18,23]; @symbol_type<0> = [Number,104,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 105; @position = 18; @symbol_constdef = [height,105,18,24]; @symbol_type<0> = [Number,105,28,34]; ]
+            const height as Number = 68;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 108; @symbol_moduledef = [system_loc__hint_button_left_bottom,108,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 108; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 109; @position = 18; @symbol_constdef = [exclude,109,18,25]; @symbol_type<0> = [Boolean,109,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 112; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,112,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 112; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 113; @position = 18; @symbol_constdef = [exclude,113,18,25]; @symbol_type<0> = [Boolean,113,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 116; @symbol_moduledef = [prompt_loc__body_no_title,116,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 116; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 117; @position = 18; @symbol_constdef = [x,117,18,19]; @symbol_type<0> = [Number,117,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 118; @position = 18; @symbol_constdef = [y,118,18,19]; @symbol_type<0> = [Number,118,23,29]; ]
+            const y as Number = 65;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 121; @symbol_moduledef = [system_icon_dark__about,121,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 121; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 122; @position = 18; @symbol_constdef = [filename,122,18,26]; @symbol_type<0> = [String,122,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 123; @position = 18; @symbol_constdef = [compress,123,18,26]; @symbol_type<0> = [String,123,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 124; @position = 18; @symbol_constdef = [dithering,124,18,27]; @symbol_type<0> = [String,124,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [automaticPalette,125,18,34]; @symbol_type<0> = [String,125,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 128; @symbol_moduledef = [system_icon_light__question,128,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 128; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 129; @position = 18; @symbol_constdef = [filename,129,18,26]; @symbol_type<0> = [String,129,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__question.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [compress,130,18,26]; @symbol_type<0> = [String,130,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [dithering,131,18,27]; @symbol_type<0> = [String,131,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 132; @position = 18; @symbol_constdef = [automaticPalette,132,18,34]; @symbol_type<0> = [String,132,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 135; @symbol_moduledef = [system_loc__hint_button_left_top,135,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 135; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [exclude,136,18,25]; @symbol_type<0> = [Boolean,136,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 139; @symbol_moduledef = [prompt_font__title,139,15,33]; ]
+        module prompt_font__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 139; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 140 18 ]
+                symbol [ Graphics %tmp.1 140 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.2 140 43 62 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.3 140 63 71 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 140 72 92 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 141 18 ]
+                symbol [ Graphics %tmp.6 141 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.7 141 34 44 ];
+                %tmp.7 = getv %tmp.6 :FONT_SMALL;
+                putv self :font %tmp.7;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [justification,140,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [font,141,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 144; @symbol_moduledef = [system_icon_dark__discard,144,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 144; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 145; @position = 18; @symbol_constdef = [filename,145,18,26]; @symbol_type<0> = [String,145,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [compress,146,18,26]; @symbol_type<0> = [String,146,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 147; @position = 18; @symbol_constdef = [dithering,147,18,27]; @symbol_type<0> = [String,147,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 148; @position = 18; @symbol_constdef = [automaticPalette,148,18,34]; @symbol_type<0> = [String,148,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 151; @symbol_moduledef = [system_size__menu_item,151,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 151; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 152; @position = 18; @symbol_constdef = [width,152,18,23]; @symbol_type<0> = [Number,152,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 153; @position = 18; @symbol_constdef = [height,153,18,24]; @symbol_type<0> = [Number,153,28,34]; ]
+            const height as Number = 98;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 156; @symbol_moduledef = [system_color_dark__text,156,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 156; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 158 18 ]
+                symbol [ Graphics %tmp.8 158 31 39 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.9 158 40 57 ];
+                %tmp.9 = getv %tmp.8 :COLOR_TRANSPARENT;
+                putv self :background %tmp.9;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 157; @position = 18; @symbol_constdef = [color,157,18,23]; @symbol_type<0> = [Number,157,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 158; @position = 18; @symbol_constdef = [background,158,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 161; @symbol_moduledef = [system_icon_destructive__discard,161,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 161; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 162; @position = 18; @symbol_constdef = [filename,162,18,26]; @symbol_type<0> = [String,162,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__discard.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 163; @position = 18; @symbol_constdef = [dithering,163,18,27]; @symbol_type<0> = [String,163,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 166; @symbol_moduledef = [system_icon_dark__hint_action_menu,166,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 166; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 167; @position = 18; @symbol_constdef = [filename,167,18,26]; @symbol_type<0> = [String,167,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__hint_action_menu.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 168; @position = 18; @symbol_constdef = [dithering,168,18,27]; @symbol_type<0> = [String,168,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 171; @symbol_moduledef = [prompt_size__title,171,15,33]; ]
+        module prompt_size__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 171; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 172; @position = 18; @symbol_constdef = [width,172,18,23]; @symbol_type<0> = [Number,172,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 173; @position = 18; @symbol_constdef = [height,173,18,24]; @symbol_type<0> = [Number,173,28,34]; ]
+            const height as Number = 54;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 176; @symbol_moduledef = [confirmation_font__body,176,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 176; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 177 18 ]
+                symbol [ Graphics %tmp.10 177 34 42 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.11 177 43 62 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.12 177 63 71 ];
+                %tmp.12 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.13 177 72 92 ];
+                %tmp.13 = getv %tmp.12 :TEXT_JUSTIFY_VCENTER;
+                %tmp.14 = bitor %tmp.11 %tmp.13;
+                putv self :justification %tmp.14;
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 178 18 ]
+                symbol [ Graphics %tmp.15 178 25 33 ];
+                %tmp.15 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.16 178 34 43 ];
+                %tmp.16 = getv %tmp.15 :FONT_TINY;
+                putv self :font %tmp.16;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 177; @position = 18; @symbol_constdef = [justification,177,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 178; @position = 18; @symbol_constdef = [font,178,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 181; @symbol_moduledef = [system_color_dark__background,181,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 181; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 182; @position = 18; @symbol_constdef = [color,182,18,23]; @symbol_type<0> = [Number,182,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 183; @position = 18; @symbol_constdef = [background,183,18,28]; @symbol_type<0> = [Number,183,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 186; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,186,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 186; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 187; @position = 18; @symbol_constdef = [exclude,187,18,25]; @symbol_type<0> = [Boolean,187,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 190; @symbol_moduledef = [system_size__launch_icon,190,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 190; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 191; @position = 18; @symbol_constdef = [scaleX,191,18,24]; @symbol_type<0> = [Number,191,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 192; @position = 18; @symbol_constdef = [scaleY,192,18,24]; @symbol_type<0> = [Number,192,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 193; @position = 18; @symbol_constdef = [scaleRelativeTo,193,18,33]; @symbol_type<0> = [String,193,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 196; @symbol_moduledef = [confirmation_input__confirm,196,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 196; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 197; @position = 18; @symbol_constdef = [y1,197,18,20]; @symbol_type<0> = [Number,197,24,30]; ]
+            const y1 as Number = 300;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 198; @position = 18; @symbol_constdef = [x1,198,18,20]; @symbol_type<0> = [Number,198,24,30]; ]
+            const x1 as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 199; @position = 18; @symbol_constdef = [y2,199,18,20]; @symbol_type<0> = [Number,199,24,30]; ]
+            const y2 as Number = 360;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 200; @position = 18; @symbol_constdef = [x2,200,18,20]; @symbol_type<0> = [Number,200,24,30]; ]
+            const x2 as Number = 320;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 203; @symbol_moduledef = [prompt_font__body_with_title,203,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 203; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 204 18 ]
+                symbol [ Graphics %tmp.17 204 34 42 ];
+                %tmp.17 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.18 204 43 62 ];
+                %tmp.18 = getv %tmp.17 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.18;
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 205 18 ]
+                symbol [ Graphics %tmp.19 205 25 33 ];
+                %tmp.19 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.20 205 34 43 ];
+                %tmp.20 = getv %tmp.19 :FONT_TINY;
+                putv self :font %tmp.20;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 204; @position = 18; @symbol_constdef = [justification,204,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 205; @position = 18; @symbol_constdef = [font,205,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 208; @symbol_moduledef = [confirmation_loc__body,208,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 208; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 209; @position = 18; @symbol_constdef = [x,209,18,19]; @symbol_type<0> = [Number,209,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [y,210,18,19]; @symbol_type<0> = [Number,210,23,29]; ]
+            const y as Number = 65;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 213; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,213,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 213; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [exclude,214,18,25]; @symbol_type<0> = [Boolean,214,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 217; @symbol_moduledef = [prompt_color_dark__background,217,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 217; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 218; @position = 18; @symbol_constdef = [color,218,18,23]; @symbol_type<0> = [Number,218,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [background,219,18,28]; @symbol_type<0> = [Number,219,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 222; @symbol_moduledef = [system_icon_destructive__hint_action_menu,222,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 222; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 223; @position = 18; @symbol_constdef = [filename,223,18,26]; @symbol_type<0> = [String,223,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__hint_action_menu.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 224; @position = 18; @symbol_constdef = [dithering,224,18,27]; @symbol_type<0> = [String,224,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 227; @symbol_moduledef = [system_loc__hint_action_menu,227,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 227; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 228; @position = 18; @symbol_constdef = [x,228,18,19]; @symbol_type<0> = [Number,228,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 229; @position = 18; @symbol_constdef = [y,229,18,19]; @symbol_type<0> = [Number,229,23,29]; ]
+            const y as Number = 306;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 232; @symbol_moduledef = [confirmation_icon__hint_confirm,232,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 232; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 233; @position = 18; @symbol_constdef = [filename,233,18,26]; @symbol_type<0> = [String,233,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 234; @position = 18; @symbol_constdef = [dithering,234,18,27]; @symbol_type<0> = [String,234,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 237; @symbol_moduledef = [system_loc__hint_button_left_middle,237,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 237; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [exclude,238,18,25]; @symbol_type<0> = [Boolean,238,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 241; @symbol_moduledef = [prompt_size__body_no_title,241,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 241; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 242; @position = 18; @symbol_constdef = [width,242,18,23]; @symbol_type<0> = [Number,242,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [height,243,18,24]; @symbol_type<0> = [Number,243,28,34]; ]
+            const height as Number = 252;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 246; @symbol_moduledef = [system_icon_light__hint_button_left_top,246,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 246; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 247; @position = 18; @symbol_constdef = [exclude,247,18,25]; @symbol_type<0> = [Boolean,247,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 250; @symbol_moduledef = [prompt_color_light__background,250,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 250; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 251; @position = 18; @symbol_constdef = [color,251,18,23]; @symbol_type<0> = [Number,251,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [background,252,18,28]; @symbol_type<0> = [Number,252,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 255; @symbol_moduledef = [confirmation_input__delete,255,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 255; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 256 18 ]
+                symbol [ WatchUi %tmp.21 256 27 34 ];
+                %tmp.21 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.22 256 35 44 ];
+                %tmp.22 = getv %tmp.21 :KEY_ENTER;
+                putv self :button %tmp.22;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 256; @position = 18; @symbol_constdef = [button,256,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 259; @symbol_moduledef = [system_icon_dark__hint_button_left_top,259,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 259; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [exclude,260,18,25]; @symbol_type<0> = [Boolean,260,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 263; @symbol_moduledef = [system_input__action_menu,263,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 263; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 264; @position = 18; @symbol_constdef = [y1,264,18,20]; @symbol_type<0> = [Number,264,24,30]; ]
+            const y1 as Number = 305;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [x1,265,18,20]; @symbol_type<0> = [Number,265,24,30]; ]
+            const x1 as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 266; @position = 18; @symbol_constdef = [y2,266,18,20]; @symbol_type<0> = [Number,266,24,30]; ]
+            const y2 as Number = 360;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 267; @position = 18; @symbol_constdef = [x2,267,18,20]; @symbol_type<0> = [Number,267,24,30]; ]
+            const x2 as Number = 320;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 270; @symbol_moduledef = [system_icon_light__save,270,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 270; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 271; @position = 18; @symbol_constdef = [filename,271,18,26]; @symbol_type<0> = [String,271,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__save.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [compress,272,18,26]; @symbol_type<0> = [String,272,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 273; @position = 18; @symbol_constdef = [dithering,273,18,27]; @symbol_type<0> = [String,273,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 274; @position = 18; @symbol_constdef = [automaticPalette,274,18,34]; @symbol_type<0> = [String,274,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 277; @symbol_moduledef = [prompt_color_light__body,277,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 277; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 279 18 ]
+                symbol [ Graphics %tmp.23 279 31 39 ];
+                %tmp.23 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.24 279 40 57 ];
+                %tmp.24 = getv %tmp.23 :COLOR_TRANSPARENT;
+                putv self :background %tmp.24;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [color,278,18,23]; @symbol_type<0> = [Number,278,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 279; @position = 18; @symbol_constdef = [background,279,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 282; @symbol_moduledef = [system_loc__subwindow,282,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 282; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [exclude,283,18,25]; @symbol_type<0> = [Boolean,283,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 286; @symbol_moduledef = [system_icon_light__warning,286,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 286; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 287; @position = 18; @symbol_constdef = [filename,287,18,26]; @symbol_type<0> = [String,287,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__warning.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 288; @position = 18; @symbol_constdef = [compress,288,18,26]; @symbol_type<0> = [String,288,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 289; @position = 18; @symbol_constdef = [dithering,289,18,27]; @symbol_type<0> = [String,289,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 290; @position = 18; @symbol_constdef = [automaticPalette,290,18,34]; @symbol_type<0> = [String,290,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 293; @symbol_moduledef = [confirmation_color_light__body,293,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 293; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 295 18 ]
+                symbol [ Graphics %tmp.25 295 31 39 ];
+                %tmp.25 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.26 295 40 57 ];
+                %tmp.26 = getv %tmp.25 :COLOR_TRANSPARENT;
+                putv self :background %tmp.26;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 294; @position = 18; @symbol_constdef = [color,294,18,23]; @symbol_type<0> = [Number,294,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 295; @position = 18; @symbol_constdef = [background,295,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 298; @symbol_moduledef = [confirmation_icon_light__hint_keep,298,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 298; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 299; @position = 18; @symbol_constdef = [filename,299,18,26]; @symbol_type<0> = [String,299,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 300; @position = 18; @symbol_constdef = [dithering,300,18,27]; @symbol_type<0> = [String,300,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 303; @symbol_moduledef = [activity_color_light__background,303,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 303; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [color,304,18,23]; @symbol_type<0> = [Number,304,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [background,305,18,28]; @symbol_type<0> = [Number,305,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 308; @symbol_moduledef = [system_icon_positive__hint_button_right_top,308,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 308; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 309; @position = 18; @symbol_constdef = [filename,309,18,26]; @symbol_type<0> = [String,309,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 310; @position = 18; @symbol_constdef = [dithering,310,18,27]; @symbol_type<0> = [String,310,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 313; @symbol_moduledef = [system_size__screen,313,15,34]; ]
+        module system_size__screen {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 313; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [width,314,18,23]; @symbol_type<0> = [Number,314,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 315; @position = 18; @symbol_constdef = [height,315,18,24]; @symbol_type<0> = [Number,315,28,34]; ]
+            const height as Number = 360;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 318; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,318,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 318; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [filename,319,18,26]; @symbol_type<0> = [String,319,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [dithering,320,18,27]; @symbol_type<0> = [String,320,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 323; @symbol_moduledef = [system_color_light__background,323,15,45]; ]
+        module system_color_light__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 323; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [color,324,18,23]; @symbol_type<0> = [Number,324,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [background,325,18,28]; @symbol_type<0> = [Number,325,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 328; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,328,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 328; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 329; @position = 18; @symbol_constdef = [filename,329,18,26]; @symbol_type<0> = [String,329,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 330; @position = 18; @symbol_constdef = [dithering,330,18,27]; @symbol_type<0> = [String,330,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 333; @symbol_moduledef = [confirmation_loc__hint_confirm,333,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 333; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 334; @position = 18; @symbol_constdef = [x,334,18,19]; @symbol_type<0> = [Number,334,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [y,335,18,19]; @symbol_type<0> = [Number,335,23,29]; ]
+            const y as Number = 299;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 338; @symbol_moduledef = [activity_color_dark__text,338,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 338; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 340 18 ]
+                symbol [ Graphics %tmp.27 340 31 39 ];
+                %tmp.27 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.28 340 40 57 ];
+                %tmp.28 = getv %tmp.27 :COLOR_TRANSPARENT;
+                putv self :background %tmp.28;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [color,339,18,23]; @symbol_type<0> = [Number,339,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [background,340,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 343; @symbol_moduledef = [confirmation_input__keep,343,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 343; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 344 18 ]
+                symbol [ WatchUi %tmp.29 344 27 34 ];
+                %tmp.29 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ESC %tmp.30 344 35 42 ];
+                %tmp.30 = getv %tmp.29 :KEY_ESC;
+                putv self :button %tmp.30;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [button,344,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 347; @symbol_moduledef = [prompt_loc__body_with_title,347,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 347; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 348; @position = 18; @symbol_constdef = [x,348,18,19]; @symbol_type<0> = [Number,348,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 349; @position = 18; @symbol_constdef = [y,349,18,19]; @symbol_type<0> = [Number,349,23,29]; ]
+            const y as Number = 90;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 352; @symbol_moduledef = [system_icon_dark__search,352,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 352; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 353; @position = 18; @symbol_constdef = [filename,353,18,26]; @symbol_type<0> = [String,353,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 354; @position = 18; @symbol_constdef = [compress,354,18,26]; @symbol_type<0> = [String,354,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 355; @position = 18; @symbol_constdef = [dithering,355,18,27]; @symbol_type<0> = [String,355,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 356; @position = 18; @symbol_constdef = [automaticPalette,356,18,34]; @symbol_type<0> = [String,356,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 359; @symbol_moduledef = [activity_color_light__text,359,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 359; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 361 18 ]
+                symbol [ Graphics %tmp.31 361 31 39 ];
+                %tmp.31 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.32 361 40 57 ];
+                %tmp.32 = getv %tmp.31 :COLOR_TRANSPARENT;
+                putv self :background %tmp.32;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 360; @position = 18; @symbol_constdef = [color,360,18,23]; @symbol_type<0> = [Number,360,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 361; @position = 18; @symbol_constdef = [background,361,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 364; @symbol_moduledef = [confirmation_icon__hint_keep,364,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 364; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 365; @position = 18; @symbol_constdef = [filename,365,18,26]; @symbol_type<0> = [String,365,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [dithering,366,18,27]; @symbol_type<0> = [String,366,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 369; @symbol_moduledef = [system_icon_dark__save,369,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 369; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 370; @position = 18; @symbol_constdef = [filename,370,18,26]; @symbol_type<0> = [String,370,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 371; @position = 18; @symbol_constdef = [compress,371,18,26]; @symbol_type<0> = [String,371,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 372; @position = 18; @symbol_constdef = [dithering,372,18,27]; @symbol_type<0> = [String,372,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 373; @position = 18; @symbol_constdef = [automaticPalette,373,18,34]; @symbol_type<0> = [String,373,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 376; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,376,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 376; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 377; @position = 18; @symbol_constdef = [exclude,377,18,25]; @symbol_type<0> = [Boolean,377,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 380; @symbol_moduledef = [system_icon_light__search,380,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 380; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 381; @position = 18; @symbol_constdef = [filename,381,18,26]; @symbol_type<0> = [String,381,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__search.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 382; @position = 18; @symbol_constdef = [compress,382,18,26]; @symbol_type<0> = [String,382,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [dithering,383,18,27]; @symbol_type<0> = [String,383,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [automaticPalette,384,18,34]; @symbol_type<0> = [String,384,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 387; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,387,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [exclude,388,18,25]; @symbol_type<0> = [Boolean,388,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 391; @symbol_moduledef = [system_icon_positive__hint_button_left_top,391,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 391; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 392; @position = 18; @symbol_constdef = [exclude,392,18,25]; @symbol_type<0> = [Boolean,392,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 395; @symbol_moduledef = [system_loc__hint_button_right_bottom,395,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 395; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 396; @position = 18; @symbol_constdef = [x,396,18,19]; @symbol_type<0> = [Number,396,23,29]; ]
+            const x as Number = 307;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 397; @position = 18; @symbol_constdef = [y,397,18,19]; @symbol_type<0> = [Number,397,23,29]; ]
+            const y as Number = 287;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 398; @position = 18; @symbol_constdef = [verticalJustification,398,18,39]; @symbol_type<0> = [String,398,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 401; @symbol_moduledef = [confirmation_icon_dark__hint_reject,401,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 401; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 402; @position = 18; @symbol_constdef = [filename,402,18,26]; @symbol_type<0> = [String,402,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 403; @position = 18; @symbol_constdef = [dithering,403,18,27]; @symbol_type<0> = [String,403,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 406; @symbol_moduledef = [confirmation_color_dark__body,406,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 406; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 408 18 ]
+                symbol [ Graphics %tmp.33 408 31 39 ];
+                %tmp.33 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.34 408 40 57 ];
+                %tmp.34 = getv %tmp.33 :COLOR_TRANSPARENT;
+                putv self :background %tmp.34;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 407; @position = 18; @symbol_constdef = [color,407,18,23]; @symbol_type<0> = [Number,407,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 408; @position = 18; @symbol_constdef = [background,408,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 411; @symbol_moduledef = [confirmation_icon_light__hint_confirm,411,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 411; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 412; @position = 18; @symbol_constdef = [filename,412,18,26]; @symbol_type<0> = [String,412,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 413; @position = 18; @symbol_constdef = [dithering,413,18,27]; @symbol_type<0> = [String,413,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 416; @symbol_moduledef = [prompt_color_dark__title,416,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 416; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 418 18 ]
+                symbol [ Graphics %tmp.35 418 31 39 ];
+                %tmp.35 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.36 418 40 57 ];
+                %tmp.36 = getv %tmp.35 :COLOR_TRANSPARENT;
+                putv self :background %tmp.36;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 417; @position = 18; @symbol_constdef = [color,417,18,23]; @symbol_type<0> = [Number,417,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 418; @position = 18; @symbol_constdef = [background,418,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 421; @symbol_moduledef = [system_icon_destructive__cancel,421,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 421; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 422; @position = 18; @symbol_constdef = [filename,422,18,26]; @symbol_type<0> = [String,422,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__cancel.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 423; @position = 18; @symbol_constdef = [dithering,423,18,27]; @symbol_type<0> = [String,423,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 426; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,426,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 426; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 427; @position = 18; @symbol_constdef = [filename,427,18,26]; @symbol_type<0> = [String,427,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 428; @position = 18; @symbol_constdef = [dithering,428,18,27]; @symbol_type<0> = [String,428,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 431; @symbol_moduledef = [prompt_loc__title,431,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 431; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 432; @position = 18; @symbol_constdef = [x,432,18,19]; @symbol_type<0> = [Number,432,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 433; @position = 18; @symbol_constdef = [y,433,18,19]; @symbol_type<0> = [Number,433,23,29]; ]
+            const y as Number = 32;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 436; @symbol_moduledef = [confirmation_font_enhanced_readability__body,436,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 436; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [exclude,437,18,25]; @symbol_type<0> = [Boolean,437,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 440; @symbol_moduledef = [prompt_color_light__title,440,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 440; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 442 18 ]
+                symbol [ Graphics %tmp.37 442 31 39 ];
+                %tmp.37 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.38 442 40 57 ];
+                %tmp.38 = getv %tmp.37 :COLOR_TRANSPARENT;
+                putv self :background %tmp.38;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 441; @position = 18; @symbol_constdef = [color,441,18,23]; @symbol_type<0> = [Number,441,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 442; @position = 18; @symbol_constdef = [background,442,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 445; @symbol_moduledef = [system_icon_dark__hint_button_right_top,445,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 445; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 446; @position = 18; @symbol_constdef = [filename,446,18,26]; @symbol_type<0> = [String,446,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 447; @position = 18; @symbol_constdef = [dithering,447,18,27]; @symbol_type<0> = [String,447,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 450; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,450,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 450; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 451; @position = 18; @symbol_constdef = [exclude,451,18,25]; @symbol_type<0> = [Boolean,451,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 454; @symbol_moduledef = [confirmation_icon_dark__hint_keep,454,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 454; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 455; @position = 18; @symbol_constdef = [filename,455,18,26]; @symbol_type<0> = [String,455,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 456; @position = 18; @symbol_constdef = [dithering,456,18,27]; @symbol_type<0> = [String,456,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 459; @symbol_moduledef = [system_icon_light__cancel,459,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 459; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 460; @position = 18; @symbol_constdef = [filename,460,18,26]; @symbol_type<0> = [String,460,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__cancel.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 461; @position = 18; @symbol_constdef = [compress,461,18,26]; @symbol_type<0> = [String,461,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 462; @position = 18; @symbol_constdef = [dithering,462,18,27]; @symbol_type<0> = [String,462,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [automaticPalette,463,18,34]; @symbol_type<0> = [String,463,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 466; @symbol_moduledef = [confirmation_icon_light__hint_reject,466,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 466; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 467; @position = 18; @symbol_constdef = [filename,467,18,26]; @symbol_type<0> = [String,467,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 468; @position = 18; @symbol_constdef = [dithering,468,18,27]; @symbol_type<0> = [String,468,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 471; @symbol_moduledef = [system_icon_light__about,471,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 471; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 472; @position = 18; @symbol_constdef = [filename,472,18,26]; @symbol_type<0> = [String,472,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__about.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 473; @position = 18; @symbol_constdef = [compress,473,18,26]; @symbol_type<0> = [String,473,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [dithering,474,18,27]; @symbol_type<0> = [String,474,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 475; @position = 18; @symbol_constdef = [automaticPalette,475,18,34]; @symbol_type<0> = [String,475,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 478; @symbol_moduledef = [system_size__toast_icon,478,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 478; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 479; @position = 18; @symbol_constdef = [scaleX,479,18,24]; @symbol_type<0> = [Number,479,28,34]; ]
+            const scaleX as Number = 34;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 480; @position = 18; @symbol_constdef = [scaleY,480,18,24]; @symbol_type<0> = [Number,480,28,34]; ]
+            const scaleY as Number = 34;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 481; @position = 18; @symbol_constdef = [scaleRelativeTo,481,18,33]; @symbol_type<0> = [String,481,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 484; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,484,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 484; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 485; @position = 18; @symbol_constdef = [exclude,485,18,25]; @symbol_type<0> = [Boolean,485,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 488; @symbol_moduledef = [confirmation_icon__hint_reject,488,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 488; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [filename,489,18,26]; @symbol_type<0> = [String,489,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 490; @position = 18; @symbol_constdef = [dithering,490,18,27]; @symbol_type<0> = [String,490,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 493; @symbol_moduledef = [system_icon_light__hint_action_menu,493,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 493; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 494; @position = 18; @symbol_constdef = [filename,494,18,26]; @symbol_type<0> = [String,494,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__hint_action_menu.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 495; @position = 18; @symbol_constdef = [dithering,495,18,27]; @symbol_type<0> = [String,495,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 498; @symbol_moduledef = [system_icon_light__hint_button_right_middle,498,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 498; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 499; @position = 18; @symbol_constdef = [exclude,499,18,25]; @symbol_type<0> = [Boolean,499,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 502; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,502,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 502; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 503; @position = 18; @symbol_constdef = [exclude,503,18,25]; @symbol_type<0> = [Boolean,503,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 506; @symbol_moduledef = [confirmation_loc__hint_reject,506,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 506; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 507; @position = 18; @symbol_constdef = [x,507,18,19]; @symbol_type<0> = [Number,507,23,29]; ]
+            const x as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 508; @position = 18; @symbol_constdef = [y,508,18,19]; @symbol_type<0> = [Number,508,23,29]; ]
+            const y as Number = 0;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 511; @symbol_moduledef = [confirmation_icon_dark__hint_delete,511,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 511; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 512; @position = 18; @symbol_constdef = [filename,512,18,26]; @symbol_type<0> = [String,512,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 513; @position = 18; @symbol_constdef = [dithering,513,18,27]; @symbol_type<0> = [String,513,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 516; @symbol_moduledef = [activity_color_dark__background,516,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 516; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 517; @position = 18; @symbol_constdef = [color,517,18,23]; @symbol_type<0> = [Number,517,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 518; @position = 18; @symbol_constdef = [background,518,18,28]; @symbol_type<0> = [Number,518,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 521; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,521,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 521; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 522; @position = 18; @symbol_constdef = [exclude,522,18,25]; @symbol_type<0> = [Boolean,522,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 525; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,525,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 525; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 526; @position = 18; @symbol_constdef = [exclude,526,18,25]; @symbol_type<0> = [Boolean,526,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 529; @symbol_moduledef = [system_size__menu_icon,529,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 529; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [scaleX,530,18,24]; @symbol_type<0> = [Number,530,28,34]; ]
+            const scaleX as Number = 52;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 531; @position = 18; @symbol_constdef = [scaleY,531,18,24]; @symbol_type<0> = [Number,531,28,34]; ]
+            const scaleY as Number = 52;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 532; @position = 18; @symbol_constdef = [scaleRelativeTo,532,18,33]; @symbol_type<0> = [String,532,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 535; @symbol_moduledef = [system_icon_destructive__warning,535,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 535; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [filename,536,18,26]; @symbol_type<0> = [String,536,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_destructive__warning.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 537; @position = 18; @symbol_constdef = [dithering,537,18,27]; @symbol_type<0> = [String,537,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 540; @symbol_moduledef = [system_loc__hint_button_right_middle,540,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 540; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 541; @position = 18; @symbol_constdef = [exclude,541,18,25]; @symbol_type<0> = [Boolean,541,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 544; @symbol_moduledef = [system_icon_dark__cancel,544,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 544; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 545; @position = 18; @symbol_constdef = [filename,545,18,26]; @symbol_type<0> = [String,545,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [compress,546,18,26]; @symbol_type<0> = [String,546,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [dithering,547,18,27]; @symbol_type<0> = [String,547,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 548; @position = 18; @symbol_constdef = [automaticPalette,548,18,34]; @symbol_type<0> = [String,548,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 551; @symbol_moduledef = [prompt_size__body_with_title,551,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 551; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [width,552,18,23]; @symbol_type<0> = [Number,552,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 553; @position = 18; @symbol_constdef = [height,553,18,24]; @symbol_type<0> = [Number,553,28,34]; ]
+            const height as Number = 220;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 556; @symbol_moduledef = [system_loc__hint_button_right_top,556,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 556; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 557; @position = 18; @symbol_constdef = [x,557,18,19]; @symbol_type<0> = [Number,557,23,29]; ]
+            const x as Number = 307;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 558; @position = 18; @symbol_constdef = [y,558,18,19]; @symbol_type<0> = [Number,558,23,29]; ]
+            const y as Number = 70;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 559; @position = 18; @symbol_constdef = [verticalJustification,559,18,39]; @symbol_type<0> = [String,559,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 562; @symbol_moduledef = [system_color_light__text,562,15,39]; ]
+        module system_color_light__text {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 562; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 564 18 ]
+                symbol [ Graphics %tmp.39 564 31 39 ];
+                %tmp.39 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.40 564 40 57 ];
+                %tmp.40 = getv %tmp.39 :COLOR_TRANSPARENT;
+                putv self :background %tmp.40;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 563; @position = 18; @symbol_constdef = [color,563,18,23]; @symbol_type<0> = [Number,563,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 564; @position = 18; @symbol_constdef = [background,564,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 567; @symbol_moduledef = [system_icon_light__check,567,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 567; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 568; @position = 18; @symbol_constdef = [filename,568,18,26]; @symbol_type<0> = [String,568,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__check.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 569; @position = 18; @symbol_constdef = [compress,569,18,26]; @symbol_type<0> = [String,569,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [dithering,570,18,27]; @symbol_type<0> = [String,570,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 571; @position = 18; @symbol_constdef = [automaticPalette,571,18,34]; @symbol_type<0> = [String,571,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 574; @symbol_moduledef = [confirmation_input__reject,574,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 574; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 575; @position = 18; @symbol_constdef = [y1,575,18,20]; @symbol_type<0> = [Number,575,24,30]; ]
+            const y1 as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 576; @position = 18; @symbol_constdef = [x1,576,18,20]; @symbol_type<0> = [Number,576,24,30]; ]
+            const x1 as Number = 0;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 577; @position = 18; @symbol_constdef = [y2,577,18,20]; @symbol_type<0> = [Number,577,24,30]; ]
+            const y2 as Number = 60;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [x2,578,18,20]; @symbol_type<0> = [Number,578,24,30]; ]
+            const x2 as Number = 320;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 581; @symbol_moduledef = [system_icon_light__revert,581,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 581; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [filename,582,18,26]; @symbol_type<0> = [String,582,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__revert.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [compress,583,18,26]; @symbol_type<0> = [String,583,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 584; @position = 18; @symbol_constdef = [dithering,584,18,27]; @symbol_type<0> = [String,584,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 585; @position = 18; @symbol_constdef = [automaticPalette,585,18,34]; @symbol_type<0> = [String,585,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 588; @symbol_moduledef = [system_size__subwindow,588,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 588; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [exclude,589,18,25]; @symbol_type<0> = [Boolean,589,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 592; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,592,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 592; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 593; @position = 18; @symbol_constdef = [exclude,593,18,25]; @symbol_type<0> = [Boolean,593,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 596; @symbol_moduledef = [system_icon_dark__check,596,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 596; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 597; @position = 18; @symbol_constdef = [filename,597,18,26]; @symbol_type<0> = [String,597,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 598; @position = 18; @symbol_constdef = [compress,598,18,26]; @symbol_type<0> = [String,598,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 599; @position = 18; @symbol_constdef = [dithering,599,18,27]; @symbol_type<0> = [String,599,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 600; @position = 18; @symbol_constdef = [automaticPalette,600,18,34]; @symbol_type<0> = [String,600,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 603; @symbol_moduledef = [confirmation_loc__hint_keep,603,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 603; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 604; @position = 18; @symbol_constdef = [x,604,18,19]; @symbol_type<0> = [Number,604,23,29]; ]
+            const x as Number = 260;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 605; @position = 18; @symbol_constdef = [y,605,18,19]; @symbol_type<0> = [Number,605,23,29]; ]
+            const y as Number = 288;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 606; @position = 18; @symbol_constdef = [verticalJustification,606,18,39]; @symbol_type<0> = [String,606,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 609; @symbol_moduledef = [confirmation_loc__hint_delete,609,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 609; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [x,610,18,19]; @symbol_type<0> = [Number,610,23,29]; ]
+            const x as Number = 260;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 611; @position = 18; @symbol_constdef = [y,611,18,19]; @symbol_type<0> = [Number,611,23,29]; ]
+            const y as Number = 70;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 612; @position = 18; @symbol_constdef = [verticalJustification,612,18,39]; @symbol_type<0> = [String,612,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 615; @symbol_moduledef = [system_icon_positive__hint_action_menu,615,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 615; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [filename,616,18,26]; @symbol_type<0> = [String,616,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_positive__hint_action_menu.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 617; @position = 18; @symbol_constdef = [dithering,617,18,27]; @symbol_type<0> = [String,617,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 620; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,620,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 620; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 621; @position = 18; @symbol_constdef = [exclude,621,18,25]; @symbol_type<0> = [Boolean,621,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 624; @symbol_moduledef = [system_icon_light__hint_button_left_middle,624,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 624; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [exclude,625,18,25]; @symbol_type<0> = [Boolean,625,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 628; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,628,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 628; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 629; @position = 18; @symbol_constdef = [filename,629,18,26]; @symbol_type<0> = [String,629,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 630; @position = 18; @symbol_constdef = [dithering,630,18,27]; @symbol_type<0> = [String,630,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 633; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,633,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 633; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [filename,634,18,26]; @symbol_type<0> = [String,634,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 635; @position = 18; @symbol_constdef = [dithering,635,18,27]; @symbol_type<0> = [String,635,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 638; @symbol_moduledef = [system_icon_dark__revert,638,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 638; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 639; @position = 18; @symbol_constdef = [filename,639,18,26]; @symbol_type<0> = [String,639,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 640; @position = 18; @symbol_constdef = [compress,640,18,26]; @symbol_type<0> = [String,640,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 641; @position = 18; @symbol_constdef = [dithering,641,18,27]; @symbol_type<0> = [String,641,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 642; @position = 18; @symbol_constdef = [automaticPalette,642,18,34]; @symbol_type<0> = [String,642,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 645; @symbol_moduledef = [confirmation_icon_light__hint_delete,645,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 645; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 646; @position = 18; @symbol_constdef = [filename,646,18,26]; @symbol_type<0> = [String,646,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 647; @position = 18; @symbol_constdef = [dithering,647,18,27]; @symbol_type<0> = [String,647,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 650; @symbol_moduledef = [system_icon_dark__question,650,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 650; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [filename,651,18,26]; @symbol_type<0> = [String,651,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [compress,652,18,26]; @symbol_type<0> = [String,652,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 653; @position = 18; @symbol_constdef = [dithering,653,18,27]; @symbol_type<0> = [String,653,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 654; @position = 18; @symbol_constdef = [automaticPalette,654,18,34]; @symbol_type<0> = [String,654,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 657; @symbol_moduledef = [system_icon_light__discard,657,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 657; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [filename,658,18,26]; @symbol_type<0> = [String,658,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__discard.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 659; @position = 18; @symbol_constdef = [compress,659,18,26]; @symbol_type<0> = [String,659,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 660; @position = 18; @symbol_constdef = [dithering,660,18,27]; @symbol_type<0> = [String,660,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 661; @position = 18; @symbol_constdef = [automaticPalette,661,18,34]; @symbol_type<0> = [String,661,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 664; @symbol_moduledef = [device_info,664,15,26]; ]
+        module device_info {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 664; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 666 18 ]
+                symbol [ Toybox %tmp.42 666 32 38 ];
+                %tmp.42 = getv ? :Toybox;
+                symbol [ System %tmp.43 666 39 45 ];
+                %tmp.43 = getv %tmp.42 :System;
+                symbol [ SCREEN_SHAPE_RECTANGLE %tmp.44 666 46 68 ];
+                %tmp.44 = getv %tmp.43 :SCREEN_SHAPE_RECTANGLE;
+                putv self :screenShape %tmp.44;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 665; @position = 18; @symbol_constdef = [screenWidth,665,18,29]; @symbol_type<0> = [Number,665,33,39]; ]
+            const screenWidth as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 666; @position = 18; @symbol_constdef = [screenShape,666,18,29]; ]
+            const screenShape;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 667; @position = 18; @symbol_constdef = [hasNightMode,667,18,30]; @symbol_type<0> = [Boolean,667,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 668; @position = 18; @symbol_constdef = [hasGpu,668,18,24]; @symbol_type<0> = [Boolean,668,28,35]; ]
+            const hasGpu as Boolean = false;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 669; @position = 18; @symbol_constdef = [screenHeight,669,18,30]; @symbol_type<0> = [Number,669,34,40]; ]
+            const screenHeight as Number = 360;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 670; @position = 18; @symbol_constdef = [hasTouchScreen,670,18,32]; @symbol_type<0> = [Boolean,670,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 671; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,671,18,44]; @symbol_type<0> = [Boolean,671,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 674; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,674,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 674; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 675; @position = 18; @symbol_constdef = [filename,675,18,26]; @symbol_type<0> = [String,675,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 676; @position = 18; @symbol_constdef = [dithering,676,18,27]; @symbol_type<0> = [String,676,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 679; @symbol_moduledef = [prompt_font__body_no_title,679,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 679; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 680 18 ]
+                symbol [ Graphics %tmp.45 680 34 42 ];
+                %tmp.45 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.46 680 43 62 ];
+                %tmp.46 = getv %tmp.45 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.47 680 63 71 ];
+                %tmp.47 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.48 680 72 92 ];
+                %tmp.48 = getv %tmp.47 :TEXT_JUSTIFY_VCENTER;
+                %tmp.49 = bitor %tmp.46 %tmp.48;
+                putv self :justification %tmp.49;
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 681 18 ]
+                symbol [ Graphics %tmp.50 681 25 33 ];
+                %tmp.50 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.51 681 34 43 ];
+                %tmp.51 = getv %tmp.50 :FONT_TINY;
+                putv self :font %tmp.51;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 680; @position = 18; @symbol_constdef = [justification,680,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 681; @position = 18; @symbol_constdef = [font,681,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 684; @symbol_moduledef = [prompt_size__title_icon,684,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 684; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 685; @position = 18; @symbol_constdef = [scaleX,685,18,24]; @symbol_type<0> = [Float,685,28,33]; ]
+            const scaleX as Float = 0.14;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 686; @position = 18; @symbol_constdef = [scaleRelativeTo,686,18,33]; @symbol_type<0> = [String,686,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 689; @symbol_moduledef = [system_icon_dark__warning,689,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 689; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 690; @position = 18; @symbol_constdef = [filename,690,18,26]; @symbol_type<0> = [String,690,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 691; @position = 18; @symbol_constdef = [compress,691,18,26]; @symbol_type<0> = [String,691,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 692; @position = 18; @symbol_constdef = [dithering,692,18,27]; @symbol_type<0> = [String,692,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 693; @position = 18; @symbol_constdef = [automaticPalette,693,18,34]; @symbol_type<0> = [String,693,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 696; @symbol_moduledef = [prompt_loc__title_icon,696,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 696; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 697; @position = 18; @symbol_constdef = [x,697,18,19]; @symbol_type<0> = [Number,697,23,29]; ]
+            const x as Number = 160;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 698; @position = 18; @symbol_constdef = [y,698,18,19]; @symbol_type<0> = [Number,698,23,29]; ]
+            const y as Number = 47;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 699; @position = 18; @symbol_constdef = [horizontalJustification,699,18,41]; @symbol_type<0> = [String,699,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 700; @position = 18; @symbol_constdef = [verticalJustification,700,18,39]; @symbol_type<0> = [String,700,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 703; @symbol_moduledef = [prompt_font_enhanced_readability__title,703,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 703; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 704; @position = 18; @symbol_constdef = [exclude,704,18,25]; @symbol_type<0> = [Boolean,704,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 707; @symbol_moduledef = [prompt_color_dark__body,707,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 707; ]
+            <init> {
+[ "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen" 709 18 ]
+                symbol [ Graphics %tmp.52 709 31 39 ];
+                %tmp.52 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.53 709 40 57 ];
+                %tmp.53 = getv %tmp.52 :COLOR_TRANSPARENT;
+                putv self :background %tmp.53;
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 708; @position = 18; @symbol_constdef = [color,708,18,23]; @symbol_type<0> = [Number,708,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 709; @position = 18; @symbol_constdef = [background,709,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 712; @symbol_moduledef = [confirmation_icon__hint_delete,712,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 712; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 713; @position = 18; @symbol_constdef = [filename,713,18,26]; @symbol_type<0> = [String,713,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 714; @position = 18; @symbol_constdef = [dithering,714,18,27]; @symbol_type<0> = [String,714,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 717; @symbol_moduledef = [system_icon_light__hint_button_right_top,717,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 717; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 718; @position = 18; @symbol_constdef = [filename,718,18,26]; @symbol_type<0> = [String,718,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 719; @position = 18; @symbol_constdef = [dithering,719,18,27]; @symbol_type<0> = [String,719,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 722; @symbol_moduledef = [confirmation_size__body,722,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 722; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 723; @position = 18; @symbol_constdef = [width,723,18,23]; @symbol_type<0> = [Number,723,27,33]; ]
+            const width as Number = 320;
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 724; @position = 18; @symbol_constdef = [height,724,18,24]; @symbol_type<0> = [Number,724,28,34]; ]
+            const height as Number = 220;
+        }
+        [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 727; @symbol_moduledef = [system_icon_positive__check,727,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 727; ]
+            <init> {
+            }
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 728; @position = 18; @symbol_constdef = [filename,728,18,26]; @symbol_type<0> = [String,728,30,36]; ]
+            const filename as String = "C:\\Users\\danie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\venusq2\\system_icon_positive__check.svg";
+            [ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 729; @position = 18; @symbol_constdef = [dithering,729,18,27]; @symbol_type<0> = [String,729,31,37]; ]
+            const dithering as String = "none";
+        }
+    }
+}
+[ @file = "c:\Users\danie\Documents\GitHub\garmin-osrs\bin\gen\006-B4115-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}

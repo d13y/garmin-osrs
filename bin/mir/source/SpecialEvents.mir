@@ -1,0 +1,1150 @@
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Time,14,13,17]; ]
+using Toybox.Time;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Time,15,13,17]; @symbol_usingdef<2> = [Gregorian,15,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 17; @symbol_classdef = [SpecialEvents,17,6,19]; ]
+class SpecialEvents {
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 17; ]
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 17; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 22; @symbol_functiondef = [getMoonEvents,22,20,33]; ]
+    static
+    function getMoonEvents() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_22_36_65_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 24 8 ]
+        %tmp.1 = newa 2;
+        %tmp.2 = newd 12;
+        %tmp.4 = const :priority;
+        symbol [ priority %tmp.4 26 17 25 const ];
+        %tmp.5 = 1;
+        %tmp.6 = dup %tmp.2;
+        %tmp.7 = aputv %tmp.6 %tmp.4 %tmp.5;
+        %tmp.9 = const :startYear;
+        symbol [ startYear %tmp.9 28 17 26 const ];
+        %tmp.10 = 2027;
+        %tmp.11 = dup %tmp.7;
+        %tmp.12 = aputv %tmp.11 %tmp.9 %tmp.10;
+        %tmp.14 = const :startMonth;
+        symbol [ startMonth %tmp.14 29 17 27 const ];
+        %tmp.15 = 2;
+        %tmp.16 = dup %tmp.12;
+        %tmp.17 = aputv %tmp.16 %tmp.14 %tmp.15;
+        %tmp.19 = const :startDay;
+        symbol [ startDay %tmp.19 30 17 25 const ];
+        %tmp.20 = 20;
+        %tmp.21 = dup %tmp.17;
+        %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+        %tmp.24 = const :endYear;
+        symbol [ endYear %tmp.24 32 17 24 const ];
+        %tmp.25 = 2027;
+        %tmp.26 = dup %tmp.22;
+        %tmp.27 = aputv %tmp.26 %tmp.24 %tmp.25;
+        %tmp.29 = const :endMonth;
+        symbol [ endMonth %tmp.29 33 17 25 const ];
+        %tmp.30 = 2;
+        %tmp.31 = dup %tmp.27;
+        %tmp.32 = aputv %tmp.31 %tmp.29 %tmp.30;
+        %tmp.34 = const :endDay;
+        symbol [ endDay %tmp.34 34 17 23 const ];
+        %tmp.35 = 21;
+        %tmp.36 = dup %tmp.32;
+        %tmp.37 = aputv %tmp.36 %tmp.34 %tmp.35;
+        %tmp.39 = const :startHour;
+        symbol [ startHour %tmp.39 36 17 26 const ];
+        %tmp.40 = null;
+        %tmp.41 = dup %tmp.37;
+        %tmp.42 = aputv %tmp.41 %tmp.39 %tmp.40;
+        %tmp.44 = const :startMinute;
+        symbol [ startMinute %tmp.44 37 17 28 const ];
+        %tmp.45 = null;
+        %tmp.46 = dup %tmp.42;
+        %tmp.47 = aputv %tmp.46 %tmp.44 %tmp.45;
+        %tmp.49 = const :endHour;
+        symbol [ endHour %tmp.49 39 17 24 const ];
+        %tmp.50 = null;
+        %tmp.51 = dup %tmp.47;
+        %tmp.52 = aputv %tmp.51 %tmp.49 %tmp.50;
+        %tmp.54 = const :endMinute;
+        symbol [ endMinute %tmp.54 40 17 26 const ];
+        %tmp.55 = null;
+        %tmp.56 = dup %tmp.52;
+        %tmp.57 = aputv %tmp.56 %tmp.54 %tmp.55;
+        %tmp.59 = const :resource;
+        symbol [ resource %tmp.59 42 17 25 const ];
+        symbol [ Rez %tmp.61 42 29 32 ];
+        %tmp.61 = getv ? :Rez;
+        symbol [ Drawables %tmp.62 42 33 42 ];
+        %tmp.62 = getv %tmp.61 :Drawables;
+        symbol [ eclipseLunar %tmp.63 42 43 55 ];
+        %tmp.63 = getv %tmp.62 :eclipseLunar;
+        %tmp.64 = dup %tmp.57;
+        %tmp.65 = aputv %tmp.64 %tmp.59 %tmp.63;
+        %tmp.66 = dup %tmp.1;
+        %tmp.67 = aputv %tmp.66 0 %tmp.65;
+        %tmp.68 = newd 12;
+        %tmp.70 = const :priority;
+        symbol [ priority %tmp.70 46 17 25 const ];
+        %tmp.71 = 2;
+        %tmp.72 = dup %tmp.68;
+        %tmp.73 = aputv %tmp.72 %tmp.70 %tmp.71;
+        %tmp.75 = const :startYear;
+        symbol [ startYear %tmp.75 48 17 26 const ];
+        %tmp.76 = 2026;
+        %tmp.77 = dup %tmp.73;
+        %tmp.78 = aputv %tmp.77 %tmp.75 %tmp.76;
+        %tmp.80 = const :startMonth;
+        symbol [ startMonth %tmp.80 49 17 27 const ];
+        %tmp.81 = 8;
+        %tmp.82 = dup %tmp.78;
+        %tmp.83 = aputv %tmp.82 %tmp.80 %tmp.81;
+        %tmp.85 = const :startDay;
+        symbol [ startDay %tmp.85 50 17 25 const ];
+        %tmp.86 = 12;
+        %tmp.87 = dup %tmp.83;
+        %tmp.88 = aputv %tmp.87 %tmp.85 %tmp.86;
+        %tmp.90 = const :endYear;
+        symbol [ endYear %tmp.90 52 17 24 const ];
+        %tmp.91 = 2026;
+        %tmp.92 = dup %tmp.88;
+        %tmp.93 = aputv %tmp.92 %tmp.90 %tmp.91;
+        %tmp.95 = const :endMonth;
+        symbol [ endMonth %tmp.95 53 17 25 const ];
+        %tmp.96 = 8;
+        %tmp.97 = dup %tmp.93;
+        %tmp.98 = aputv %tmp.97 %tmp.95 %tmp.96;
+        %tmp.100 = const :endDay;
+        symbol [ endDay %tmp.100 54 17 23 const ];
+        %tmp.101 = 12;
+        %tmp.102 = dup %tmp.98;
+        %tmp.103 = aputv %tmp.102 %tmp.100 %tmp.101;
+        %tmp.105 = const :startHour;
+        symbol [ startHour %tmp.105 56 17 26 const ];
+        %tmp.106 = 18;
+        %tmp.107 = dup %tmp.103;
+        %tmp.108 = aputv %tmp.107 %tmp.105 %tmp.106;
+        %tmp.110 = const :startMinute;
+        symbol [ startMinute %tmp.110 57 17 28 const ];
+        %tmp.111 = 0;
+        %tmp.112 = dup %tmp.108;
+        %tmp.113 = aputv %tmp.112 %tmp.110 %tmp.111;
+        %tmp.115 = const :endHour;
+        symbol [ endHour %tmp.115 59 17 24 const ];
+        %tmp.116 = 20;
+        %tmp.117 = dup %tmp.113;
+        %tmp.118 = aputv %tmp.117 %tmp.115 %tmp.116;
+        %tmp.120 = const :endMinute;
+        symbol [ endMinute %tmp.120 60 17 26 const ];
+        %tmp.121 = 0;
+        %tmp.122 = dup %tmp.118;
+        %tmp.123 = aputv %tmp.122 %tmp.120 %tmp.121;
+        %tmp.125 = const :resource;
+        symbol [ resource %tmp.125 62 17 25 const ];
+        symbol [ Rez %tmp.127 62 29 32 ];
+        %tmp.127 = getv ? :Rez;
+        symbol [ Drawables %tmp.128 62 33 42 ];
+        %tmp.128 = getv %tmp.127 :Drawables;
+        symbol [ eclipseSolar %tmp.129 62 43 55 ];
+        %tmp.129 = getv %tmp.128 :eclipseSolar;
+        %tmp.130 = dup %tmp.123;
+        %tmp.131 = aputv %tmp.130 %tmp.125 %tmp.129;
+        %tmp.132 = dup %tmp.67;
+        %tmp.133 = aputv %tmp.132 1 %tmp.131;
+        ret %tmp.133;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_22_36_65_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 70; @symbol_functiondef = [getZodiacEvents,70,20,35]; ]
+    static
+    function getZodiacEvents() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_70_38_93_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 72 8 ]
+        %tmp.1 = newa 1;
+        %tmp.2 = newd 12;
+        %tmp.4 = const :priority;
+        symbol [ priority %tmp.4 74 17 25 const ];
+        %tmp.5 = 1;
+        %tmp.6 = dup %tmp.2;
+        %tmp.7 = aputv %tmp.6 %tmp.4 %tmp.5;
+        %tmp.9 = const :startYear;
+        symbol [ startYear %tmp.9 76 17 26 const ];
+        %tmp.10 = null;
+        %tmp.11 = dup %tmp.7;
+        %tmp.12 = aputv %tmp.11 %tmp.9 %tmp.10;
+        %tmp.14 = const :startMonth;
+        symbol [ startMonth %tmp.14 77 17 27 const ];
+        %tmp.15 = 2;
+        %tmp.16 = dup %tmp.12;
+        %tmp.17 = aputv %tmp.16 %tmp.14 %tmp.15;
+        %tmp.19 = const :startDay;
+        symbol [ startDay %tmp.19 78 17 25 const ];
+        %tmp.20 = 22;
+        %tmp.21 = dup %tmp.17;
+        %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+        %tmp.24 = const :endYear;
+        symbol [ endYear %tmp.24 80 17 24 const ];
+        %tmp.25 = null;
+        %tmp.26 = dup %tmp.22;
+        %tmp.27 = aputv %tmp.26 %tmp.24 %tmp.25;
+        %tmp.29 = const :endMonth;
+        symbol [ endMonth %tmp.29 81 17 25 const ];
+        %tmp.30 = 2;
+        %tmp.31 = dup %tmp.27;
+        %tmp.32 = aputv %tmp.31 %tmp.29 %tmp.30;
+        %tmp.34 = const :endDay;
+        symbol [ endDay %tmp.34 82 17 23 const ];
+        %tmp.35 = 22;
+        %tmp.36 = dup %tmp.32;
+        %tmp.37 = aputv %tmp.36 %tmp.34 %tmp.35;
+        %tmp.39 = const :startHour;
+        symbol [ startHour %tmp.39 84 17 26 const ];
+        %tmp.40 = null;
+        %tmp.41 = dup %tmp.37;
+        %tmp.42 = aputv %tmp.41 %tmp.39 %tmp.40;
+        %tmp.44 = const :startMinute;
+        symbol [ startMinute %tmp.44 85 17 28 const ];
+        %tmp.45 = null;
+        %tmp.46 = dup %tmp.42;
+        %tmp.47 = aputv %tmp.46 %tmp.44 %tmp.45;
+        %tmp.49 = const :endHour;
+        symbol [ endHour %tmp.49 87 17 24 const ];
+        %tmp.50 = null;
+        %tmp.51 = dup %tmp.47;
+        %tmp.52 = aputv %tmp.51 %tmp.49 %tmp.50;
+        %tmp.54 = const :endMinute;
+        symbol [ endMinute %tmp.54 88 17 26 const ];
+        %tmp.55 = null;
+        %tmp.56 = dup %tmp.52;
+        %tmp.57 = aputv %tmp.56 %tmp.54 %tmp.55;
+        %tmp.59 = const :resource;
+        symbol [ resource %tmp.59 90 17 25 const ];
+        symbol [ Rez %tmp.61 90 29 32 ];
+        %tmp.61 = getv ? :Rez;
+        symbol [ Drawables %tmp.62 90 33 42 ];
+        %tmp.62 = getv %tmp.61 :Drawables;
+        symbol [ birthday %tmp.63 90 43 51 ];
+        %tmp.63 = getv %tmp.62 :birthday;
+        %tmp.64 = dup %tmp.57;
+        %tmp.65 = aputv %tmp.64 %tmp.59 %tmp.63;
+        %tmp.66 = dup %tmp.1;
+        %tmp.67 = aputv %tmp.66 0 %tmp.65;
+        ret %tmp.67;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_70_38_93_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 100; @symbol_functiondef = [isLeapYear,100,20,30]; @symbol_param<0> = [year,100,31,35]; ]
+    static
+    function isLeapYear(year) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_100_37_107_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 102 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_100_37_107_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_100_37_107_4_stop" ]
+        %yearNumber.1 = local;
+        symbol [ yearNumber %yearNumber.1 102 12 22 ];
+        %tmp.1 = lgetv %year;
+        symbol [ year %tmp.1 102 25 29 ];
+        symbol [ toNumber %tmp.2 102 30 38 ];
+        %tmp.2 = getv function %tmp.1 :toNumber;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %yearNumber.1 %tmp.3;
+        symbol [ yearNumber %yearNumber.1 102 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 104 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_104_15_106_34_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_104_16_105_36_begin:
+        %tmp.4 = lgetv %yearNumber.1;
+        symbol [ yearNumber %tmp.4 104 16 26 ];
+        %tmp.5 = 4;
+        %tmp.6 = mod %tmp.4 %tmp.5;
+        %tmp.7 = 0;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        %tmp.9 = dup %tmp.8;
+        bf %tmp.9 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_105_16_105_36_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_105_16_105_36_true:
+        %tmp.10 = lgetv %yearNumber.1;
+        symbol [ yearNumber %tmp.10 105 16 26 ];
+        %tmp.11 = 100;
+        %tmp.12 = mod %tmp.10 %tmp.11;
+        %tmp.13 = 0;
+        %tmp.14 = ne %tmp.12 %tmp.13;
+        %tmp.15 = and %tmp.8 %tmp.14;
+        push %tmp.15;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_105_16_105_36_end:
+        %tmp.16 = phi [%tmp.9 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_104_16_105_36_begin] [%tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_105_16_105_36_true] [%tmp.16 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_105_16_105_36_end];
+        %tmp.17 = dup %tmp.16;
+        bt %tmp.17 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_106_12_106_34_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_106_12_106_34_false:
+        %tmp.18 = lgetv %yearNumber.1;
+        symbol [ yearNumber %tmp.18 106 13 23 ];
+        %tmp.19 = 400;
+        %tmp.20 = mod %tmp.18 %tmp.19;
+        %tmp.21 = 0;
+        %tmp.22 = eq %tmp.20 %tmp.21;
+        %tmp.23 = or %tmp.16 %tmp.22;
+        push %tmp.23;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_106_12_106_34_end:
+        %tmp.24 = phi [%tmp.17 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_104_15_106_34_begin] [%tmp.23 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_106_12_106_34_false] [%tmp.24 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_106_12_106_34_end];
+        ret %tmp.24;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_100_37_107_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 110; @symbol_functiondef = [getDayOfYear,110,20,32]; @symbol_param<0> = [month,110,33,38]; @symbol_param<1> = [day,110,40,43]; @symbol_param<2> = [year,110,45,49]; ]
+    static
+    function getDayOfYear(month, day, year) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 112 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop" ]
+        %monthNumber.1 = local;
+        symbol [ monthNumber %monthNumber.1 112 12 23 ];
+        %tmp.1 = lgetv %month;
+        symbol [ month %tmp.1 112 26 31 ];
+        symbol [ toNumber %tmp.2 112 32 40 ];
+        %tmp.2 = getv function %tmp.1 :toNumber;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %monthNumber.1 %tmp.3;
+        symbol [ monthNumber %monthNumber.1 112 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 113 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop" ]
+        %dayNumber.2 = local;
+        symbol [ dayNumber %dayNumber.2 113 12 21 ];
+        %tmp.4 = lgetv %day;
+        symbol [ day %tmp.4 113 24 27 ];
+        symbol [ toNumber %tmp.5 113 28 36 ];
+        %tmp.5 = getv function %tmp.4 :toNumber;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %dayNumber.2 %tmp.6;
+        symbol [ dayNumber %dayNumber.2 113 12 21 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 114 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop" ]
+        %yearNumber.3 = local;
+        symbol [ yearNumber %yearNumber.3 114 12 22 ];
+        %tmp.7 = lgetv %year;
+        symbol [ year %tmp.7 114 25 29 ];
+        symbol [ toNumber %tmp.8 114 30 38 ];
+        %tmp.8 = getv function %tmp.7 :toNumber;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        lputv %yearNumber.3 %tmp.9;
+        symbol [ yearNumber %yearNumber.3 114 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 116 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop" ]
+        %daysBeforeMonth.4 = local;
+        symbol [ daysBeforeMonth %daysBeforeMonth.4 116 12 27 ];
+        %tmp.10 = newa 12;
+        %tmp.11 = 0;
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = 31;
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        %tmp.17 = 59;
+        %tmp.18 = dup %tmp.16;
+        %tmp.19 = aputv %tmp.18 2 %tmp.17;
+        %tmp.20 = 90;
+        %tmp.21 = dup %tmp.19;
+        %tmp.22 = aputv %tmp.21 3 %tmp.20;
+        %tmp.23 = 120;
+        %tmp.24 = dup %tmp.22;
+        %tmp.25 = aputv %tmp.24 4 %tmp.23;
+        %tmp.26 = 151;
+        %tmp.27 = dup %tmp.25;
+        %tmp.28 = aputv %tmp.27 5 %tmp.26;
+        %tmp.29 = 181;
+        %tmp.30 = dup %tmp.28;
+        %tmp.31 = aputv %tmp.30 6 %tmp.29;
+        %tmp.32 = 212;
+        %tmp.33 = dup %tmp.31;
+        %tmp.34 = aputv %tmp.33 7 %tmp.32;
+        %tmp.35 = 243;
+        %tmp.36 = dup %tmp.34;
+        %tmp.37 = aputv %tmp.36 8 %tmp.35;
+        %tmp.38 = 273;
+        %tmp.39 = dup %tmp.37;
+        %tmp.40 = aputv %tmp.39 9 %tmp.38;
+        %tmp.41 = 304;
+        %tmp.42 = dup %tmp.40;
+        %tmp.43 = aputv %tmp.42 10 %tmp.41;
+        %tmp.44 = 334;
+        %tmp.45 = dup %tmp.43;
+        %tmp.46 = aputv %tmp.45 11 %tmp.44;
+        lputv %daysBeforeMonth.4 %tmp.46;
+        symbol [ daysBeforeMonth %daysBeforeMonth.4 116 12 27 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 131 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop" ]
+        %dayOfYear.5 = local;
+        symbol [ dayOfYear %dayOfYear.5 131 12 21 ];
+        %tmp.47 = lgetv %daysBeforeMonth.4;
+        symbol [ daysBeforeMonth %tmp.47 132 12 27 ];
+        %tmp.48 = lgetv %monthNumber.1;
+        symbol [ monthNumber %tmp.48 132 28 39 ];
+        %tmp.49 = 1;
+        %tmp.50 = sub %tmp.48 %tmp.49;
+        %tmp.51 = agetv %tmp.47 %tmp.50;
+        %tmp.52 = lgetv %dayNumber.2;
+        symbol [ dayNumber %tmp.52 133 12 21 ];
+        %tmp.53 = add %tmp.51 %tmp.52;
+        lputv %dayOfYear.5 %tmp.53;
+        symbol [ dayOfYear %dayOfYear.5 131 12 21 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 135 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_12_136_47_begin:
+        %tmp.54 = lgetv %monthNumber.1;
+        symbol [ monthNumber %tmp.54 135 12 23 ];
+        %tmp.55 = 2;
+        %tmp.56 = gt %tmp.54 %tmp.55;
+        bf %tmp.56 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_12_136_47_true:
+        symbol [ SpecialEvents %tmp.58 136 12 25 ];
+        %tmp.58 = getv ? :SpecialEvents;
+        symbol [ isLeapYear %tmp.59 136 26 36 ];
+        %tmp.59 = getv function %tmp.58 :isLeapYear;
+        %tmp.60 = lgetv %yearNumber.3;
+        symbol [ yearNumber %tmp.60 136 37 47 ];
+        %tmp.61 = invoke %tmp.58 %tmp.59(%tmp.60);
+        push %tmp.61;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_12_136_47_end:
+        %tmp.62 = phi [%tmp.56 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_12_136_47_begin] [%tmp.61 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_12_136_47_true] [%tmp.62 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_12_136_47_end];
+        bf %tmp.62 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_50_139_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 138 12 ]
+        %tmp.65 = lgetv %dayOfYear.5;
+        symbol [ dayOfYear %tmp.65 138 12 21 ];
+        %tmp.66 = add %tmp.65 1;
+        lputv %dayOfYear.5 %tmp.66;
+        symbol [ dayOfYear %dayOfYear.5 138 12 21 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_136_50_139_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_135_8_139_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 141 8 ]
+        %tmp.67 = lgetv %dayOfYear.5;
+        symbol [ dayOfYear %tmp.67 141 15 24 ];
+        ret %tmp.67;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_110_51_142_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 147; @symbol_functiondef = [isEventDateActive,147,20,37]; @symbol_param<0> = [event,147,38,43]; @symbol_param<1> = [nowInfo,147,45,52]; ]
+    static
+    function isEventDateActive(event, nowInfo) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 150 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_153_30_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_152_32_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_151_32_begin:
+        %tmp.1 = lgetv %event;
+        symbol [ event %tmp.1 150 12 17 ];
+        %tmp.3 = const :startMonth;
+        symbol [ startMonth %tmp.3 150 19 29 const ];
+        %tmp.4 = agetv %tmp.1 %tmp.3;
+        %tmp.5 = null;
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_151_12_151_32_true:
+        %tmp.7 = lgetv %event;
+        symbol [ event %tmp.7 151 12 17 ];
+        %tmp.9 = const :startDay;
+        symbol [ startDay %tmp.9 151 19 27 const ];
+        %tmp.10 = agetv %tmp.7 %tmp.9;
+        %tmp.11 = null;
+        %tmp.12 = eq %tmp.10 %tmp.11;
+        push %tmp.12;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_151_12_151_32_end:
+        %tmp.13 = phi [%tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_151_32_begin] [%tmp.12 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_151_12_151_32_true] [%tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_151_12_151_32_end];
+        bf %tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_152_12_152_32_true:
+        %tmp.14 = lgetv %event;
+        symbol [ event %tmp.14 152 12 17 ];
+        %tmp.16 = const :endMonth;
+        symbol [ endMonth %tmp.16 152 19 27 const ];
+        %tmp.17 = agetv %tmp.14 %tmp.16;
+        %tmp.18 = null;
+        %tmp.19 = eq %tmp.17 %tmp.18;
+        push %tmp.19;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_152_12_152_32_end:
+        %tmp.20 = phi [%tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_152_32_begin] [%tmp.19 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_152_12_152_32_true] [%tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_152_12_152_32_end];
+        bf %tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_12_153_30_true:
+        %tmp.21 = lgetv %event;
+        symbol [ event %tmp.21 153 12 17 ];
+        %tmp.23 = const :endDay;
+        symbol [ endDay %tmp.23 153 19 25 const ];
+        %tmp.24 = agetv %tmp.21 %tmp.23;
+        %tmp.25 = null;
+        %tmp.26 = eq %tmp.24 %tmp.25;
+        push %tmp.26;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_12_153_30_end:
+        %tmp.27 = phi [%tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_12_153_30_begin] [%tmp.26 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_12_153_30_true] [%tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_12_153_30_end];
+        bf %tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_36_156_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 155 12 ]
+        %tmp.28 = true;
+        ret %tmp.28;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_153_36_156_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_150_8_156_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 159 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_12_160_31_begin:
+        %tmp.29 = lgetv %event;
+        symbol [ event %tmp.29 159 12 17 ];
+        %tmp.31 = const :startYear;
+        symbol [ startYear %tmp.31 159 19 28 const ];
+        %tmp.32 = agetv %tmp.29 %tmp.31;
+        %tmp.33 = null;
+        %tmp.34 = ne %tmp.32 %tmp.33;
+        bt %tmp.34 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_12_160_31_false:
+        %tmp.35 = lgetv %event;
+        symbol [ event %tmp.35 160 12 17 ];
+        %tmp.37 = const :endYear;
+        symbol [ endYear %tmp.37 160 19 26 const ];
+        %tmp.38 = agetv %tmp.35 %tmp.37;
+        %tmp.39 = null;
+        %tmp.40 = ne %tmp.38 %tmp.39;
+        push %tmp.40;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_12_160_31_end:
+        %tmp.41 = phi [%tmp.34 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_12_160_31_begin] [%tmp.40 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_12_160_31_false] [%tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_12_160_31_end];
+        bf %tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 162 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %nowYear.1 = local;
+        symbol [ nowYear %nowYear.1 162 16 23 ];
+        %tmp.42 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.42 162 26 33 ];
+        symbol [ year %tmp.43 162 34 38 ];
+        %tmp.43 = getv %tmp.42 :year;
+        symbol [ toNumber %tmp.44 162 39 47 ];
+        %tmp.44 = getv function %tmp.43 :toNumber;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        lputv %nowYear.1 %tmp.45;
+        symbol [ nowYear %nowYear.1 162 16 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 163 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %nowMonth.2 = local;
+        symbol [ nowMonth %nowMonth.2 163 16 24 ];
+        %tmp.46 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.46 163 27 34 ];
+        symbol [ month %tmp.47 163 35 40 ];
+        %tmp.47 = getv %tmp.46 :month;
+        symbol [ toNumber %tmp.48 163 41 49 ];
+        %tmp.48 = getv function %tmp.47 :toNumber;
+        %tmp.49 = invoke %tmp.47 %tmp.48();
+        lputv %nowMonth.2 %tmp.49;
+        symbol [ nowMonth %nowMonth.2 163 16 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 164 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %nowDay.3 = local;
+        symbol [ nowDay %nowDay.3 164 16 22 ];
+        %tmp.50 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.50 164 25 32 ];
+        symbol [ day %tmp.51 164 33 36 ];
+        %tmp.51 = getv %tmp.50 :day;
+        symbol [ toNumber %tmp.52 164 37 45 ];
+        %tmp.52 = getv function %tmp.51 :toNumber;
+        %tmp.53 = invoke %tmp.51 %tmp.52();
+        lputv %nowDay.3 %tmp.53;
+        symbol [ nowDay %nowDay.3 164 16 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 166 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %startDate.4 = local;
+        symbol [ startDate %startDate.4 166 16 25 ];
+        %tmp.54 = lgetv %event;
+        symbol [ event %tmp.54 167 16 21 ];
+        %tmp.56 = const :startYear;
+        symbol [ startYear %tmp.56 167 23 32 const ];
+        %tmp.57 = agetv %tmp.54 %tmp.56;
+        %tmp.58 = 10000;
+        %tmp.59 = mul %tmp.57 %tmp.58;
+        %tmp.60 = lgetv %event;
+        symbol [ event %tmp.60 168 16 21 ];
+        %tmp.62 = const :startMonth;
+        symbol [ startMonth %tmp.62 168 23 33 const ];
+        %tmp.63 = agetv %tmp.60 %tmp.62;
+        %tmp.64 = 100;
+        %tmp.65 = mul %tmp.63 %tmp.64;
+        %tmp.66 = add %tmp.59 %tmp.65;
+        %tmp.67 = lgetv %event;
+        symbol [ event %tmp.67 169 16 21 ];
+        %tmp.69 = const :startDay;
+        symbol [ startDay %tmp.69 169 23 31 const ];
+        %tmp.70 = agetv %tmp.67 %tmp.69;
+        %tmp.71 = add %tmp.66 %tmp.70;
+        lputv %startDate.4 %tmp.71;
+        symbol [ startDate %startDate.4 166 16 25 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 171 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %endDate.5 = local;
+        symbol [ endDate %endDate.5 171 16 23 ];
+        %tmp.72 = lgetv %event;
+        symbol [ event %tmp.72 172 16 21 ];
+        %tmp.74 = const :endYear;
+        symbol [ endYear %tmp.74 172 23 30 const ];
+        %tmp.75 = agetv %tmp.72 %tmp.74;
+        %tmp.76 = 10000;
+        %tmp.77 = mul %tmp.75 %tmp.76;
+        %tmp.78 = lgetv %event;
+        symbol [ event %tmp.78 173 16 21 ];
+        %tmp.80 = const :endMonth;
+        symbol [ endMonth %tmp.80 173 23 31 const ];
+        %tmp.81 = agetv %tmp.78 %tmp.80;
+        %tmp.82 = 100;
+        %tmp.83 = mul %tmp.81 %tmp.82;
+        %tmp.84 = add %tmp.77 %tmp.83;
+        %tmp.85 = lgetv %event;
+        symbol [ event %tmp.85 174 16 21 ];
+        %tmp.87 = const :endDay;
+        symbol [ endDay %tmp.87 174 23 29 const ];
+        %tmp.88 = agetv %tmp.85 %tmp.87;
+        %tmp.89 = add %tmp.84 %tmp.88;
+        lputv %endDate.5 %tmp.89;
+        symbol [ endDate %endDate.5 171 16 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 176 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop" ]
+        %nowDate.6 = local;
+        symbol [ nowDate %nowDate.6 176 16 23 ];
+        %tmp.90 = lgetv %nowYear.1;
+        symbol [ nowYear %tmp.90 177 16 23 ];
+        %tmp.91 = 10000;
+        %tmp.92 = mul %tmp.90 %tmp.91;
+        %tmp.93 = lgetv %nowMonth.2;
+        symbol [ nowMonth %tmp.93 178 16 24 ];
+        %tmp.94 = 100;
+        %tmp.95 = mul %tmp.93 %tmp.94;
+        %tmp.96 = add %tmp.92 %tmp.95;
+        %tmp.97 = lgetv %nowDay.3;
+        symbol [ nowDay %tmp.97 179 16 22 ];
+        %tmp.98 = add %tmp.96 %tmp.97;
+        lputv %nowDate.6 %tmp.98;
+        symbol [ nowDate %nowDate.6 176 16 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 181 12 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_181_19_182_27_begin:
+        %tmp.99 = lgetv %nowDate.6;
+        symbol [ nowDate %tmp.99 181 19 26 ];
+        %tmp.100 = lgetv %startDate.4;
+        symbol [ startDate %tmp.100 181 30 39 ];
+        %tmp.101 = gte %tmp.99 %tmp.100;
+        %tmp.102 = dup %tmp.101;
+        bf %tmp.102 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_182_16_182_27_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_182_16_182_27_true:
+        %tmp.103 = lgetv %nowDate.6;
+        symbol [ nowDate %tmp.103 182 16 23 ];
+        %tmp.104 = lgetv %endDate.5;
+        symbol [ endDate %tmp.104 182 27 34 ];
+        %tmp.105 = lte %tmp.103 %tmp.104;
+        %tmp.106 = and %tmp.101 %tmp.105;
+        push %tmp.106;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_182_16_182_27_end:
+        %tmp.107 = phi [%tmp.102 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_181_19_182_27_begin] [%tmp.106 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_182_16_182_27_true] [%tmp.107 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_182_16_182_27_end];
+        ret %tmp.107;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_160_37_183_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_159_8_183_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 186 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_stop" ]
+        %nowDayOfYear.7 = local;
+        symbol [ nowDayOfYear %nowDayOfYear.7 186 12 24 ];
+        symbol [ SpecialEvents %tmp.109 186 27 40 ];
+        %tmp.109 = getv ? :SpecialEvents;
+        symbol [ getDayOfYear %tmp.110 186 41 53 ];
+        %tmp.110 = getv function %tmp.109 :getDayOfYear;
+        %tmp.111 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.111 187 12 19 ];
+        symbol [ month %tmp.112 187 20 25 ];
+        %tmp.112 = getv %tmp.111 :month;
+        %tmp.113 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.113 188 12 19 ];
+        symbol [ day %tmp.114 188 20 23 ];
+        %tmp.114 = getv %tmp.113 :day;
+        %tmp.115 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.115 189 12 19 ];
+        symbol [ year %tmp.116 189 20 24 ];
+        %tmp.116 = getv %tmp.115 :year;
+        %tmp.117 = invoke %tmp.109 %tmp.110(%tmp.112, %tmp.114, %tmp.116);
+        lputv %nowDayOfYear.7 %tmp.117;
+        symbol [ nowDayOfYear %nowDayOfYear.7 186 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 192 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_stop" ]
+        %startDayOfYear.8 = local;
+        symbol [ startDayOfYear %startDayOfYear.8 192 12 26 ];
+        symbol [ SpecialEvents %tmp.119 192 29 42 ];
+        %tmp.119 = getv ? :SpecialEvents;
+        symbol [ getDayOfYear %tmp.120 192 43 55 ];
+        %tmp.120 = getv function %tmp.119 :getDayOfYear;
+        %tmp.121 = lgetv %event;
+        symbol [ event %tmp.121 193 12 17 ];
+        %tmp.123 = const :startMonth;
+        symbol [ startMonth %tmp.123 193 19 29 const ];
+        %tmp.124 = agetv %tmp.121 %tmp.123;
+        %tmp.125 = lgetv %event;
+        symbol [ event %tmp.125 194 12 17 ];
+        %tmp.127 = const :startDay;
+        symbol [ startDay %tmp.127 194 19 27 const ];
+        %tmp.128 = agetv %tmp.125 %tmp.127;
+        %tmp.129 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.129 195 12 19 ];
+        symbol [ year %tmp.130 195 20 24 ];
+        %tmp.130 = getv %tmp.129 :year;
+        %tmp.131 = invoke %tmp.119 %tmp.120(%tmp.124, %tmp.128, %tmp.130);
+        lputv %startDayOfYear.8 %tmp.131;
+        symbol [ startDayOfYear %startDayOfYear.8 192 12 26 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 198 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_stop" ]
+        %endDayOfYear.9 = local;
+        symbol [ endDayOfYear %endDayOfYear.9 198 12 24 ];
+        symbol [ SpecialEvents %tmp.133 198 27 40 ];
+        %tmp.133 = getv ? :SpecialEvents;
+        symbol [ getDayOfYear %tmp.134 198 41 53 ];
+        %tmp.134 = getv function %tmp.133 :getDayOfYear;
+        %tmp.135 = lgetv %event;
+        symbol [ event %tmp.135 199 12 17 ];
+        %tmp.137 = const :endMonth;
+        symbol [ endMonth %tmp.137 199 19 27 const ];
+        %tmp.138 = agetv %tmp.135 %tmp.137;
+        %tmp.139 = lgetv %event;
+        symbol [ event %tmp.139 200 12 17 ];
+        %tmp.141 = const :endDay;
+        symbol [ endDay %tmp.141 200 19 25 const ];
+        %tmp.142 = agetv %tmp.139 %tmp.141;
+        %tmp.143 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.143 201 12 19 ];
+        symbol [ year %tmp.144 201 20 24 ];
+        %tmp.144 = getv %tmp.143 :year;
+        %tmp.145 = invoke %tmp.133 %tmp.134(%tmp.138, %tmp.142, %tmp.144);
+        lputv %endDayOfYear.9 %tmp.145;
+        symbol [ endDayOfYear %endDayOfYear.9 198 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 204 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_8_207_8_if_stmt:
+        %tmp.146 = lgetv %startDayOfYear.8;
+        symbol [ startDayOfYear %tmp.146 204 12 26 ];
+        %tmp.147 = lgetv %endDayOfYear.9;
+        symbol [ endDayOfYear %tmp.147 204 30 42 ];
+        %tmp.148 = lte %tmp.146 %tmp.147;
+        bf %tmp.148 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_8_207_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_8_207_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_44_207_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 205 12 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_205_19_206_32_begin:
+        %tmp.149 = lgetv %nowDayOfYear.7;
+        symbol [ nowDayOfYear %tmp.149 205 19 31 ];
+        %tmp.150 = lgetv %startDayOfYear.8;
+        symbol [ startDayOfYear %tmp.150 205 35 49 ];
+        %tmp.151 = gte %tmp.149 %tmp.150;
+        %tmp.152 = dup %tmp.151;
+        bf %tmp.152 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_206_16_206_32_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_206_16_206_32_true:
+        %tmp.153 = lgetv %nowDayOfYear.7;
+        symbol [ nowDayOfYear %tmp.153 206 16 28 ];
+        %tmp.154 = lgetv %endDayOfYear.9;
+        symbol [ endDayOfYear %tmp.154 206 32 44 ];
+        %tmp.155 = lte %tmp.153 %tmp.154;
+        %tmp.156 = and %tmp.151 %tmp.155;
+        push %tmp.156;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_206_16_206_32_end:
+        %tmp.157 = phi [%tmp.152 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_205_19_206_32_begin] [%tmp.156 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_206_16_206_32_true] [%tmp.157 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_206_16_206_32_end];
+        ret %tmp.157;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_44_207_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_8_207_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_204_8_207_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 210 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_210_15_211_28_begin:
+        %tmp.158 = lgetv %nowDayOfYear.7;
+        symbol [ nowDayOfYear %tmp.158 210 15 27 ];
+        %tmp.159 = lgetv %startDayOfYear.8;
+        symbol [ startDayOfYear %tmp.159 210 31 45 ];
+        %tmp.160 = gte %tmp.158 %tmp.159;
+        %tmp.161 = dup %tmp.160;
+        bt %tmp.161 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_211_12_211_28_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_211_12_211_28_false:
+        %tmp.162 = lgetv %nowDayOfYear.7;
+        symbol [ nowDayOfYear %tmp.162 211 12 24 ];
+        %tmp.163 = lgetv %endDayOfYear.9;
+        symbol [ endDayOfYear %tmp.163 211 28 40 ];
+        %tmp.164 = lte %tmp.162 %tmp.163;
+        %tmp.165 = or %tmp.160 %tmp.164;
+        push %tmp.165;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_211_12_211_28_end:
+        %tmp.166 = phi [%tmp.161 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_210_15_211_28_begin] [%tmp.165 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_211_12_211_28_false] [%tmp.166 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_211_12_211_28_end];
+        ret %tmp.166;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_147_54_212_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 217; @symbol_functiondef = [isEventTimeActive,217,20,37]; @symbol_param<0> = [event,217,38,43]; @symbol_param<1> = [nowInfo,217,45,52]; ]
+    static
+    function isEventTimeActive(event, nowInfo) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 220 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_223_33_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_222_31_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_221_35_begin:
+        %tmp.1 = lgetv %event;
+        symbol [ event %tmp.1 220 12 17 ];
+        %tmp.3 = const :startHour;
+        symbol [ startHour %tmp.3 220 19 28 const ];
+        %tmp.4 = agetv %tmp.1 %tmp.3;
+        %tmp.5 = null;
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bt %tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_221_12_221_35_false:
+        %tmp.7 = lgetv %event;
+        symbol [ event %tmp.7 221 12 17 ];
+        %tmp.9 = const :startMinute;
+        symbol [ startMinute %tmp.9 221 19 30 const ];
+        %tmp.10 = agetv %tmp.7 %tmp.9;
+        %tmp.11 = null;
+        %tmp.12 = eq %tmp.10 %tmp.11;
+        push %tmp.12;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_221_12_221_35_end:
+        %tmp.13 = phi [%tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_221_35_begin] [%tmp.12 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_221_12_221_35_false] [%tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_221_12_221_35_end];
+        bt %tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_222_12_222_31_false:
+        %tmp.14 = lgetv %event;
+        symbol [ event %tmp.14 222 12 17 ];
+        %tmp.16 = const :endHour;
+        symbol [ endHour %tmp.16 222 19 26 const ];
+        %tmp.17 = agetv %tmp.14 %tmp.16;
+        %tmp.18 = null;
+        %tmp.19 = eq %tmp.17 %tmp.18;
+        push %tmp.19;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_222_12_222_31_end:
+        %tmp.20 = phi [%tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_222_31_begin] [%tmp.19 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_222_12_222_31_false] [%tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_222_12_222_31_end];
+        bt %tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_12_223_33_false:
+        %tmp.21 = lgetv %event;
+        symbol [ event %tmp.21 223 12 17 ];
+        %tmp.23 = const :endMinute;
+        symbol [ endMinute %tmp.23 223 19 28 const ];
+        %tmp.24 = agetv %tmp.21 %tmp.23;
+        %tmp.25 = null;
+        %tmp.26 = eq %tmp.24 %tmp.25;
+        push %tmp.26;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_12_223_33_end:
+        %tmp.27 = phi [%tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_12_223_33_begin] [%tmp.26 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_12_223_33_false] [%tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_12_223_33_end];
+        bf %tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_39_226_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 225 12 ]
+        %tmp.28 = true;
+        ret %tmp.28;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_223_39_226_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_220_8_226_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 228 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_stop" ]
+        %nowMinutes.1 = local;
+        symbol [ nowMinutes %nowMinutes.1 228 12 22 ];
+        %tmp.29 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.29 229 12 19 ];
+        symbol [ hour %tmp.30 229 20 24 ];
+        %tmp.30 = getv %tmp.29 :hour;
+        %tmp.31 = 60;
+        %tmp.32 = mul %tmp.30 %tmp.31;
+        %tmp.33 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.33 230 12 19 ];
+        symbol [ min %tmp.34 230 20 23 ];
+        %tmp.34 = getv %tmp.33 :min;
+        %tmp.35 = add %tmp.32 %tmp.34;
+        lputv %nowMinutes.1 %tmp.35;
+        symbol [ nowMinutes %nowMinutes.1 228 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 232 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_stop" ]
+        %startMinutes.2 = local;
+        symbol [ startMinutes %startMinutes.2 232 12 24 ];
+        %tmp.36 = lgetv %event;
+        symbol [ event %tmp.36 233 12 17 ];
+        %tmp.38 = const :startHour;
+        symbol [ startHour %tmp.38 233 19 28 const ];
+        %tmp.39 = agetv %tmp.36 %tmp.38;
+        %tmp.40 = 60;
+        %tmp.41 = mul %tmp.39 %tmp.40;
+        %tmp.42 = lgetv %event;
+        symbol [ event %tmp.42 234 12 17 ];
+        %tmp.44 = const :startMinute;
+        symbol [ startMinute %tmp.44 234 19 30 const ];
+        %tmp.45 = agetv %tmp.42 %tmp.44;
+        %tmp.46 = add %tmp.41 %tmp.45;
+        lputv %startMinutes.2 %tmp.46;
+        symbol [ startMinutes %startMinutes.2 232 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 236 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_stop" ]
+        %endMinutes.3 = local;
+        symbol [ endMinutes %endMinutes.3 236 12 22 ];
+        %tmp.47 = lgetv %event;
+        symbol [ event %tmp.47 237 12 17 ];
+        %tmp.49 = const :endHour;
+        symbol [ endHour %tmp.49 237 19 26 const ];
+        %tmp.50 = agetv %tmp.47 %tmp.49;
+        %tmp.51 = 60;
+        %tmp.52 = mul %tmp.50 %tmp.51;
+        %tmp.53 = lgetv %event;
+        symbol [ event %tmp.53 238 12 17 ];
+        %tmp.55 = const :endMinute;
+        symbol [ endMinute %tmp.55 238 19 28 const ];
+        %tmp.56 = agetv %tmp.53 %tmp.55;
+        %tmp.57 = add %tmp.52 %tmp.56;
+        lputv %endMinutes.3 %tmp.57;
+        symbol [ endMinutes %endMinutes.3 236 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 240 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_8_243_8_if_stmt:
+        %tmp.58 = lgetv %startMinutes.2;
+        symbol [ startMinutes %tmp.58 240 12 24 ];
+        %tmp.59 = lgetv %endMinutes.3;
+        symbol [ endMinutes %tmp.59 240 28 38 ];
+        %tmp.60 = lte %tmp.58 %tmp.59;
+        bf %tmp.60 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_8_243_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_8_243_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_40_243_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 241 12 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_241_19_242_30_begin:
+        %tmp.61 = lgetv %nowMinutes.1;
+        symbol [ nowMinutes %tmp.61 241 19 29 ];
+        %tmp.62 = lgetv %startMinutes.2;
+        symbol [ startMinutes %tmp.62 241 33 45 ];
+        %tmp.63 = gte %tmp.61 %tmp.62;
+        %tmp.64 = dup %tmp.63;
+        bf %tmp.64 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_242_16_242_30_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_242_16_242_30_true:
+        %tmp.65 = lgetv %nowMinutes.1;
+        symbol [ nowMinutes %tmp.65 242 16 26 ];
+        %tmp.66 = lgetv %endMinutes.3;
+        symbol [ endMinutes %tmp.66 242 30 40 ];
+        %tmp.67 = lte %tmp.65 %tmp.66;
+        %tmp.68 = and %tmp.63 %tmp.67;
+        push %tmp.68;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_242_16_242_30_end:
+        %tmp.69 = phi [%tmp.64 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_241_19_242_30_begin] [%tmp.68 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_242_16_242_30_true] [%tmp.69 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_242_16_242_30_end];
+        ret %tmp.69;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_40_243_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_8_243_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_240_8_243_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 246 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_246_15_247_26_begin:
+        %tmp.70 = lgetv %nowMinutes.1;
+        symbol [ nowMinutes %tmp.70 246 15 25 ];
+        %tmp.71 = lgetv %startMinutes.2;
+        symbol [ startMinutes %tmp.71 246 29 41 ];
+        %tmp.72 = gte %tmp.70 %tmp.71;
+        %tmp.73 = dup %tmp.72;
+        bt %tmp.73 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_247_12_247_26_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_247_12_247_26_false:
+        %tmp.74 = lgetv %nowMinutes.1;
+        symbol [ nowMinutes %tmp.74 247 12 22 ];
+        %tmp.75 = lgetv %endMinutes.3;
+        symbol [ endMinutes %tmp.75 247 26 36 ];
+        %tmp.76 = lte %tmp.74 %tmp.75;
+        %tmp.77 = or %tmp.72 %tmp.76;
+        push %tmp.77;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_247_12_247_26_end:
+        %tmp.78 = phi [%tmp.73 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_246_15_247_26_begin] [%tmp.77 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_247_12_247_26_false] [%tmp.78 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_247_12_247_26_end];
+        ret %tmp.78;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_217_54_248_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 251; @symbol_functiondef = [isEventActive,251,20,33]; @symbol_param<0> = [event,251,34,39]; @symbol_param<1> = [nowInfo,251,41,48]; ]
+    static
+    function isEventActive(event, nowInfo) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_251_50_258_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 253 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_8_255_8_if_stmt:
+        symbol [ SpecialEvents %tmp.2 253 13 26 ];
+        %tmp.2 = getv ? :SpecialEvents;
+        symbol [ isEventDateActive %tmp.3 253 27 44 ];
+        %tmp.3 = getv function %tmp.2 :isEventDateActive;
+        %tmp.4 = lgetv %event;
+        symbol [ event %tmp.4 253 45 50 ];
+        %tmp.5 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.5 253 52 59 ];
+        %tmp.6 = invoke %tmp.2 %tmp.3(%tmp.4, %tmp.5);
+        %tmp.7 = not %tmp.6;
+        bf %tmp.7 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_8_255_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_8_255_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_62_255_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 254 12 ]
+        %tmp.8 = false;
+        ret %tmp.8;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_62_255_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_8_255_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_253_8_255_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 257 8 ]
+        symbol [ SpecialEvents %tmp.10 257 15 28 ];
+        %tmp.10 = getv ? :SpecialEvents;
+        symbol [ isEventTimeActive %tmp.11 257 29 46 ];
+        %tmp.11 = getv function %tmp.10 :isEventTimeActive;
+        %tmp.12 = lgetv %event;
+        symbol [ event %tmp.12 257 47 52 ];
+        %tmp.13 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.13 257 54 61 ];
+        %tmp.14 = invoke %tmp.10 %tmp.11(%tmp.12, %tmp.13);
+        ret %tmp.14;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_251_50_258_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 265; @symbol_functiondef = [getHighestPriorityEvent,265,20,43]; @symbol_param<0> = [events,265,44,50]; @symbol_param<1> = [nowInfo,265,52,59]; ]
+    static
+    function getHighestPriorityEvent(events, nowInfo) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 267 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_stop" ]
+        %selectedEvent.1 = local;
+        symbol [ selectedEvent %selectedEvent.1 267 12 25 ];
+        %tmp.1 = null;
+        lputv %selectedEvent.1 %tmp.1;
+        symbol [ selectedEvent %selectedEvent.1 267 12 25 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 268 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_stop" ]
+        %selectedPriority.2 = local;
+        symbol [ selectedPriority %selectedPriority.2 268 12 28 ];
+        %tmp.2 = null;
+        lputv %selectedPriority.2 %tmp.2;
+        symbol [ selectedPriority %selectedPriority.2 268 12 28 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 270 8 ]
+        for @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_test @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_incr @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_init:
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_begin" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_end" ]
+        %i.3 = local;
+        symbol [ i %i.3 270 17 18 ];
+        %tmp.3 = 0;
+        lputv %i.3 %tmp.3;
+        symbol [ i %i.3 270 17 18 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_test:
+        %tmp.4 = lgetv %i.3;
+        symbol [ i %tmp.4 270 24 25 ];
+        %tmp.5 = lgetv %events;
+        symbol [ events %tmp.5 270 28 34 ];
+        symbol [ size %tmp.6 270 35 39 ];
+        %tmp.6 = getv function %tmp.5 :size;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = lt %tmp.4 %tmp.7;
+        bf %tmp.8 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 272 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_stop" ]
+        %event.4 = local;
+        symbol [ event %event.4 272 16 21 ];
+        %tmp.9 = lgetv %events;
+        symbol [ events %tmp.9 272 24 30 ];
+        %tmp.10 = lgetv %i.3;
+        symbol [ i %tmp.10 272 31 32 ];
+        %tmp.11 = agetv %tmp.9 %tmp.10;
+        lputv %event.4 %tmp.11;
+        symbol [ event %event.4 272 16 21 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 274 12 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_12_276_12_if_stmt:
+        symbol [ SpecialEvents %tmp.13 274 17 30 ];
+        %tmp.13 = getv ? :SpecialEvents;
+        symbol [ isEventActive %tmp.14 274 31 44 ];
+        %tmp.14 = getv function %tmp.13 :isEventActive;
+        %tmp.15 = lgetv %event.4;
+        symbol [ event %tmp.15 274 45 50 ];
+        %tmp.16 = lgetv %nowInfo;
+        symbol [ nowInfo %tmp.16 274 52 59 ];
+        %tmp.17 = invoke %tmp.13 %tmp.14(%tmp.15, %tmp.16);
+        %tmp.18 = not %tmp.17;
+        bf %tmp.18 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_12_276_12_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_12_276_12_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_62_276_12_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 275 16 ]
+        goto break @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_incr;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_62_276_12_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_12_276_12_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_274_12_276_12_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 278 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_stop" ]
+        %priority.5 = local;
+        symbol [ priority %priority.5 278 16 24 ];
+        %tmp.19 = lgetv %event.4;
+        symbol [ event %tmp.19 278 27 32 ];
+        %tmp.21 = const :priority;
+        symbol [ priority %tmp.21 278 34 42 const ];
+        %tmp.22 = agetv %tmp.19 %tmp.21;
+        lputv %priority.5 %tmp.22;
+        symbol [ priority %priority.5 278 16 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 280 12 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_16_281_27_begin:
+        %tmp.23 = lgetv %selectedEvent.1;
+        symbol [ selectedEvent %tmp.23 280 16 29 ];
+        %tmp.24 = null;
+        %tmp.25 = eq %tmp.23 %tmp.24;
+        bt %tmp.25 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_16_281_27_false:
+        %tmp.26 = lgetv %priority.5;
+        symbol [ priority %tmp.26 281 16 24 ];
+        %tmp.27 = lgetv %selectedPriority.2;
+        symbol [ selectedPriority %tmp.27 281 27 43 ];
+        %tmp.28 = lt %tmp.26 %tmp.27;
+        push %tmp.28;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_16_281_27_end:
+        %tmp.29 = phi [%tmp.25 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_16_281_27_begin] [%tmp.28 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_16_281_27_false] [%tmp.29 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_16_281_27_end];
+        bf %tmp.29 @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_45_285_12_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 283 16 ]
+        %tmp.30 = lgetv %event.4;
+        symbol [ event %tmp.30 283 32 37 ];
+        lputv %selectedEvent.1 %tmp.30;
+        symbol [ selectedEvent %selectedEvent.1 283 16 29 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 284 16 ]
+        %tmp.31 = lgetv %priority.5;
+        symbol [ priority %tmp.31 284 35 43 ];
+        lputv %selectedPriority.2 %tmp.31;
+        symbol [ selectedPriority %selectedPriority.2 284 16 32 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_281_45_285_12_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_280_12_285_12_if_end:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_51_286_8_stop:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_incr:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 270 ]
+        %tmp.32 = lgetv %i.3;
+        symbol [ i %tmp.32 270 43 44 ];
+        %tmp.33 = 1;
+        %tmp.34 = add %tmp.32 %tmp.33;
+        lputv %i.3 %tmp.34;
+        symbol [ i %i.3 270 43 44 ];
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_test;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_270_8_286_8_for_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 288 8 ]
+        %tmp.35 = lgetv %selectedEvent.1;
+        symbol [ selectedEvent %tmp.35 288 15 28 ];
+        ret %tmp.35;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_265_61_289_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 293; @symbol_functiondef = [getActiveEvent,293,20,34]; @symbol_param<0> = [events,293,35,41]; ]
+    static
+    function getActiveEvent(events) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_293_43_304_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 295 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_293_43_304_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_293_43_304_4_stop" ]
+        %nowInfo.1 = local;
+        symbol [ nowInfo %nowInfo.1 295 12 19 ];
+        symbol [ Gregorian %tmp.1 295 22 31 ];
+        %tmp.1 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.2 295 32 36 ];
+        %tmp.2 = getv function %tmp.1 :info;
+        symbol [ Time %tmp.3 296 12 16 ];
+        %tmp.3 = getm $.Toybox.Time;
+        symbol [ now %tmp.4 296 17 20 ];
+        %tmp.4 = getv function %tmp.3 :now;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        symbol [ Time %tmp.6 297 12 16 ];
+        %tmp.6 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.7 297 17 29 ];
+        %tmp.7 = getv %tmp.6 :FORMAT_SHORT;
+        %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.5, %tmp.7);
+        lputv %nowInfo.1 %tmp.8;
+        symbol [ nowInfo %nowInfo.1 295 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc" 300 8 ]
+        symbol [ SpecialEvents %tmp.10 300 15 28 ];
+        %tmp.10 = getv ? :SpecialEvents;
+        symbol [ getHighestPriorityEvent %tmp.11 300 29 52 ];
+        %tmp.11 = getv function %tmp.10 :getHighestPriorityEvent;
+        %tmp.12 = lgetv %events;
+        symbol [ events %tmp.12 301 12 18 ];
+        %tmp.13 = lgetv %nowInfo.1;
+        symbol [ nowInfo %tmp.13 302 12 19 ];
+        %tmp.14 = invoke %tmp.10 %tmp.11(%tmp.12, %tmp.13);
+        ret %tmp.14;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_SpecialEvents_mc_293_43_304_4_stop:
+    }
+}
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\SpecialEvents.mc"; @line = 14; ]
+<init> {
+}

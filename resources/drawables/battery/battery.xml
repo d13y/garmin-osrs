@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap id="power100" filename="power-100.png" />
+    <bitmap id="power75" filename="power-75.png" />
+    <bitmap id="power50" filename="power-50.png" />
+    <bitmap id="power25" filename="power-25.png" />
+    <bitmap id="power0" filename="power-0.png" />
+    <bitmap id="powerUp" filename="power-charge.png" />
+</drawables>

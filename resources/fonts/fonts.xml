@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fonts>
+    <font
+        id="osrsMetrics"
+        filename="osrs-metrics.fnt"
+        antialias="false"
+    />
+    <font
+        id="osrsTime"
+        filename="osrs-time.fnt"
+        antialias="false"
+    />
+    <font
+        id="osrsDate"
+        filename="osrs-date.fnt"
+        antialias="false"
+    />
+    <font
+        id="osrsUnits"
+        filename="osrs-weather.fnt"
+        antialias="false"
+    />
+</fonts>

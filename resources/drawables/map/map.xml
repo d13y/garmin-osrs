@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap id="miniMap" filename="map-outline.png" />
+    <bitmap id="imageMap" filename="map-image.png" />
+    <bitmap id="compassOrb" filename="map-compass.png" />
+    <bitmap id="compassNeedle" filename="map-needle.png" />
+    <bitmap id="notify" filename="map-notify.png" />
+    <bitmap id="mapOrb" filename="map-orb.png" />
+</drawables>

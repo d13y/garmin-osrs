@@ -1,0 +1,403 @@
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 13; @symbol_usingdef<0> = [Toybox,13,6,12]; @symbol_usingdef<1> = [System,13,13,19]; ]
+using Toybox.System;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Background,14,13,23]; ]
+using Toybox.Background;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Time,15,13,17]; ]
+using Toybox.Time;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 16; @symbol_usingdef<0> = [Toybox,16,6,12]; @symbol_usingdef<1> = [Application,16,13,24]; @symbol_usingdef<2> = [Storage,16,25,32]; ]
+using Toybox.Application.Storage;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 17; @symbol_usingdef<0> = [Toybox,17,6,12]; @symbol_usingdef<1> = [Lang,17,13,17]; ]
+using Toybox.Lang;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 20; background = true; @symbol_classdef = [BackgroundService,20,6,23]; @symbol_extends<0> = [System,20,32,38]; @symbol_extends<1> = [ServiceDelegate,20,39,54]; ]
+class BackgroundService extends System.ServiceDelegate {
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 20; ]
+    <init> {
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 28 10 ]
+        %tmp.1 = 15;
+        %tmp.2 = 60;
+        %tmp.3 = mul %tmp.1 %tmp.2;
+        putv self :REFRESH_INTERVAL %tmp.3;
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 20; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 28; @position = 10; @symbol_constdef = [REFRESH_INTERVAL,28,10,26]; ]
+    const REFRESH_INTERVAL;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 35; @position = 10; @symbol_constdef = [LAST_ATTEMPT_KEY,35,10,26]; ]
+    const LAST_ATTEMPT_KEY = "air_quality_last_attempt";
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 38; @position = 10; @symbol_constdef = [LAST_SUCCESS_KEY,38,10,26]; ]
+    const LAST_SUCCESS_KEY = "air_quality_last_success";
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 41; @position = 10; @symbol_constdef = [API_STATUS_KEY,41,10,24]; ]
+    const API_STATUS_KEY = "air_quality_api_status";
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 44; @position = 10; @symbol_constdef = [AQI_KEY,44,10,17]; ]
+    const AQI_KEY = "air_quality_aqi";
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 47; @position = 10; @symbol_constdef = [UV_KEY,47,10,16]; ]
+    const UV_KEY = "air_quality_uv";
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 55; @position = 10; @symbol_constdef = [STATUS_NO_ATTEMPT,55,10,27]; ]
+    const STATUS_NO_ATTEMPT = 0;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 58; @position = 10; @symbol_constdef = [STATUS_SUCCESS,58,10,24]; ]
+    const STATUS_SUCCESS = 1;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 61; @position = 10; @symbol_constdef = [STATUS_FAILED,61,10,23]; ]
+    const STATUS_FAILED = 2;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 69; @symbol_functiondef = [initialize,69,13,23]; ]
+    function initialize() as Void {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_69_26_72_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 71 8 ]
+        symbol [ ServiceDelegate %tmp.2 71 8 23 ];
+        %tmp.2 = getv ? :ServiceDelegate;
+        symbol [ initialize %tmp.3 71 24 34 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_69_26_72_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 79; @symbol_functiondef = [onTemporalEvent,79,13,28]; ]
+    function onTemporalEvent() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 85 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_stop" ]
+        %now.1 = local;
+        symbol [ now %now.1 85 12 15 ];
+        symbol [ Time %tmp.1 86 12 16 ];
+        %tmp.1 = getm $.Toybox.Time;
+        symbol [ now %tmp.2 86 17 20 ];
+        %tmp.2 = getv function %tmp.1 :now;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ value %tmp.4 86 23 28 ];
+        %tmp.4 = getv function %tmp.3 :value;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        lputv %now.1 %tmp.5;
+        symbol [ now %now.1 85 12 15 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 93 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_stop" ]
+        %lastAttempt.2 = local;
+        symbol [ lastAttempt %lastAttempt.2 93 12 23 ];
+        symbol [ Storage %tmp.6 94 12 19 ];
+        %tmp.6 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.7 94 20 28 ];
+        %tmp.7 = getv function %tmp.6 :getValue;
+        symbol [ LAST_ATTEMPT_KEY %tmp.9 95 16 32 ];
+        %tmp.9 = getv ? :LAST_ATTEMPT_KEY;
+        %tmp.10 = invoke %tmp.6 %tmp.7(%tmp.9);
+        lputv %lastAttempt.2 %tmp.10;
+        symbol [ lastAttempt %lastAttempt.2 93 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 98 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_8_101_8_if_stmt:
+        %tmp.11 = lgetv %lastAttempt.2;
+        symbol [ lastAttempt %tmp.11 98 12 23 ];
+        %tmp.12 = null;
+        %tmp.13 = eq %tmp.11 %tmp.12;
+        bf %tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_8_101_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_8_101_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_33_101_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 100 12 ]
+        %tmp.14 = 0;
+        lputv %lastAttempt.2 %tmp.14;
+        symbol [ lastAttempt %lastAttempt.2 100 12 23 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_33_101_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_8_101_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_98_8_101_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 104 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_stop" ]
+        %difference.3 = local;
+        symbol [ difference %difference.3 104 12 22 ];
+        %tmp.15 = lgetv %now.1;
+        symbol [ now %tmp.15 105 12 15 ];
+        %tmp.16 = lgetv %lastAttempt.2;
+        symbol [ lastAttempt %tmp.16 105 18 29 ];
+        %tmp.17 = sub %tmp.15 %tmp.16;
+        lputv %difference.3 %tmp.17;
+        symbol [ difference %difference.3 104 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 112 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_stmt:
+        %tmp.18 = lgetv %difference.3;
+        symbol [ difference %tmp.18 112 12 22 ];
+        symbol [ REFRESH_INTERVAL %tmp.20 112 26 42 ];
+        %tmp.20 = getv ? :REFRESH_INTERVAL;
+        %tmp.21 = gte %tmp.18 %tmp.20;
+        bf %tmp.21 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_else_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_44_137_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 120 12 ]
+        symbol [ Storage %tmp.22 120 12 19 ];
+        %tmp.22 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.23 120 20 28 ];
+        %tmp.23 = getv function %tmp.22 :setValue;
+        symbol [ LAST_ATTEMPT_KEY %tmp.25 121 16 32 ];
+        %tmp.25 = getv ? :LAST_ATTEMPT_KEY;
+        %tmp.26 = lgetv %now.1;
+        symbol [ now %tmp.26 122 16 19 ];
+        invoke %tmp.22 %tmp.23(%tmp.25, %tmp.26);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 130 12 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_44_137_8_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_44_137_8_stop" ]
+        %api.4 = local;
+        symbol [ api %api.4 130 16 19 ];
+        symbol [ API %tmp.30 131 20 23 ];
+        %tmp.30 = getv ? :API;
+        %tmp.27 = newc %tmp.30 ();
+        lputv %api.4 %tmp.27;
+        symbol [ api %api.4 130 16 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 133 12 ]
+        %tmp.31 = lgetv %api.4;
+        symbol [ api %tmp.31 133 12 15 ];
+        symbol [ getAirQuality %tmp.32 133 16 29 ];
+        %tmp.32 = getv function %tmp.31 :getAirQuality;
+        %tmp.33 = self;
+        symbol [ method %tmp.34 134 16 22 ];
+        %tmp.34 = getv function %tmp.33 :method;
+        %tmp.36 = const :onAirQualityResponse;
+        symbol [ onAirQualityResponse %tmp.36 134 24 44 const ];
+        %tmp.37 = invoke %tmp.33 %tmp.34(%tmp.36);
+        invoke %tmp.31 %tmp.32(%tmp.37);
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_44_137_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_else_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_137_15_141_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 140 12 ]
+        symbol [ Background %tmp.38 140 12 22 ];
+        %tmp.38 = getm $.Toybox.Background;
+        symbol [ exit %tmp.39 140 23 27 ];
+        %tmp.39 = getv function %tmp.38 :exit;
+        %tmp.40 = null;
+        invoke %tmp.38 %tmp.39(%tmp.40);
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_137_15_141_8_stop:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_112_8_141_8_if_end:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_79_31_142_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 149; @symbol_functiondef = [onAirQualityResponse,149,13,33]; @symbol_param<0> = [responseCode,150,8,20]; @symbol_param<0>_type<0> = [Lang,150,24,28]; @symbol_param<0>_type<1> = [Number,150,29,35]; @symbol_param<1> = [data,151,8,12]; @symbol_param<1>_type<0> = [Lang,151,24,28]; @symbol_param<1>_type<1> = [Dictionary,151,29,39]; @symbol_param<1>_type<2> = [Lang,151,43,47]; @symbol_param<1>_type<3> = [String,151,48,54]; ]
+    function onAirQualityResponse(responseCode as Lang.Number, data as Null or Lang.Dictionary or Lang.String) as Void {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 162 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_8_173_8_if_stmt:
+        %tmp.1 = lgetv %responseCode;
+        symbol [ responseCode %tmp.1 162 12 24 ];
+        %tmp.2 = 200;
+        %tmp.3 = ne %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_8_173_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_8_173_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_33_173_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 165 12 ]
+        symbol [ Storage %tmp.4 165 12 19 ];
+        %tmp.4 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.5 165 20 28 ];
+        %tmp.5 = getv function %tmp.4 :setValue;
+        symbol [ API_STATUS_KEY %tmp.7 166 16 30 ];
+        %tmp.7 = getv ? :API_STATUS_KEY;
+        symbol [ STATUS_FAILED %tmp.9 167 16 29 ];
+        %tmp.9 = getv ? :STATUS_FAILED;
+        invoke %tmp.4 %tmp.5(%tmp.7, %tmp.9);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 171 12 ]
+        symbol [ Background %tmp.10 171 12 22 ];
+        %tmp.10 = getm $.Toybox.Background;
+        symbol [ exit %tmp.11 171 23 27 ];
+        %tmp.11 = getv function %tmp.10 :exit;
+        %tmp.12 = null;
+        invoke %tmp.10 %tmp.11(%tmp.12);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 172 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_33_173_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_8_173_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_162_8_173_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 180 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_8_191_8_if_stmt:
+        %tmp.13 = lgetv %data;
+        symbol [ data %tmp.13 180 12 16 ];
+        %tmp.14 = null;
+        %tmp.15 = eq %tmp.13 %tmp.14;
+        bf %tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_8_191_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_8_191_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_26_191_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 183 12 ]
+        symbol [ Storage %tmp.16 183 12 19 ];
+        %tmp.16 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.17 183 20 28 ];
+        %tmp.17 = getv function %tmp.16 :setValue;
+        symbol [ API_STATUS_KEY %tmp.19 184 16 30 ];
+        %tmp.19 = getv ? :API_STATUS_KEY;
+        symbol [ STATUS_FAILED %tmp.21 185 16 29 ];
+        %tmp.21 = getv ? :STATUS_FAILED;
+        invoke %tmp.16 %tmp.17(%tmp.19, %tmp.21);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 189 12 ]
+        symbol [ Background %tmp.22 189 12 22 ];
+        %tmp.22 = getm $.Toybox.Background;
+        symbol [ exit %tmp.23 189 23 27 ];
+        %tmp.23 = getv function %tmp.22 :exit;
+        %tmp.24 = null;
+        invoke %tmp.22 %tmp.23(%tmp.24);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 190 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_26_191_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_8_191_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_180_8_191_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 198 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_stop" ]
+        %response.1 = local;
+        symbol [ response %response.1 198 12 20 ];
+        %tmp.25 = lgetv %data;
+        symbol [ data %tmp.25 199 12 16 ];
+        %tmp.26 = as %tmp.25 Lang.Dictionary;
+        symbol [ Lang %tmp.26 199 20 24 ];
+        symbol [ Dictionary %tmp.26 199 25 35 ];
+        lputv %response.1 %tmp.26;
+        symbol [ response %response.1 198 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 206 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_stop" ]
+        %current.2 = local;
+        symbol [ current %current.2 206 12 19 ];
+        %tmp.27 = lgetv %response.1;
+        symbol [ response %tmp.27 207 12 20 ];
+        %tmp.28 = "current";
+        %tmp.29 = agetv %tmp.27 %tmp.28;
+        lputv %current.2 %tmp.29;
+        symbol [ current %current.2 206 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 210 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_8_220_8_if_stmt:
+        %tmp.30 = lgetv %current.2;
+        symbol [ current %tmp.30 210 12 19 ];
+        %tmp.31 = null;
+        %tmp.32 = eq %tmp.30 %tmp.31;
+        bf %tmp.32 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_8_220_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_8_220_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_29_220_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 212 14 ]
+        symbol [ Storage %tmp.33 212 14 21 ];
+        %tmp.33 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.34 212 22 30 ];
+        %tmp.34 = getv function %tmp.33 :setValue;
+        symbol [ API_STATUS_KEY %tmp.36 213 16 30 ];
+        %tmp.36 = getv ? :API_STATUS_KEY;
+        symbol [ STATUS_FAILED %tmp.38 214 16 29 ];
+        %tmp.38 = getv ? :STATUS_FAILED;
+        invoke %tmp.33 %tmp.34(%tmp.36, %tmp.38);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 218 12 ]
+        symbol [ Background %tmp.39 218 12 22 ];
+        %tmp.39 = getm $.Toybox.Background;
+        symbol [ exit %tmp.40 218 23 27 ];
+        %tmp.40 = getv function %tmp.39 :exit;
+        %tmp.41 = null;
+        invoke %tmp.39 %tmp.40(%tmp.41);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 219 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_29_220_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_8_220_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_210_8_220_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 227 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_stop" ]
+        %aqi.3 = local;
+        symbol [ aqi %aqi.3 227 12 15 ];
+        %tmp.42 = lgetv %current.2;
+        symbol [ current %tmp.42 228 12 19 ];
+        %tmp.43 = "european_aqi";
+        %tmp.44 = agetv %tmp.42 %tmp.43;
+        lputv %aqi.3 %tmp.44;
+        symbol [ aqi %aqi.3 227 12 15 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 235 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_stop" ]
+        %uv.4 = local;
+        symbol [ uv %uv.4 235 12 14 ];
+        %tmp.45 = lgetv %current.2;
+        symbol [ current %tmp.45 236 12 19 ];
+        %tmp.46 = "uv_index";
+        %tmp.47 = agetv %tmp.45 %tmp.46;
+        lputv %uv.4 %tmp.47;
+        symbol [ uv %uv.4 235 12 14 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 239 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_12_239_33_begin:
+        %tmp.48 = lgetv %aqi.3;
+        symbol [ aqi %tmp.48 239 12 15 ];
+        %tmp.49 = null;
+        %tmp.50 = eq %tmp.48 %tmp.49;
+        bt %tmp.50 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_27_239_33_false:
+        %tmp.51 = lgetv %uv.4;
+        symbol [ uv %tmp.51 239 27 29 ];
+        %tmp.52 = null;
+        %tmp.53 = eq %tmp.51 %tmp.52;
+        push %tmp.53;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_27_239_33_end:
+        %tmp.54 = phi [%tmp.50 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_12_239_33_begin] [%tmp.53 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_27_239_33_false] [%tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_27_239_33_end];
+        bf %tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_39_249_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 241 12 ]
+        symbol [ Storage %tmp.55 241 12 19 ];
+        %tmp.55 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.56 241 20 28 ];
+        %tmp.56 = getv function %tmp.55 :setValue;
+        symbol [ API_STATUS_KEY %tmp.58 242 16 30 ];
+        %tmp.58 = getv ? :API_STATUS_KEY;
+        symbol [ STATUS_FAILED %tmp.60 243 16 29 ];
+        %tmp.60 = getv ? :STATUS_FAILED;
+        invoke %tmp.55 %tmp.56(%tmp.58, %tmp.60);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 247 12 ]
+        symbol [ Background %tmp.61 247 12 22 ];
+        %tmp.61 = getm $.Toybox.Background;
+        symbol [ exit %tmp.62 247 23 27 ];
+        %tmp.62 = getv function %tmp.61 :exit;
+        %tmp.63 = null;
+        invoke %tmp.61 %tmp.62(%tmp.63);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 248 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_39_249_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_239_8_249_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 256 8 ]
+        symbol [ Storage %tmp.64 256 8 15 ];
+        %tmp.64 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.65 256 16 24 ];
+        %tmp.65 = getv function %tmp.64 :setValue;
+        symbol [ AQI_KEY %tmp.67 257 12 19 ];
+        %tmp.67 = getv ? :AQI_KEY;
+        %tmp.68 = lgetv %aqi.3;
+        symbol [ aqi %tmp.68 258 12 15 ];
+        invoke %tmp.64 %tmp.65(%tmp.67, %tmp.68);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 262 8 ]
+        symbol [ Storage %tmp.69 262 8 15 ];
+        %tmp.69 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.70 262 16 24 ];
+        %tmp.70 = getv function %tmp.69 :setValue;
+        symbol [ UV_KEY %tmp.72 263 12 18 ];
+        %tmp.72 = getv ? :UV_KEY;
+        %tmp.73 = lgetv %uv.4;
+        symbol [ uv %tmp.73 264 12 14 ];
+        invoke %tmp.69 %tmp.70(%tmp.72, %tmp.73);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 272 8 ]
+        symbol [ Storage %tmp.74 272 8 15 ];
+        %tmp.74 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.75 272 16 24 ];
+        %tmp.75 = getv function %tmp.74 :setValue;
+        symbol [ LAST_SUCCESS_KEY %tmp.77 273 12 28 ];
+        %tmp.77 = getv ? :LAST_SUCCESS_KEY;
+        symbol [ Time %tmp.78 274 12 16 ];
+        %tmp.78 = getm $.Toybox.Time;
+        symbol [ now %tmp.79 274 17 20 ];
+        %tmp.79 = getv function %tmp.78 :now;
+        %tmp.80 = invoke %tmp.78 %tmp.79();
+        symbol [ value %tmp.81 274 23 28 ];
+        %tmp.81 = getv function %tmp.80 :value;
+        %tmp.82 = invoke %tmp.80 %tmp.81();
+        invoke %tmp.74 %tmp.75(%tmp.77, %tmp.82);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 278 8 ]
+        symbol [ Storage %tmp.83 278 8 15 ];
+        %tmp.83 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.84 278 16 24 ];
+        %tmp.84 = getv function %tmp.83 :setValue;
+        symbol [ API_STATUS_KEY %tmp.86 279 12 26 ];
+        %tmp.86 = getv ? :API_STATUS_KEY;
+        symbol [ STATUS_SUCCESS %tmp.88 280 12 26 ];
+        %tmp.88 = getv ? :STATUS_SUCCESS;
+        invoke %tmp.83 %tmp.84(%tmp.86, %tmp.88);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc" 288 8 ]
+        symbol [ Background %tmp.89 288 8 18 ];
+        %tmp.89 = getm $.Toybox.Background;
+        symbol [ exit %tmp.90 288 19 23 ];
+        %tmp.90 = getv function %tmp.89 :exit;
+        %tmp.91 = null;
+        invoke %tmp.89 %tmp.90(%tmp.91);
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Background_mc_152_14_289_4_stop:
+    }
+}
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Background.mc"; @line = 13; ]
+<init> {
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap id="moonNew" filename="moon-new.png" />
+    <bitmap id="moonWaxingCrescent" filename="moon-waxing-crescent.png" />
+    <bitmap id="moonQuarterFirst" filename="moon-quarter-first.png" />
+    <bitmap id="moonWaxingGibbous" filename="moon-waxing-gibbous.png" />
+    <bitmap id="moonFull" filename="moon-full.png" />
+    <bitmap id="moonWaningGibbous" filename="moon-waning-gibbous.png" />
+    <bitmap id="moonQuarterLast" filename="moon-quarter-last.png" />
+    <bitmap id="moonWaningCrescent" filename="moon-waning-crescent.png" />
+</drawables>

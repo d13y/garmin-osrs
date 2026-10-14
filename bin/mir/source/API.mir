@@ -1,0 +1,185 @@
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 13; @symbol_usingdef<0> = [Toybox,13,6,12]; @symbol_usingdef<1> = [Communications,13,13,27]; ]
+using Toybox.Communications;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Weather,14,13,20]; ]
+using Toybox.Weather;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Lang,15,13,17]; ]
+using Toybox.Lang;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 18; background = true; @symbol_classdef = [API,18,6,9]; ]
+class API {
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 18; ]
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 18; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 22; @symbol_functiondef = [getAirQuality,22,13,26]; @symbol_param<0> = [callback,22,27,35]; @symbol_param<0>_type<0> = [Lang,22,39,43]; @symbol_param<0>_type<1> = [Method,22,44,50]; ]
+    function getAirQuality(callback as Lang.Method) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 24 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %conditions.1 = local;
+        symbol [ conditions %conditions.1 24 12 22 ];
+        symbol [ Weather %tmp.1 25 12 19 ];
+        %tmp.1 = getm $.Toybox.Weather;
+        symbol [ getCurrentConditions %tmp.2 25 20 40 ];
+        %tmp.2 = getv function %tmp.1 :getCurrentConditions;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %conditions.1 %tmp.3;
+        symbol [ conditions %conditions.1 24 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 36 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_8_44_8_if_stmt:
+        %tmp.4 = lgetv %conditions.1;
+        symbol [ conditions %tmp.4 36 12 22 ];
+        %tmp.5 = null;
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_8_44_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_8_44_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_32_44_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 38 12 ]
+        %tmp.7 = lgetv %callback;
+        symbol [ callback %tmp.7 38 12 20 ];
+        symbol [ invoke %tmp.8 38 21 27 ];
+        %tmp.8 = getv function %tmp.7 :invoke;
+        %tmp.9 = -1;
+        %tmp.10 = null;
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 43 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_32_44_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_8_44_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_36_8_44_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 46 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %location.2 = local;
+        symbol [ location %location.2 46 12 20 ];
+        %tmp.11 = lgetv %conditions.1;
+        symbol [ conditions %tmp.11 47 12 22 ];
+        symbol [ observationLocationPosition %tmp.12 47 23 50 ];
+        %tmp.12 = getv %tmp.11 :observationLocationPosition;
+        lputv %location.2 %tmp.12;
+        symbol [ location %location.2 46 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 49 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_8_57_8_if_stmt:
+        %tmp.13 = lgetv %location.2;
+        symbol [ location %tmp.13 49 12 20 ];
+        %tmp.14 = null;
+        %tmp.15 = eq %tmp.13 %tmp.14;
+        bf %tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_8_57_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_8_57_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_30_57_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 51 12 ]
+        %tmp.16 = lgetv %callback;
+        symbol [ callback %tmp.16 51 12 20 ];
+        symbol [ invoke %tmp.17 51 21 27 ];
+        %tmp.17 = getv function %tmp.16 :invoke;
+        %tmp.18 = -1;
+        %tmp.19 = null;
+        invoke %tmp.16 %tmp.17(%tmp.18, %tmp.19);
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 56 12 ]
+        ret ?;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_30_57_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_8_57_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_49_8_57_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 64 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %coordinates.3 = local;
+        symbol [ coordinates %coordinates.3 64 12 23 ];
+        %tmp.20 = lgetv %location.2;
+        symbol [ location %tmp.20 65 12 20 ];
+        symbol [ toDegrees %tmp.21 65 21 30 ];
+        %tmp.21 = getv function %tmp.20 :toDegrees;
+        %tmp.22 = invoke %tmp.20 %tmp.21();
+        lputv %coordinates.3 %tmp.22;
+        symbol [ coordinates %coordinates.3 64 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 67 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %latitude.4 = local;
+        symbol [ latitude %latitude.4 67 12 20 ];
+        %tmp.23 = lgetv %coordinates.3;
+        symbol [ coordinates %tmp.23 68 12 23 ];
+        %tmp.24 = 0;
+        %tmp.25 = agetv %tmp.23 %tmp.24;
+        lputv %latitude.4 %tmp.25;
+        symbol [ latitude %latitude.4 67 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 70 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %longitude.5 = local;
+        symbol [ longitude %longitude.5 70 12 21 ];
+        %tmp.26 = lgetv %coordinates.3;
+        symbol [ coordinates %tmp.26 71 12 23 ];
+        %tmp.27 = 1;
+        %tmp.28 = agetv %tmp.26 %tmp.27;
+        lputv %longitude.5 %tmp.28;
+        symbol [ longitude %longitude.5 70 12 21 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 73 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %url.6 = local;
+        symbol [ url %url.6 73 12 15 ];
+        %tmp.29 = "https://air-quality-api.open-meteo.com/v1/air-quality";
+        %tmp.30 = "?latitude=";
+        %tmp.31 = add %tmp.29 %tmp.30;
+        %tmp.32 = lgetv %latitude.4;
+        symbol [ latitude %tmp.32 76 12 20 ];
+        symbol [ format %tmp.33 76 21 27 ];
+        %tmp.33 = getv function %tmp.32 :format;
+        %tmp.34 = "%0.4f";
+        %tmp.35 = invoke %tmp.32 %tmp.33(%tmp.34);
+        %tmp.36 = add %tmp.31 %tmp.35;
+        %tmp.37 = "&longitude=";
+        %tmp.38 = add %tmp.36 %tmp.37;
+        %tmp.39 = lgetv %longitude.5;
+        symbol [ longitude %tmp.39 78 12 21 ];
+        symbol [ format %tmp.40 78 22 28 ];
+        %tmp.40 = getv function %tmp.39 :format;
+        %tmp.41 = "%0.4f";
+        %tmp.42 = invoke %tmp.39 %tmp.40(%tmp.41);
+        %tmp.43 = add %tmp.38 %tmp.42;
+        %tmp.44 = "&current=uv_index,european_aqi";
+        %tmp.45 = add %tmp.43 %tmp.44;
+        %tmp.46 = "&timezone=auto";
+        %tmp.47 = add %tmp.45 %tmp.46;
+        lputv %url.6 %tmp.47;
+        symbol [ url %url.6 73 12 15 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 82 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop" ]
+        %options.7 = local;
+        symbol [ options %options.7 82 12 19 ];
+        %tmp.48 = newd 2;
+        %tmp.50 = const :method;
+        symbol [ method %tmp.50 84 13 19 const ];
+        symbol [ Communications %tmp.51 85 16 30 ];
+        %tmp.51 = getm $.Toybox.Communications;
+        symbol [ HTTP_REQUEST_METHOD_GET %tmp.52 85 31 54 ];
+        %tmp.52 = getv %tmp.51 :HTTP_REQUEST_METHOD_GET;
+        %tmp.53 = dup %tmp.48;
+        %tmp.54 = aputv %tmp.53 %tmp.50 %tmp.52;
+        %tmp.56 = const :responseType;
+        symbol [ responseType %tmp.56 87 13 25 const ];
+        symbol [ Communications %tmp.57 88 16 30 ];
+        %tmp.57 = getm $.Toybox.Communications;
+        symbol [ HTTP_RESPONSE_CONTENT_TYPE_JSON %tmp.58 88 31 62 ];
+        %tmp.58 = getv %tmp.57 :HTTP_RESPONSE_CONTENT_TYPE_JSON;
+        %tmp.59 = dup %tmp.54;
+        %tmp.60 = aputv %tmp.59 %tmp.56 %tmp.58;
+        lputv %options.7 %tmp.60;
+        symbol [ options %options.7 82 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc" 105 8 ]
+        symbol [ Communications %tmp.61 105 8 22 ];
+        %tmp.61 = getm $.Toybox.Communications;
+        symbol [ makeWebRequest %tmp.62 105 23 37 ];
+        %tmp.62 = getv function %tmp.61 :makeWebRequest;
+        %tmp.63 = lgetv %url.6;
+        symbol [ url %tmp.63 106 12 15 ];
+        %tmp.64 = null;
+        %tmp.65 = lgetv %options.7;
+        symbol [ options %tmp.65 108 12 19 ];
+        %tmp.66 = lgetv %callback;
+        symbol [ callback %tmp.66 109 12 20 ];
+        invoke %tmp.61 %tmp.62(%tmp.63, %tmp.64, %tmp.65, %tmp.66);
+C__Users_danie_Documents_GitHub_garmin_osrs_source_API_mc_22_52_111_4_stop:
+    }
+}
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\API.mc"; @line = 13; ]
+<init> {
+}

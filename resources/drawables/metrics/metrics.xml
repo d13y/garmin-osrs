@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drawables>
+    <bitmap id="metricOrb" filename="metric-orb.png" />
+    <bitmap id="heart0" filename="metric-heart-0.png" />
+    <bitmap id="heart1" filename="metric-heart-1.png" />
+    <bitmap id="steps0" filename="metric-steps-0.png" />
+    <bitmap id="steps1" filename="metric-steps-1.png" />
+    <bitmap id="body0" filename="metric-body-0.png" />
+    <bitmap id="body1" filename="metric-body-1.png" />
+    <bitmap id="energy0" filename="metric-calorie-0.png" />
+    <bitmap id="energy1" filename="metric-calorie-1.png" />
+    <bitmap id="stress0" filename="metric-stress-0.png" />
+    <bitmap id="stress1" filename="metric-stress-1.png" />
+</drawables>

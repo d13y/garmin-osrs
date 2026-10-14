@@ -1,0 +1,2165 @@
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Time,14,13,17]; ]
+using Toybox.Time;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Time,15,13,17]; @symbol_usingdef<2> = [Gregorian,15,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 17; @symbol_classdef = [Astrology,17,6,15]; ]
+class Astrology {
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 17; ]
+    <init> {
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 73 8 ]
+        symbol [ MOON_NEW %tmp.2 73 20 28 ];
+        %tmp.2 = getv ? :MOON_NEW;
+        putv self :moonPhase %tmp.2;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 74 8 ]
+        symbol [ ZODIAC_ARIES %tmp.4 74 21 33 ];
+        %tmp.4 = getv ? :ZODIAC_ARIES;
+        putv self :zodiacSign %tmp.4;
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 17; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 25; @position = 10; @symbol_constdef = [MOON_CYCLE,25,10,20]; ]
+    const MOON_CYCLE = 29.53059;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 30; @position = 10; @symbol_constdef = [REFERENCE_NEW_MOON,30,10,28]; ]
+    const REFERENCE_NEW_MOON = 1758484440;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 32; @position = 10; @symbol_constdef = [MOON_NEW,32,10,18]; ]
+    const MOON_NEW = 0;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 33; @position = 10; @symbol_constdef = [MOON_WAXING_CRESCENT,33,10,30]; ]
+    const MOON_WAXING_CRESCENT = 1;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 34; @position = 10; @symbol_constdef = [MOON_FIRST_QUARTER,34,10,28]; ]
+    const MOON_FIRST_QUARTER = 2;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 35; @position = 10; @symbol_constdef = [MOON_WAXING_GIBBOUS,35,10,29]; ]
+    const MOON_WAXING_GIBBOUS = 3;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 36; @position = 10; @symbol_constdef = [MOON_FULL,36,10,19]; ]
+    const MOON_FULL = 4;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 37; @position = 10; @symbol_constdef = [MOON_WANING_GIBBOUS,37,10,29]; ]
+    const MOON_WANING_GIBBOUS = 5;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 38; @position = 10; @symbol_constdef = [MOON_LAST_QUARTER,38,10,27]; ]
+    const MOON_LAST_QUARTER = 6;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 39; @position = 10; @symbol_constdef = [MOON_WANING_CRESCENT,39,10,30]; ]
+    const MOON_WANING_CRESCENT = 7;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 46; @position = 10; @symbol_constdef = [ZODIAC_ARIES,46,10,22]; ]
+    const ZODIAC_ARIES = 0;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 47; @position = 10; @symbol_constdef = [ZODIAC_TAURUS,47,10,23]; ]
+    const ZODIAC_TAURUS = 1;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 48; @position = 10; @symbol_constdef = [ZODIAC_GEMINI,48,10,23]; ]
+    const ZODIAC_GEMINI = 2;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 49; @position = 10; @symbol_constdef = [ZODIAC_CANCER,49,10,23]; ]
+    const ZODIAC_CANCER = 3;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 50; @position = 10; @symbol_constdef = [ZODIAC_LEO,50,10,20]; ]
+    const ZODIAC_LEO = 4;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 51; @position = 10; @symbol_constdef = [ZODIAC_VIRGO,51,10,22]; ]
+    const ZODIAC_VIRGO = 5;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 52; @position = 10; @symbol_constdef = [ZODIAC_LIBRA,52,10,22]; ]
+    const ZODIAC_LIBRA = 6;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 53; @position = 10; @symbol_constdef = [ZODIAC_SCORPIO,53,10,24]; ]
+    const ZODIAC_SCORPIO = 7;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 54; @position = 10; @symbol_constdef = [ZODIAC_SAGITTARIUS,54,10,28]; ]
+    const ZODIAC_SAGITTARIUS = 8;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 55; @position = 10; @symbol_constdef = [ZODIAC_CAPRICORN,55,10,26]; ]
+    const ZODIAC_CAPRICORN = 9;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 56; @position = 10; @symbol_constdef = [ZODIAC_AQUARIUS,56,10,25]; ]
+    const ZODIAC_AQUARIUS = 10;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 57; @position = 10; @symbol_constdef = [ZODIAC_PISCES,57,10,23]; ]
+    const ZODIAC_PISCES = 11;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 64; @position = 10; @symbol_constdef = [SUN_EVENT_NONE,64,10,24]; ]
+    const SUN_EVENT_NONE = 0;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 65; @position = 10; @symbol_constdef = [SUN_EVENT_SUNRISE,65,10,27]; ]
+    const SUN_EVENT_SUNRISE = 1;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 66; @position = 10; @symbol_constdef = [SUN_EVENT_SUNSET,66,10,26]; ]
+    const SUN_EVENT_SUNSET = 2;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 73; @position = 8; @symbol_vardef = [moonPhase,73,8,17]; ]
+    var moonPhase;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 74; @position = 8; @symbol_vardef = [zodiacSign,74,8,18]; ]
+    var zodiacSign;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 78; @position = 8; @symbol_vardef = [lastZodiacDate,78,8,22]; ]
+    var lastZodiacDate = null;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 80; @position = 8; @symbol_vardef = [weatherConditions,80,8,25]; ]
+    var weatherConditions = null;
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 87; @symbol_functiondef = [initialize,87,13,23]; ]
+    function initialize() as Void {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_87_26_89_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 88 8 ]
+        %tmp.1 = self;
+        symbol [ update %tmp.2 88 8 14 ];
+        %tmp.2 = getv function %tmp.1 :update;
+        invoke %tmp.1 %tmp.2();
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_87_26_89_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 93; @symbol_functiondef = [setWeatherConditions,93,13,33]; @symbol_param<0> = [conditions,93,34,44]; ]
+    function setWeatherConditions(conditions) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_93_46_96_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 94 8 ]
+        %tmp.1 = lgetv %conditions;
+        symbol [ conditions %tmp.1 94 28 38 ];
+        symbol [ weatherConditions ? 94 8 25 ];
+        putv self :weatherConditions %tmp.1;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 95 8 ]
+        %tmp.2 = self;
+        symbol [ update %tmp.3 95 8 14 ];
+        %tmp.3 = getv function %tmp.2 :update;
+        invoke %tmp.2 %tmp.3();
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_93_46_96_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 113; @symbol_functiondef = [isNight,113,13,20]; ]
+    function isNight() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 115 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_8_117_8_if_stmt:
+        symbol [ weatherConditions %tmp.2 115 12 29 ];
+        %tmp.2 = getv ? :weatherConditions;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_8_117_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_8_117_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_39_117_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 116 12 ]
+        %tmp.5 = null;
+        ret %tmp.5;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_39_117_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_8_117_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_115_8_117_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 119 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %location.1 = local;
+        symbol [ location %location.1 119 12 20 ];
+        symbol [ weatherConditions %tmp.7 120 12 29 ];
+        %tmp.7 = getv ? :weatherConditions;
+        symbol [ observationLocationPosition %tmp.8 120 30 57 ];
+        %tmp.8 = getv %tmp.7 :observationLocationPosition;
+        lputv %location.1 %tmp.8;
+        symbol [ location %location.1 119 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 122 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_8_124_8_if_stmt:
+        %tmp.9 = lgetv %location.1;
+        symbol [ location %tmp.9 122 12 20 ];
+        %tmp.10 = null;
+        %tmp.11 = eq %tmp.9 %tmp.10;
+        bf %tmp.11 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_8_124_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_8_124_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_30_124_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 123 12 ]
+        %tmp.12 = null;
+        ret %tmp.12;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_30_124_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_8_124_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_122_8_124_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 126 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %date.2 = local;
+        symbol [ date %date.2 126 12 16 ];
+        symbol [ Time %tmp.13 126 19 23 ];
+        %tmp.13 = getm $.Toybox.Time;
+        symbol [ now %tmp.14 126 24 27 ];
+        %tmp.14 = getv function %tmp.13 :now;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        lputv %date.2 %tmp.15;
+        symbol [ date %date.2 126 12 16 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 128 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunrise.3 = local;
+        symbol [ sunrise %sunrise.3 128 12 19 ];
+        symbol [ Weather %tmp.17 128 22 29 ];
+        %tmp.17 = getv ? :Weather;
+        symbol [ getSunrise %tmp.18 128 30 40 ];
+        %tmp.18 = getv function %tmp.17 :getSunrise;
+        %tmp.19 = lgetv %location.1;
+        symbol [ location %tmp.19 129 12 20 ];
+        %tmp.20 = lgetv %date.2;
+        symbol [ date %tmp.20 130 12 16 ];
+        %tmp.21 = invoke %tmp.17 %tmp.18(%tmp.19, %tmp.20);
+        lputv %sunrise.3 %tmp.21;
+        symbol [ sunrise %sunrise.3 128 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 133 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunset.4 = local;
+        symbol [ sunset %sunset.4 133 12 18 ];
+        symbol [ Weather %tmp.23 133 21 28 ];
+        %tmp.23 = getv ? :Weather;
+        symbol [ getSunset %tmp.24 133 29 38 ];
+        %tmp.24 = getv function %tmp.23 :getSunset;
+        %tmp.25 = lgetv %location.1;
+        symbol [ location %tmp.25 134 12 20 ];
+        %tmp.26 = lgetv %date.2;
+        symbol [ date %tmp.26 135 12 16 ];
+        %tmp.27 = invoke %tmp.23 %tmp.24(%tmp.25, %tmp.26);
+        lputv %sunset.4 %tmp.27;
+        symbol [ sunset %sunset.4 133 12 18 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 138 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_12_138_41_begin:
+        %tmp.28 = lgetv %sunrise.3;
+        symbol [ sunrise %tmp.28 138 12 19 ];
+        %tmp.29 = null;
+        %tmp.30 = eq %tmp.28 %tmp.29;
+        bt %tmp.30 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_31_138_41_false:
+        %tmp.31 = lgetv %sunset.4;
+        symbol [ sunset %tmp.31 138 31 37 ];
+        %tmp.32 = null;
+        %tmp.33 = eq %tmp.31 %tmp.32;
+        push %tmp.33;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_31_138_41_end:
+        %tmp.34 = phi [%tmp.30 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_12_138_41_begin] [%tmp.33 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_31_138_41_false] [%tmp.34 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_31_138_41_end];
+        bf %tmp.34 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_47_140_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 139 12 ]
+        %tmp.35 = null;
+        ret %tmp.35;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_47_140_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_138_8_140_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 142 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunriseLocal.5 = local;
+        symbol [ sunriseLocal %sunriseLocal.5 142 12 24 ];
+        symbol [ Gregorian %tmp.36 142 27 36 ];
+        %tmp.36 = getm $.Toybox.Time.Gregorian;
+        symbol [ localMoment %tmp.37 142 37 48 ];
+        %tmp.37 = getv function %tmp.36 :localMoment;
+        %tmp.38 = lgetv %location.1;
+        symbol [ location %tmp.38 143 12 20 ];
+        %tmp.39 = lgetv %sunrise.3;
+        symbol [ sunrise %tmp.39 144 12 19 ];
+        %tmp.40 = invoke %tmp.36 %tmp.37(%tmp.38, %tmp.39);
+        lputv %sunriseLocal.5 %tmp.40;
+        symbol [ sunriseLocal %sunriseLocal.5 142 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 147 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunsetLocal.6 = local;
+        symbol [ sunsetLocal %sunsetLocal.6 147 12 23 ];
+        symbol [ Gregorian %tmp.41 147 26 35 ];
+        %tmp.41 = getm $.Toybox.Time.Gregorian;
+        symbol [ localMoment %tmp.42 147 36 47 ];
+        %tmp.42 = getv function %tmp.41 :localMoment;
+        %tmp.43 = lgetv %location.1;
+        symbol [ location %tmp.43 148 12 20 ];
+        %tmp.44 = lgetv %sunset.4;
+        symbol [ sunset %tmp.44 149 12 18 ];
+        %tmp.45 = invoke %tmp.41 %tmp.42(%tmp.43, %tmp.44);
+        lputv %sunsetLocal.6 %tmp.45;
+        symbol [ sunsetLocal %sunsetLocal.6 147 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 152 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_12_152_51_begin:
+        %tmp.46 = lgetv %sunriseLocal.5;
+        symbol [ sunriseLocal %tmp.46 152 12 24 ];
+        %tmp.47 = null;
+        %tmp.48 = eq %tmp.46 %tmp.47;
+        bt %tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_36_152_51_false:
+        %tmp.49 = lgetv %sunsetLocal.6;
+        symbol [ sunsetLocal %tmp.49 152 36 47 ];
+        %tmp.50 = null;
+        %tmp.51 = eq %tmp.49 %tmp.50;
+        push %tmp.51;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_36_152_51_end:
+        %tmp.52 = phi [%tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_12_152_51_begin] [%tmp.51 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_36_152_51_false] [%tmp.52 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_36_152_51_end];
+        bf %tmp.52 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_57_154_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 153 12 ]
+        %tmp.53 = null;
+        ret %tmp.53;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_57_154_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_152_8_154_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 156 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %nowInfo.7 = local;
+        symbol [ nowInfo %nowInfo.7 156 12 19 ];
+        symbol [ Gregorian %tmp.54 156 22 31 ];
+        %tmp.54 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.55 156 32 36 ];
+        %tmp.55 = getv function %tmp.54 :info;
+        %tmp.56 = lgetv %date.2;
+        symbol [ date %tmp.56 157 12 16 ];
+        symbol [ Time %tmp.57 158 12 16 ];
+        %tmp.57 = getm $.Toybox.Time;
+        symbol [ FORMAT_LONG %tmp.58 158 17 28 ];
+        %tmp.58 = getv %tmp.57 :FORMAT_LONG;
+        %tmp.59 = invoke %tmp.54 %tmp.55(%tmp.56, %tmp.58);
+        lputv %nowInfo.7 %tmp.59;
+        symbol [ nowInfo %nowInfo.7 156 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 161 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunriseInfo.8 = local;
+        symbol [ sunriseInfo %sunriseInfo.8 161 12 23 ];
+        symbol [ Gregorian %tmp.60 161 26 35 ];
+        %tmp.60 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.61 161 36 40 ];
+        %tmp.61 = getv function %tmp.60 :info;
+        %tmp.62 = lgetv %sunriseLocal.5;
+        symbol [ sunriseLocal %tmp.62 162 12 24 ];
+        symbol [ Time %tmp.63 163 12 16 ];
+        %tmp.63 = getm $.Toybox.Time;
+        symbol [ FORMAT_LONG %tmp.64 163 17 28 ];
+        %tmp.64 = getv %tmp.63 :FORMAT_LONG;
+        %tmp.65 = invoke %tmp.60 %tmp.61(%tmp.62, %tmp.64);
+        lputv %sunriseInfo.8 %tmp.65;
+        symbol [ sunriseInfo %sunriseInfo.8 161 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 166 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunsetInfo.9 = local;
+        symbol [ sunsetInfo %sunsetInfo.9 166 12 22 ];
+        symbol [ Gregorian %tmp.66 166 25 34 ];
+        %tmp.66 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.67 166 35 39 ];
+        %tmp.67 = getv function %tmp.66 :info;
+        %tmp.68 = lgetv %sunsetLocal.6;
+        symbol [ sunsetLocal %tmp.68 167 12 23 ];
+        symbol [ Time %tmp.69 168 12 16 ];
+        %tmp.69 = getm $.Toybox.Time;
+        symbol [ FORMAT_LONG %tmp.70 168 17 28 ];
+        %tmp.70 = getv %tmp.69 :FORMAT_LONG;
+        %tmp.71 = invoke %tmp.66 %tmp.67(%tmp.68, %tmp.70);
+        lputv %sunsetInfo.9 %tmp.71;
+        symbol [ sunsetInfo %sunsetInfo.9 166 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 171 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %nowMinutes.10 = local;
+        symbol [ nowMinutes %nowMinutes.10 171 12 22 ];
+        %tmp.72 = lgetv %nowInfo.7;
+        symbol [ nowInfo %tmp.72 172 12 19 ];
+        symbol [ hour %tmp.73 172 20 24 ];
+        %tmp.73 = getv %tmp.72 :hour;
+        %tmp.74 = 60;
+        %tmp.75 = mul %tmp.73 %tmp.74;
+        %tmp.76 = lgetv %nowInfo.7;
+        symbol [ nowInfo %tmp.76 173 12 19 ];
+        symbol [ min %tmp.77 173 20 23 ];
+        %tmp.77 = getv %tmp.76 :min;
+        %tmp.78 = add %tmp.75 %tmp.77;
+        lputv %nowMinutes.10 %tmp.78;
+        symbol [ nowMinutes %nowMinutes.10 171 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 175 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunriseMinutes.11 = local;
+        symbol [ sunriseMinutes %sunriseMinutes.11 175 12 26 ];
+        %tmp.79 = lgetv %sunriseInfo.8;
+        symbol [ sunriseInfo %tmp.79 176 12 23 ];
+        symbol [ hour %tmp.80 176 24 28 ];
+        %tmp.80 = getv %tmp.79 :hour;
+        %tmp.81 = 60;
+        %tmp.82 = mul %tmp.80 %tmp.81;
+        %tmp.83 = lgetv %sunriseInfo.8;
+        symbol [ sunriseInfo %tmp.83 177 12 23 ];
+        symbol [ min %tmp.84 177 24 27 ];
+        %tmp.84 = getv %tmp.83 :min;
+        %tmp.85 = add %tmp.82 %tmp.84;
+        lputv %sunriseMinutes.11 %tmp.85;
+        symbol [ sunriseMinutes %sunriseMinutes.11 175 12 26 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 179 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop" ]
+        %sunsetMinutes.12 = local;
+        symbol [ sunsetMinutes %sunsetMinutes.12 179 12 25 ];
+        %tmp.86 = lgetv %sunsetInfo.9;
+        symbol [ sunsetInfo %tmp.86 180 12 22 ];
+        symbol [ hour %tmp.87 180 23 27 ];
+        %tmp.87 = getv %tmp.86 :hour;
+        %tmp.88 = 60;
+        %tmp.89 = mul %tmp.87 %tmp.88;
+        %tmp.90 = lgetv %sunsetInfo.9;
+        symbol [ sunsetInfo %tmp.90 181 12 22 ];
+        symbol [ min %tmp.91 181 23 26 ];
+        %tmp.91 = getv %tmp.90 :min;
+        %tmp.92 = add %tmp.89 %tmp.91;
+        lputv %sunsetMinutes.12 %tmp.92;
+        symbol [ sunsetMinutes %sunsetMinutes.12 179 12 25 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 183 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_183_15_184_26_begin:
+        %tmp.93 = lgetv %nowMinutes.10;
+        symbol [ nowMinutes %tmp.93 183 15 25 ];
+        %tmp.94 = lgetv %sunriseMinutes.11;
+        symbol [ sunriseMinutes %tmp.94 183 28 42 ];
+        %tmp.95 = lt %tmp.93 %tmp.94;
+        %tmp.96 = dup %tmp.95;
+        bt %tmp.96 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_184_12_184_26_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_184_12_184_26_false:
+        %tmp.97 = lgetv %nowMinutes.10;
+        symbol [ nowMinutes %tmp.97 184 12 22 ];
+        %tmp.98 = lgetv %sunsetMinutes.12;
+        symbol [ sunsetMinutes %tmp.98 184 26 39 ];
+        %tmp.99 = gte %tmp.97 %tmp.98;
+        %tmp.100 = or %tmp.95 %tmp.99;
+        push %tmp.100;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_184_12_184_26_end:
+        %tmp.101 = phi [%tmp.96 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_183_15_184_26_begin] [%tmp.100 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_184_12_184_26_false] [%tmp.101 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_184_12_184_26_end];
+        ret %tmp.101;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_113_23_185_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 192; @symbol_functiondef = [isZodiacStartDay,192,13,29]; ]
+    function isZodiacStartDay() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 194 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_stop" ]
+        %dateInfo.1 = local;
+        symbol [ dateInfo %dateInfo.1 194 12 20 ];
+        symbol [ Gregorian %tmp.1 194 23 32 ];
+        %tmp.1 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.2 194 33 37 ];
+        %tmp.2 = getv function %tmp.1 :info;
+        symbol [ Time %tmp.3 195 12 16 ];
+        %tmp.3 = getm $.Toybox.Time;
+        symbol [ now %tmp.4 195 17 20 ];
+        %tmp.4 = getv function %tmp.3 :now;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        symbol [ Time %tmp.6 196 12 16 ];
+        %tmp.6 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.7 196 17 29 ];
+        %tmp.7 = getv %tmp.6 :FORMAT_SHORT;
+        %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.5, %tmp.7);
+        lputv %dateInfo.1 %tmp.8;
+        symbol [ dateInfo %dateInfo.1 194 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 199 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_stop" ]
+        %month.2 = local;
+        symbol [ month %month.2 199 12 17 ];
+        %tmp.9 = lgetv %dateInfo.1;
+        symbol [ dateInfo %tmp.9 199 20 28 ];
+        symbol [ month %tmp.10 199 29 34 ];
+        %tmp.10 = getv %tmp.9 :month;
+        symbol [ toNumber %tmp.11 199 35 43 ];
+        %tmp.11 = getv function %tmp.10 :toNumber;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        lputv %month.2 %tmp.12;
+        symbol [ month %month.2 199 12 17 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 200 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_stop" ]
+        %day.3 = local;
+        symbol [ day %day.3 200 12 15 ];
+        %tmp.13 = lgetv %dateInfo.1;
+        symbol [ dateInfo %tmp.13 200 18 26 ];
+        symbol [ day %tmp.14 200 27 30 ];
+        %tmp.14 = getv %tmp.13 :day;
+        symbol [ toNumber %tmp.15 200 31 39 ];
+        %tmp.15 = getv function %tmp.14 :toNumber;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        lputv %day.3 %tmp.16;
+        symbol [ day %day.3 200 12 15 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 202 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_12_202_33_begin:
+        %tmp.17 = lgetv %month.2;
+        symbol [ month %tmp.17 202 12 17 ];
+        %tmp.18 = 3;
+        %tmp.19 = eq %tmp.17 %tmp.18;
+        bf %tmp.19 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_26_202_33_true:
+        %tmp.20 = lgetv %day.3;
+        symbol [ day %tmp.20 202 26 29 ];
+        %tmp.21 = 21;
+        %tmp.22 = eq %tmp.20 %tmp.21;
+        push %tmp.22;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_26_202_33_end:
+        %tmp.23 = phi [%tmp.19 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_12_202_33_begin] [%tmp.22 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_26_202_33_true] [%tmp.23 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_26_202_33_end];
+        bf %tmp.23 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_37_204_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 203 12 ]
+        %tmp.24 = true;
+        ret %tmp.24;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_37_204_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_202_8_204_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 206 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_12_206_33_begin:
+        %tmp.25 = lgetv %month.2;
+        symbol [ month %tmp.25 206 12 17 ];
+        %tmp.26 = 4;
+        %tmp.27 = eq %tmp.25 %tmp.26;
+        bf %tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_26_206_33_true:
+        %tmp.28 = lgetv %day.3;
+        symbol [ day %tmp.28 206 26 29 ];
+        %tmp.29 = 20;
+        %tmp.30 = eq %tmp.28 %tmp.29;
+        push %tmp.30;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_26_206_33_end:
+        %tmp.31 = phi [%tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_12_206_33_begin] [%tmp.30 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_26_206_33_true] [%tmp.31 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_26_206_33_end];
+        bf %tmp.31 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_37_208_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 207 12 ]
+        %tmp.32 = true;
+        ret %tmp.32;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_37_208_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_206_8_208_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 210 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_12_210_33_begin:
+        %tmp.33 = lgetv %month.2;
+        symbol [ month %tmp.33 210 12 17 ];
+        %tmp.34 = 5;
+        %tmp.35 = eq %tmp.33 %tmp.34;
+        bf %tmp.35 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_26_210_33_true:
+        %tmp.36 = lgetv %day.3;
+        symbol [ day %tmp.36 210 26 29 ];
+        %tmp.37 = 21;
+        %tmp.38 = eq %tmp.36 %tmp.37;
+        push %tmp.38;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_26_210_33_end:
+        %tmp.39 = phi [%tmp.35 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_12_210_33_begin] [%tmp.38 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_26_210_33_true] [%tmp.39 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_26_210_33_end];
+        bf %tmp.39 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_37_212_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 211 12 ]
+        %tmp.40 = true;
+        ret %tmp.40;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_37_212_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_210_8_212_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 214 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_12_214_33_begin:
+        %tmp.41 = lgetv %month.2;
+        symbol [ month %tmp.41 214 12 17 ];
+        %tmp.42 = 6;
+        %tmp.43 = eq %tmp.41 %tmp.42;
+        bf %tmp.43 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_26_214_33_true:
+        %tmp.44 = lgetv %day.3;
+        symbol [ day %tmp.44 214 26 29 ];
+        %tmp.45 = 21;
+        %tmp.46 = eq %tmp.44 %tmp.45;
+        push %tmp.46;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_26_214_33_end:
+        %tmp.47 = phi [%tmp.43 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_12_214_33_begin] [%tmp.46 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_26_214_33_true] [%tmp.47 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_26_214_33_end];
+        bf %tmp.47 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_37_216_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 215 12 ]
+        %tmp.48 = true;
+        ret %tmp.48;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_37_216_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_214_8_216_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 218 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_12_218_33_begin:
+        %tmp.49 = lgetv %month.2;
+        symbol [ month %tmp.49 218 12 17 ];
+        %tmp.50 = 7;
+        %tmp.51 = eq %tmp.49 %tmp.50;
+        bf %tmp.51 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_26_218_33_true:
+        %tmp.52 = lgetv %day.3;
+        symbol [ day %tmp.52 218 26 29 ];
+        %tmp.53 = 23;
+        %tmp.54 = eq %tmp.52 %tmp.53;
+        push %tmp.54;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_26_218_33_end:
+        %tmp.55 = phi [%tmp.51 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_12_218_33_begin] [%tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_26_218_33_true] [%tmp.55 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_26_218_33_end];
+        bf %tmp.55 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_37_220_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 219 12 ]
+        %tmp.56 = true;
+        ret %tmp.56;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_37_220_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_218_8_220_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 222 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_12_222_33_begin:
+        %tmp.57 = lgetv %month.2;
+        symbol [ month %tmp.57 222 12 17 ];
+        %tmp.58 = 8;
+        %tmp.59 = eq %tmp.57 %tmp.58;
+        bf %tmp.59 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_26_222_33_true:
+        %tmp.60 = lgetv %day.3;
+        symbol [ day %tmp.60 222 26 29 ];
+        %tmp.61 = 23;
+        %tmp.62 = eq %tmp.60 %tmp.61;
+        push %tmp.62;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_26_222_33_end:
+        %tmp.63 = phi [%tmp.59 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_12_222_33_begin] [%tmp.62 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_26_222_33_true] [%tmp.63 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_26_222_33_end];
+        bf %tmp.63 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_37_224_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 223 12 ]
+        %tmp.64 = true;
+        ret %tmp.64;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_37_224_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_222_8_224_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 226 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_12_226_33_begin:
+        %tmp.65 = lgetv %month.2;
+        symbol [ month %tmp.65 226 12 17 ];
+        %tmp.66 = 9;
+        %tmp.67 = eq %tmp.65 %tmp.66;
+        bf %tmp.67 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_26_226_33_true:
+        %tmp.68 = lgetv %day.3;
+        symbol [ day %tmp.68 226 26 29 ];
+        %tmp.69 = 23;
+        %tmp.70 = eq %tmp.68 %tmp.69;
+        push %tmp.70;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_26_226_33_end:
+        %tmp.71 = phi [%tmp.67 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_12_226_33_begin] [%tmp.70 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_26_226_33_true] [%tmp.71 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_26_226_33_end];
+        bf %tmp.71 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_37_228_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 227 12 ]
+        %tmp.72 = true;
+        ret %tmp.72;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_37_228_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_226_8_228_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 230 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_12_230_34_begin:
+        %tmp.73 = lgetv %month.2;
+        symbol [ month %tmp.73 230 12 17 ];
+        %tmp.74 = 10;
+        %tmp.75 = eq %tmp.73 %tmp.74;
+        bf %tmp.75 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_27_230_34_true:
+        %tmp.76 = lgetv %day.3;
+        symbol [ day %tmp.76 230 27 30 ];
+        %tmp.77 = 23;
+        %tmp.78 = eq %tmp.76 %tmp.77;
+        push %tmp.78;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_27_230_34_end:
+        %tmp.79 = phi [%tmp.75 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_12_230_34_begin] [%tmp.78 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_27_230_34_true] [%tmp.79 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_27_230_34_end];
+        bf %tmp.79 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_38_232_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 231 12 ]
+        %tmp.80 = true;
+        ret %tmp.80;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_38_232_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_230_8_232_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 234 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_12_234_34_begin:
+        %tmp.81 = lgetv %month.2;
+        symbol [ month %tmp.81 234 12 17 ];
+        %tmp.82 = 11;
+        %tmp.83 = eq %tmp.81 %tmp.82;
+        bf %tmp.83 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_27_234_34_true:
+        %tmp.84 = lgetv %day.3;
+        symbol [ day %tmp.84 234 27 30 ];
+        %tmp.85 = 22;
+        %tmp.86 = eq %tmp.84 %tmp.85;
+        push %tmp.86;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_27_234_34_end:
+        %tmp.87 = phi [%tmp.83 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_12_234_34_begin] [%tmp.86 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_27_234_34_true] [%tmp.87 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_27_234_34_end];
+        bf %tmp.87 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_38_236_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 235 12 ]
+        %tmp.88 = true;
+        ret %tmp.88;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_38_236_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_234_8_236_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 238 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_12_238_34_begin:
+        %tmp.89 = lgetv %month.2;
+        symbol [ month %tmp.89 238 12 17 ];
+        %tmp.90 = 12;
+        %tmp.91 = eq %tmp.89 %tmp.90;
+        bf %tmp.91 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_27_238_34_true:
+        %tmp.92 = lgetv %day.3;
+        symbol [ day %tmp.92 238 27 30 ];
+        %tmp.93 = 22;
+        %tmp.94 = eq %tmp.92 %tmp.93;
+        push %tmp.94;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_27_238_34_end:
+        %tmp.95 = phi [%tmp.91 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_12_238_34_begin] [%tmp.94 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_27_238_34_true] [%tmp.95 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_27_238_34_end];
+        bf %tmp.95 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_38_240_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 239 12 ]
+        %tmp.96 = true;
+        ret %tmp.96;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_38_240_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_238_8_240_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 242 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_12_242_33_begin:
+        %tmp.97 = lgetv %month.2;
+        symbol [ month %tmp.97 242 12 17 ];
+        %tmp.98 = 1;
+        %tmp.99 = eq %tmp.97 %tmp.98;
+        bf %tmp.99 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_26_242_33_true:
+        %tmp.100 = lgetv %day.3;
+        symbol [ day %tmp.100 242 26 29 ];
+        %tmp.101 = 20;
+        %tmp.102 = eq %tmp.100 %tmp.101;
+        push %tmp.102;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_26_242_33_end:
+        %tmp.103 = phi [%tmp.99 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_12_242_33_begin] [%tmp.102 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_26_242_33_true] [%tmp.103 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_26_242_33_end];
+        bf %tmp.103 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_37_244_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 243 12 ]
+        %tmp.104 = true;
+        ret %tmp.104;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_37_244_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_242_8_244_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 246 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_12_246_33_begin:
+        %tmp.105 = lgetv %month.2;
+        symbol [ month %tmp.105 246 12 17 ];
+        %tmp.106 = 2;
+        %tmp.107 = eq %tmp.105 %tmp.106;
+        bf %tmp.107 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_26_246_33_true:
+        %tmp.108 = lgetv %day.3;
+        symbol [ day %tmp.108 246 26 29 ];
+        %tmp.109 = 19;
+        %tmp.110 = eq %tmp.108 %tmp.109;
+        push %tmp.110;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_26_246_33_end:
+        %tmp.111 = phi [%tmp.107 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_12_246_33_begin] [%tmp.110 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_26_246_33_true] [%tmp.111 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_26_246_33_end];
+        bf %tmp.111 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_37_248_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 247 12 ]
+        %tmp.112 = true;
+        ret %tmp.112;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_37_248_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_246_8_248_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 250 8 ]
+        %tmp.113 = false;
+        ret %tmp.113;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_192_32_251_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 258; @symbol_functiondef = [update,258,13,19]; ]
+    function update() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 260 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_stop" ]
+        %today.1 = local;
+        symbol [ today %today.1 260 12 17 ];
+        symbol [ Gregorian %tmp.1 260 20 29 ];
+        %tmp.1 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.2 260 30 34 ];
+        %tmp.2 = getv function %tmp.1 :info;
+        symbol [ Time %tmp.3 261 12 16 ];
+        %tmp.3 = getm $.Toybox.Time;
+        symbol [ now %tmp.4 261 17 20 ];
+        %tmp.4 = getv function %tmp.3 :now;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        symbol [ Time %tmp.6 262 12 16 ];
+        %tmp.6 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.7 262 17 29 ];
+        %tmp.7 = getv %tmp.6 :FORMAT_SHORT;
+        %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.5, %tmp.7);
+        lputv %today.1 %tmp.8;
+        symbol [ today %today.1 260 12 17 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 267 8 ]
+        %tmp.9 = self;
+        symbol [ calculateMoonPhase %tmp.10 267 20 38 ];
+        %tmp.10 = getv function %tmp.9 :calculateMoonPhase;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        symbol [ moonPhase ? 267 8 17 ];
+        putv self :moonPhase %tmp.11;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 271 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_stop" ]
+        %currentDate.2 = local;
+        symbol [ currentDate %currentDate.2 271 12 23 ];
+        %tmp.12 = lgetv %today.1;
+        symbol [ today %tmp.12 272 12 17 ];
+        symbol [ year %tmp.13 272 18 22 ];
+        %tmp.13 = getv %tmp.12 :year;
+        symbol [ toNumber %tmp.14 272 23 31 ];
+        %tmp.14 = getv function %tmp.13 :toNumber;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        %tmp.16 = 10000;
+        %tmp.17 = mul %tmp.15 %tmp.16;
+        %tmp.18 = lgetv %today.1;
+        symbol [ today %tmp.18 273 12 17 ];
+        symbol [ month %tmp.19 273 18 23 ];
+        %tmp.19 = getv %tmp.18 :month;
+        symbol [ toNumber %tmp.20 273 24 32 ];
+        %tmp.20 = getv function %tmp.19 :toNumber;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        %tmp.22 = 100;
+        %tmp.23 = mul %tmp.21 %tmp.22;
+        %tmp.24 = add %tmp.17 %tmp.23;
+        %tmp.25 = lgetv %today.1;
+        symbol [ today %tmp.25 274 12 17 ];
+        symbol [ day %tmp.26 274 18 21 ];
+        %tmp.26 = getv %tmp.25 :day;
+        symbol [ toNumber %tmp.27 274 22 30 ];
+        %tmp.27 = getv function %tmp.26 :toNumber;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = add %tmp.24 %tmp.28;
+        lputv %currentDate.2 %tmp.29;
+        symbol [ currentDate %currentDate.2 271 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 276 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_12_277_27_begin:
+        symbol [ lastZodiacDate %tmp.31 276 12 26 ];
+        %tmp.31 = getv ? :lastZodiacDate;
+        %tmp.32 = null;
+        %tmp.33 = eq %tmp.31 %tmp.32;
+        bt %tmp.33 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_12_277_27_false:
+        %tmp.34 = lgetv %currentDate.2;
+        symbol [ currentDate %tmp.34 277 12 23 ];
+        symbol [ lastZodiacDate %tmp.36 277 27 41 ];
+        %tmp.36 = getv ? :lastZodiacDate;
+        %tmp.37 = as %tmp.36 { (!Null) };
+        %tmp.38 = ne %tmp.34 %tmp.37;
+        push %tmp.38;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_12_277_27_end:
+        %tmp.39 = phi [%tmp.33 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_12_277_27_begin] [%tmp.38 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_12_277_27_false] [%tmp.39 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_12_277_27_end];
+        bf %tmp.39 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_43_285_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 279 12 ]
+        %tmp.40 = self;
+        symbol [ calculateZodiacSign %tmp.41 279 25 44 ];
+        %tmp.41 = getv function %tmp.40 :calculateZodiacSign;
+        %tmp.42 = lgetv %today.1;
+        symbol [ today %tmp.42 280 16 21 ];
+        symbol [ month %tmp.43 280 22 27 ];
+        %tmp.43 = getv %tmp.42 :month;
+        %tmp.44 = lgetv %today.1;
+        symbol [ today %tmp.44 281 16 21 ];
+        symbol [ day %tmp.45 281 22 25 ];
+        %tmp.45 = getv %tmp.44 :day;
+        %tmp.46 = invoke %tmp.40 %tmp.41(%tmp.43, %tmp.45);
+        symbol [ zodiacSign ? 279 12 22 ];
+        putv self :zodiacSign %tmp.46;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 284 12 ]
+        %tmp.47 = lgetv %currentDate.2;
+        symbol [ currentDate %tmp.47 284 29 40 ];
+        symbol [ lastZodiacDate ? 284 12 26 ];
+        putv self :lastZodiacDate %tmp.47;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_277_43_285_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_276_8_285_8_if_end:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_258_22_286_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 293; @symbol_functiondef = [calculateMoonPhase,293,13,31]; ]
+    function calculateMoonPhase() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 295 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %now.1 = local;
+        symbol [ now %now.1 295 12 15 ];
+        symbol [ Time %tmp.1 295 18 22 ];
+        %tmp.1 = getm $.Toybox.Time;
+        symbol [ now %tmp.2 295 23 26 ];
+        %tmp.2 = getv function %tmp.1 :now;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ value %tmp.4 295 29 34 ];
+        %tmp.4 = getv function %tmp.3 :value;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        lputv %now.1 %tmp.5;
+        symbol [ now %now.1 295 12 15 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 297 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %elapsedSeconds.2 = local;
+        symbol [ elapsedSeconds %elapsedSeconds.2 297 12 26 ];
+        %tmp.6 = lgetv %now.1;
+        symbol [ now %tmp.6 298 12 15 ];
+        symbol [ REFERENCE_NEW_MOON %tmp.8 298 18 36 ];
+        %tmp.8 = getv ? :REFERENCE_NEW_MOON;
+        %tmp.9 = sub %tmp.6 %tmp.8;
+        lputv %elapsedSeconds.2 %tmp.9;
+        symbol [ elapsedSeconds %elapsedSeconds.2 297 12 26 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 300 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %elapsedDays.3 = local;
+        symbol [ elapsedDays %elapsedDays.3 300 12 23 ];
+        %tmp.10 = lgetv %elapsedSeconds.2;
+        symbol [ elapsedSeconds %tmp.10 301 12 26 ];
+        symbol [ Gregorian %tmp.11 301 29 38 ];
+        %tmp.11 = getm $.Toybox.Time.Gregorian;
+        symbol [ SECONDS_PER_DAY %tmp.12 301 39 54 ];
+        %tmp.12 = getv %tmp.11 :SECONDS_PER_DAY;
+        %tmp.13 = div %tmp.10 %tmp.12;
+        lputv %elapsedDays.3 %tmp.13;
+        symbol [ elapsedDays %elapsedDays.3 300 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 305 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %completeCycles.4 = local;
+        symbol [ completeCycles %completeCycles.4 305 12 26 ];
+        %tmp.14 = lgetv %elapsedDays.3;
+        symbol [ elapsedDays %tmp.14 306 13 24 ];
+        symbol [ MOON_CYCLE %tmp.16 306 27 37 ];
+        %tmp.16 = getv ? :MOON_CYCLE;
+        %tmp.17 = div %tmp.14 %tmp.16;
+        symbol [ toNumber %tmp.18 306 39 47 ];
+        %tmp.18 = getv function %tmp.17 :toNumber;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        lputv %completeCycles.4 %tmp.19;
+        symbol [ completeCycles %completeCycles.4 305 12 26 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 310 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %moonAge.5 = local;
+        symbol [ moonAge %moonAge.5 310 12 19 ];
+        %tmp.20 = lgetv %elapsedDays.3;
+        symbol [ elapsedDays %tmp.20 311 12 23 ];
+        %tmp.21 = lgetv %completeCycles.4;
+        symbol [ completeCycles %tmp.21 312 13 27 ];
+        symbol [ MOON_CYCLE %tmp.23 312 30 40 ];
+        %tmp.23 = getv ? :MOON_CYCLE;
+        %tmp.24 = mul %tmp.21 %tmp.23;
+        %tmp.25 = sub %tmp.20 %tmp.24;
+        lputv %moonAge.5 %tmp.25;
+        symbol [ moonAge %moonAge.5 310 12 19 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 316 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_8_318_8_if_stmt:
+        %tmp.26 = lgetv %moonAge.5;
+        symbol [ moonAge %tmp.26 316 12 19 ];
+        %tmp.27 = 0;
+        %tmp.28 = lt %tmp.26 %tmp.27;
+        bf %tmp.28 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_8_318_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_8_318_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_25_318_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 317 12 ]
+        %tmp.29 = lgetv %moonAge.5;
+        symbol [ moonAge %tmp.29 317 12 19 ];
+        symbol [ MOON_CYCLE %tmp.31 317 23 33 ];
+        %tmp.31 = getv ? :MOON_CYCLE;
+        %tmp.32 = add %tmp.29 %tmp.31;
+        lputv %moonAge.5 %tmp.32;
+        symbol [ moonAge %moonAge.5 317 12 19 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_25_318_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_8_318_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_316_8_318_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 321 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %phaseLength.6 = local;
+        symbol [ phaseLength %phaseLength.6 321 12 23 ];
+        symbol [ MOON_CYCLE %tmp.34 322 12 22 ];
+        %tmp.34 = getv ? :MOON_CYCLE;
+        %tmp.35 = 8.0;
+        %tmp.36 = div %tmp.34 %tmp.35;
+        lputv %phaseLength.6 %tmp.36;
+        symbol [ phaseLength %phaseLength.6 321 12 23 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 324 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop" ]
+        %phase.7 = local;
+        symbol [ phase %phase.7 324 12 17 ];
+        %tmp.37 = lgetv %moonAge.5;
+        symbol [ moonAge %tmp.37 325 13 20 ];
+        %tmp.38 = lgetv %phaseLength.6;
+        symbol [ phaseLength %tmp.38 325 23 34 ];
+        %tmp.39 = div %tmp.37 %tmp.38;
+        symbol [ toNumber %tmp.40 325 36 44 ];
+        %tmp.40 = getv function %tmp.39 :toNumber;
+        %tmp.41 = invoke %tmp.39 %tmp.40();
+        lputv %phase.7 %tmp.41;
+        symbol [ phase %phase.7 324 12 17 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 328 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_8_330_8_if_stmt:
+        %tmp.42 = lgetv %phase.7;
+        symbol [ phase %tmp.42 328 12 17 ];
+        %tmp.43 = 0;
+        %tmp.44 = lt %tmp.42 %tmp.43;
+        bf %tmp.44 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_8_330_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_8_330_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_23_330_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 329 12 ]
+        %tmp.45 = 0;
+        lputv %phase.7 %tmp.45;
+        symbol [ phase %phase.7 329 12 17 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_23_330_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_8_330_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_328_8_330_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 332 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_8_334_8_if_stmt:
+        %tmp.46 = lgetv %phase.7;
+        symbol [ phase %tmp.46 332 12 17 ];
+        %tmp.47 = 7;
+        %tmp.48 = gt %tmp.46 %tmp.47;
+        bf %tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_8_334_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_8_334_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_23_334_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 333 12 ]
+        %tmp.49 = 7;
+        lputv %phase.7 %tmp.49;
+        symbol [ phase %phase.7 333 12 17 ];
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_23_334_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_8_334_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_332_8_334_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 336 8 ]
+        %tmp.50 = lgetv %phase.7;
+        symbol [ phase %tmp.50 336 15 20 ];
+        ret %tmp.50;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_293_34_337_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 344; @symbol_functiondef = [getSunEvent,344,13,24]; ]
+    function getSunEvent() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_344_27_361_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 346 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_8_348_8_if_stmt:
+        symbol [ weatherConditions %tmp.2 346 12 29 ];
+        %tmp.2 = getv ? :weatherConditions;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_8_348_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_8_348_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_39_348_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 347 12 ]
+        symbol [ SUN_EVENT_NONE %tmp.6 347 19 33 ];
+        %tmp.6 = getv ? :SUN_EVENT_NONE;
+        ret %tmp.6;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_39_348_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_8_348_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_346_8_348_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 350 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_344_27_361_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_344_27_361_4_stop" ]
+        %event.1 = local;
+        symbol [ event %event.1 350 12 17 ];
+        symbol [ DrawWeather %tmp.8 350 20 31 ];
+        %tmp.8 = getv ? :DrawWeather;
+        symbol [ getSunEvent %tmp.9 350 32 43 ];
+        %tmp.9 = getv function %tmp.8 :getSunEvent;
+        symbol [ weatherConditions %tmp.11 350 44 61 ];
+        %tmp.11 = getv ? :weatherConditions;
+        %tmp.12 = invoke %tmp.8 %tmp.9(%tmp.11);
+        lputv %event.1 %tmp.12;
+        symbol [ event %event.1 350 12 17 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 352 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_8_354_8_if_stmt:
+        %tmp.13 = lgetv %event.1;
+        symbol [ event %tmp.13 352 12 17 ];
+        symbol [ SUN_EVENT_SUNRISE %tmp.15 352 21 38 ];
+        %tmp.15 = getv ? :SUN_EVENT_SUNRISE;
+        %tmp.16 = eq %tmp.13 %tmp.15;
+        bf %tmp.16 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_8_354_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_8_354_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_40_354_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 353 12 ]
+        symbol [ SUN_EVENT_SUNRISE %tmp.18 353 19 36 ];
+        %tmp.18 = getv ? :SUN_EVENT_SUNRISE;
+        ret %tmp.18;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_40_354_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_8_354_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_352_8_354_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 356 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_8_358_8_if_stmt:
+        %tmp.19 = lgetv %event.1;
+        symbol [ event %tmp.19 356 12 17 ];
+        symbol [ SUN_EVENT_SUNSET %tmp.21 356 21 37 ];
+        %tmp.21 = getv ? :SUN_EVENT_SUNSET;
+        %tmp.22 = eq %tmp.19 %tmp.21;
+        bf %tmp.22 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_8_358_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_8_358_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_39_358_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 357 12 ]
+        symbol [ SUN_EVENT_SUNSET %tmp.24 357 19 35 ];
+        %tmp.24 = getv ? :SUN_EVENT_SUNSET;
+        ret %tmp.24;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_39_358_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_8_358_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_356_8_358_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 360 8 ]
+        symbol [ SUN_EVENT_NONE %tmp.26 360 15 29 ];
+        %tmp.26 = getv ? :SUN_EVENT_NONE;
+        ret %tmp.26;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_344_27_361_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 368; @symbol_functiondef = [calculateZodiacSign,368,13,32]; @symbol_param<0> = [month,368,33,38]; @symbol_param<1> = [day,368,40,43]; ]
+    function calculateZodiacSign(month, day) {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_368_45_443_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 370 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_12_371_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_13_370_34_begin:
+        %tmp.1 = lgetv %month;
+        symbol [ month %tmp.1 370 13 18 ];
+        %tmp.2 = 3;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_12_371_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_27_370_34_true:
+        %tmp.4 = lgetv %day;
+        symbol [ day %tmp.4 370 27 30 ];
+        %tmp.5 = 21;
+        %tmp.6 = gte %tmp.4 %tmp.5;
+        push %tmp.6;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_27_370_34_end:
+        %tmp.7 = phi [%tmp.3 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_13_370_34_begin] [%tmp.6 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_27_370_34_true] [%tmp.7 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_27_370_34_end];
+        bt %tmp.7 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_12_371_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_13_371_34_begin:
+        %tmp.8 = lgetv %month;
+        symbol [ month %tmp.8 371 13 18 ];
+        %tmp.9 = 4;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_27_371_34_true:
+        %tmp.11 = lgetv %day;
+        symbol [ day %tmp.11 371 27 30 ];
+        %tmp.12 = 19;
+        %tmp.13 = lte %tmp.11 %tmp.12;
+        push %tmp.13;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_27_371_34_end:
+        %tmp.14 = phi [%tmp.10 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_13_371_34_begin] [%tmp.13 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_27_371_34_true] [%tmp.14 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_27_371_34_end];
+        push %tmp.14;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_12_371_36_end:
+        %tmp.15 = phi [%tmp.7 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_12_371_36_begin] [%tmp.14 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_12_371_36_false] [%tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_12_371_36_end];
+        bf %tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_39_374_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 373 12 ]
+        symbol [ ZODIAC_ARIES %tmp.17 373 19 31 ];
+        %tmp.17 = getv ? :ZODIAC_ARIES;
+        ret %tmp.17;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_371_39_374_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_370_8_374_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 376 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_12_377_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_13_376_34_begin:
+        %tmp.18 = lgetv %month;
+        symbol [ month %tmp.18 376 13 18 ];
+        %tmp.19 = 4;
+        %tmp.20 = eq %tmp.18 %tmp.19;
+        bf %tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_12_377_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_27_376_34_true:
+        %tmp.21 = lgetv %day;
+        symbol [ day %tmp.21 376 27 30 ];
+        %tmp.22 = 20;
+        %tmp.23 = gte %tmp.21 %tmp.22;
+        push %tmp.23;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_27_376_34_end:
+        %tmp.24 = phi [%tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_13_376_34_begin] [%tmp.23 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_27_376_34_true] [%tmp.24 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_27_376_34_end];
+        bt %tmp.24 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_12_377_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_13_377_34_begin:
+        %tmp.25 = lgetv %month;
+        symbol [ month %tmp.25 377 13 18 ];
+        %tmp.26 = 5;
+        %tmp.27 = eq %tmp.25 %tmp.26;
+        bf %tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_27_377_34_true:
+        %tmp.28 = lgetv %day;
+        symbol [ day %tmp.28 377 27 30 ];
+        %tmp.29 = 20;
+        %tmp.30 = lte %tmp.28 %tmp.29;
+        push %tmp.30;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_27_377_34_end:
+        %tmp.31 = phi [%tmp.27 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_13_377_34_begin] [%tmp.30 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_27_377_34_true] [%tmp.31 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_27_377_34_end];
+        push %tmp.31;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_12_377_36_end:
+        %tmp.32 = phi [%tmp.24 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_12_377_36_begin] [%tmp.31 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_12_377_36_false] [%tmp.32 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_12_377_36_end];
+        bf %tmp.32 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_39_380_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 379 12 ]
+        symbol [ ZODIAC_TAURUS %tmp.34 379 19 32 ];
+        %tmp.34 = getv ? :ZODIAC_TAURUS;
+        ret %tmp.34;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_377_39_380_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_376_8_380_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 382 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_12_383_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_13_382_34_begin:
+        %tmp.35 = lgetv %month;
+        symbol [ month %tmp.35 382 13 18 ];
+        %tmp.36 = 5;
+        %tmp.37 = eq %tmp.35 %tmp.36;
+        bf %tmp.37 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_12_383_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_27_382_34_true:
+        %tmp.38 = lgetv %day;
+        symbol [ day %tmp.38 382 27 30 ];
+        %tmp.39 = 21;
+        %tmp.40 = gte %tmp.38 %tmp.39;
+        push %tmp.40;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_27_382_34_end:
+        %tmp.41 = phi [%tmp.37 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_13_382_34_begin] [%tmp.40 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_27_382_34_true] [%tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_27_382_34_end];
+        bt %tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_12_383_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_13_383_34_begin:
+        %tmp.42 = lgetv %month;
+        symbol [ month %tmp.42 383 13 18 ];
+        %tmp.43 = 6;
+        %tmp.44 = eq %tmp.42 %tmp.43;
+        bf %tmp.44 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_27_383_34_true:
+        %tmp.45 = lgetv %day;
+        symbol [ day %tmp.45 383 27 30 ];
+        %tmp.46 = 20;
+        %tmp.47 = lte %tmp.45 %tmp.46;
+        push %tmp.47;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_27_383_34_end:
+        %tmp.48 = phi [%tmp.44 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_13_383_34_begin] [%tmp.47 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_27_383_34_true] [%tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_27_383_34_end];
+        push %tmp.48;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_12_383_36_end:
+        %tmp.49 = phi [%tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_12_383_36_begin] [%tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_12_383_36_false] [%tmp.49 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_12_383_36_end];
+        bf %tmp.49 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_39_386_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 385 12 ]
+        symbol [ ZODIAC_GEMINI %tmp.51 385 19 32 ];
+        %tmp.51 = getv ? :ZODIAC_GEMINI;
+        ret %tmp.51;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_383_39_386_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_382_8_386_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 388 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_12_389_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_13_388_34_begin:
+        %tmp.52 = lgetv %month;
+        symbol [ month %tmp.52 388 13 18 ];
+        %tmp.53 = 6;
+        %tmp.54 = eq %tmp.52 %tmp.53;
+        bf %tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_12_389_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_27_388_34_true:
+        %tmp.55 = lgetv %day;
+        symbol [ day %tmp.55 388 27 30 ];
+        %tmp.56 = 21;
+        %tmp.57 = gte %tmp.55 %tmp.56;
+        push %tmp.57;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_27_388_34_end:
+        %tmp.58 = phi [%tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_13_388_34_begin] [%tmp.57 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_27_388_34_true] [%tmp.58 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_27_388_34_end];
+        bt %tmp.58 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_12_389_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_13_389_34_begin:
+        %tmp.59 = lgetv %month;
+        symbol [ month %tmp.59 389 13 18 ];
+        %tmp.60 = 7;
+        %tmp.61 = eq %tmp.59 %tmp.60;
+        bf %tmp.61 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_27_389_34_true:
+        %tmp.62 = lgetv %day;
+        symbol [ day %tmp.62 389 27 30 ];
+        %tmp.63 = 22;
+        %tmp.64 = lte %tmp.62 %tmp.63;
+        push %tmp.64;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_27_389_34_end:
+        %tmp.65 = phi [%tmp.61 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_13_389_34_begin] [%tmp.64 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_27_389_34_true] [%tmp.65 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_27_389_34_end];
+        push %tmp.65;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_12_389_36_end:
+        %tmp.66 = phi [%tmp.58 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_12_389_36_begin] [%tmp.65 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_12_389_36_false] [%tmp.66 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_12_389_36_end];
+        bf %tmp.66 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_39_392_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 391 12 ]
+        symbol [ ZODIAC_CANCER %tmp.68 391 19 32 ];
+        %tmp.68 = getv ? :ZODIAC_CANCER;
+        ret %tmp.68;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_389_39_392_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_388_8_392_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 394 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_12_395_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_13_394_34_begin:
+        %tmp.69 = lgetv %month;
+        symbol [ month %tmp.69 394 13 18 ];
+        %tmp.70 = 7;
+        %tmp.71 = eq %tmp.69 %tmp.70;
+        bf %tmp.71 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_12_395_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_27_394_34_true:
+        %tmp.72 = lgetv %day;
+        symbol [ day %tmp.72 394 27 30 ];
+        %tmp.73 = 23;
+        %tmp.74 = gte %tmp.72 %tmp.73;
+        push %tmp.74;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_27_394_34_end:
+        %tmp.75 = phi [%tmp.71 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_13_394_34_begin] [%tmp.74 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_27_394_34_true] [%tmp.75 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_27_394_34_end];
+        bt %tmp.75 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_12_395_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_13_395_34_begin:
+        %tmp.76 = lgetv %month;
+        symbol [ month %tmp.76 395 13 18 ];
+        %tmp.77 = 8;
+        %tmp.78 = eq %tmp.76 %tmp.77;
+        bf %tmp.78 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_27_395_34_true:
+        %tmp.79 = lgetv %day;
+        symbol [ day %tmp.79 395 27 30 ];
+        %tmp.80 = 22;
+        %tmp.81 = lte %tmp.79 %tmp.80;
+        push %tmp.81;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_27_395_34_end:
+        %tmp.82 = phi [%tmp.78 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_13_395_34_begin] [%tmp.81 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_27_395_34_true] [%tmp.82 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_27_395_34_end];
+        push %tmp.82;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_12_395_36_end:
+        %tmp.83 = phi [%tmp.75 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_12_395_36_begin] [%tmp.82 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_12_395_36_false] [%tmp.83 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_12_395_36_end];
+        bf %tmp.83 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_39_398_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 397 12 ]
+        symbol [ ZODIAC_LEO %tmp.85 397 19 29 ];
+        %tmp.85 = getv ? :ZODIAC_LEO;
+        ret %tmp.85;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_395_39_398_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_394_8_398_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 400 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_12_401_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_13_400_34_begin:
+        %tmp.86 = lgetv %month;
+        symbol [ month %tmp.86 400 13 18 ];
+        %tmp.87 = 8;
+        %tmp.88 = eq %tmp.86 %tmp.87;
+        bf %tmp.88 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_12_401_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_27_400_34_true:
+        %tmp.89 = lgetv %day;
+        symbol [ day %tmp.89 400 27 30 ];
+        %tmp.90 = 23;
+        %tmp.91 = gte %tmp.89 %tmp.90;
+        push %tmp.91;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_27_400_34_end:
+        %tmp.92 = phi [%tmp.88 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_13_400_34_begin] [%tmp.91 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_27_400_34_true] [%tmp.92 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_27_400_34_end];
+        bt %tmp.92 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_12_401_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_13_401_34_begin:
+        %tmp.93 = lgetv %month;
+        symbol [ month %tmp.93 401 13 18 ];
+        %tmp.94 = 9;
+        %tmp.95 = eq %tmp.93 %tmp.94;
+        bf %tmp.95 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_27_401_34_true:
+        %tmp.96 = lgetv %day;
+        symbol [ day %tmp.96 401 27 30 ];
+        %tmp.97 = 22;
+        %tmp.98 = lte %tmp.96 %tmp.97;
+        push %tmp.98;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_27_401_34_end:
+        %tmp.99 = phi [%tmp.95 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_13_401_34_begin] [%tmp.98 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_27_401_34_true] [%tmp.99 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_27_401_34_end];
+        push %tmp.99;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_12_401_36_end:
+        %tmp.100 = phi [%tmp.92 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_12_401_36_begin] [%tmp.99 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_12_401_36_false] [%tmp.100 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_12_401_36_end];
+        bf %tmp.100 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_39_404_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 403 12 ]
+        symbol [ ZODIAC_VIRGO %tmp.102 403 19 31 ];
+        %tmp.102 = getv ? :ZODIAC_VIRGO;
+        ret %tmp.102;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_401_39_404_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_400_8_404_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 406 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_12_407_37_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_13_406_34_begin:
+        %tmp.103 = lgetv %month;
+        symbol [ month %tmp.103 406 13 18 ];
+        %tmp.104 = 9;
+        %tmp.105 = eq %tmp.103 %tmp.104;
+        bf %tmp.105 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_12_407_37_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_27_406_34_true:
+        %tmp.106 = lgetv %day;
+        symbol [ day %tmp.106 406 27 30 ];
+        %tmp.107 = 23;
+        %tmp.108 = gte %tmp.106 %tmp.107;
+        push %tmp.108;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_27_406_34_end:
+        %tmp.109 = phi [%tmp.105 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_13_406_34_begin] [%tmp.108 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_27_406_34_true] [%tmp.109 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_27_406_34_end];
+        bt %tmp.109 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_12_407_37_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_13_407_35_begin:
+        %tmp.110 = lgetv %month;
+        symbol [ month %tmp.110 407 13 18 ];
+        %tmp.111 = 10;
+        %tmp.112 = eq %tmp.110 %tmp.111;
+        bf %tmp.112 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_28_407_35_true:
+        %tmp.113 = lgetv %day;
+        symbol [ day %tmp.113 407 28 31 ];
+        %tmp.114 = 22;
+        %tmp.115 = lte %tmp.113 %tmp.114;
+        push %tmp.115;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_28_407_35_end:
+        %tmp.116 = phi [%tmp.112 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_13_407_35_begin] [%tmp.115 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_28_407_35_true] [%tmp.116 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_28_407_35_end];
+        push %tmp.116;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_12_407_37_end:
+        %tmp.117 = phi [%tmp.109 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_12_407_37_begin] [%tmp.116 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_12_407_37_false] [%tmp.117 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_12_407_37_end];
+        bf %tmp.117 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_40_410_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 409 12 ]
+        symbol [ ZODIAC_LIBRA %tmp.119 409 19 31 ];
+        %tmp.119 = getv ? :ZODIAC_LIBRA;
+        ret %tmp.119;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_407_40_410_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_406_8_410_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 412 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_12_413_37_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_13_412_35_begin:
+        %tmp.120 = lgetv %month;
+        symbol [ month %tmp.120 412 13 18 ];
+        %tmp.121 = 10;
+        %tmp.122 = eq %tmp.120 %tmp.121;
+        bf %tmp.122 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_12_413_37_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_28_412_35_true:
+        %tmp.123 = lgetv %day;
+        symbol [ day %tmp.123 412 28 31 ];
+        %tmp.124 = 23;
+        %tmp.125 = gte %tmp.123 %tmp.124;
+        push %tmp.125;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_28_412_35_end:
+        %tmp.126 = phi [%tmp.122 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_13_412_35_begin] [%tmp.125 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_28_412_35_true] [%tmp.126 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_28_412_35_end];
+        bt %tmp.126 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_12_413_37_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_13_413_35_begin:
+        %tmp.127 = lgetv %month;
+        symbol [ month %tmp.127 413 13 18 ];
+        %tmp.128 = 11;
+        %tmp.129 = eq %tmp.127 %tmp.128;
+        bf %tmp.129 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_28_413_35_true:
+        %tmp.130 = lgetv %day;
+        symbol [ day %tmp.130 413 28 31 ];
+        %tmp.131 = 21;
+        %tmp.132 = lte %tmp.130 %tmp.131;
+        push %tmp.132;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_28_413_35_end:
+        %tmp.133 = phi [%tmp.129 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_13_413_35_begin] [%tmp.132 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_28_413_35_true] [%tmp.133 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_28_413_35_end];
+        push %tmp.133;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_12_413_37_end:
+        %tmp.134 = phi [%tmp.126 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_12_413_37_begin] [%tmp.133 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_12_413_37_false] [%tmp.134 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_12_413_37_end];
+        bf %tmp.134 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_40_416_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 415 12 ]
+        symbol [ ZODIAC_SCORPIO %tmp.136 415 19 33 ];
+        %tmp.136 = getv ? :ZODIAC_SCORPIO;
+        ret %tmp.136;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_413_40_416_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_412_8_416_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 418 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_12_419_37_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_13_418_35_begin:
+        %tmp.137 = lgetv %month;
+        symbol [ month %tmp.137 418 13 18 ];
+        %tmp.138 = 11;
+        %tmp.139 = eq %tmp.137 %tmp.138;
+        bf %tmp.139 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_12_419_37_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_28_418_35_true:
+        %tmp.140 = lgetv %day;
+        symbol [ day %tmp.140 418 28 31 ];
+        %tmp.141 = 22;
+        %tmp.142 = gte %tmp.140 %tmp.141;
+        push %tmp.142;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_28_418_35_end:
+        %tmp.143 = phi [%tmp.139 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_13_418_35_begin] [%tmp.142 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_28_418_35_true] [%tmp.143 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_28_418_35_end];
+        bt %tmp.143 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_12_419_37_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_13_419_35_begin:
+        %tmp.144 = lgetv %month;
+        symbol [ month %tmp.144 419 13 18 ];
+        %tmp.145 = 12;
+        %tmp.146 = eq %tmp.144 %tmp.145;
+        bf %tmp.146 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_28_419_35_true:
+        %tmp.147 = lgetv %day;
+        symbol [ day %tmp.147 419 28 31 ];
+        %tmp.148 = 21;
+        %tmp.149 = lte %tmp.147 %tmp.148;
+        push %tmp.149;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_28_419_35_end:
+        %tmp.150 = phi [%tmp.146 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_13_419_35_begin] [%tmp.149 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_28_419_35_true] [%tmp.150 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_28_419_35_end];
+        push %tmp.150;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_12_419_37_end:
+        %tmp.151 = phi [%tmp.143 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_12_419_37_begin] [%tmp.150 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_12_419_37_false] [%tmp.151 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_12_419_37_end];
+        bf %tmp.151 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_40_422_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 421 12 ]
+        symbol [ ZODIAC_SAGITTARIUS %tmp.153 421 19 37 ];
+        %tmp.153 = getv ? :ZODIAC_SAGITTARIUS;
+        ret %tmp.153;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_419_40_422_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_418_8_422_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 424 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_12_425_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_13_424_35_begin:
+        %tmp.154 = lgetv %month;
+        symbol [ month %tmp.154 424 13 18 ];
+        %tmp.155 = 12;
+        %tmp.156 = eq %tmp.154 %tmp.155;
+        bf %tmp.156 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_12_425_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_28_424_35_true:
+        %tmp.157 = lgetv %day;
+        symbol [ day %tmp.157 424 28 31 ];
+        %tmp.158 = 22;
+        %tmp.159 = gte %tmp.157 %tmp.158;
+        push %tmp.159;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_28_424_35_end:
+        %tmp.160 = phi [%tmp.156 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_13_424_35_begin] [%tmp.159 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_28_424_35_true] [%tmp.160 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_28_424_35_end];
+        bt %tmp.160 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_12_425_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_13_425_34_begin:
+        %tmp.161 = lgetv %month;
+        symbol [ month %tmp.161 425 13 18 ];
+        %tmp.162 = 1;
+        %tmp.163 = eq %tmp.161 %tmp.162;
+        bf %tmp.163 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_27_425_34_true:
+        %tmp.164 = lgetv %day;
+        symbol [ day %tmp.164 425 27 30 ];
+        %tmp.165 = 19;
+        %tmp.166 = lte %tmp.164 %tmp.165;
+        push %tmp.166;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_27_425_34_end:
+        %tmp.167 = phi [%tmp.163 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_13_425_34_begin] [%tmp.166 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_27_425_34_true] [%tmp.167 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_27_425_34_end];
+        push %tmp.167;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_12_425_36_end:
+        %tmp.168 = phi [%tmp.160 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_12_425_36_begin] [%tmp.167 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_12_425_36_false] [%tmp.168 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_12_425_36_end];
+        bf %tmp.168 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_39_428_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 427 12 ]
+        symbol [ ZODIAC_CAPRICORN %tmp.170 427 19 35 ];
+        %tmp.170 = getv ? :ZODIAC_CAPRICORN;
+        ret %tmp.170;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_425_39_428_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_424_8_428_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 430 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_12_431_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_13_430_34_begin:
+        %tmp.171 = lgetv %month;
+        symbol [ month %tmp.171 430 13 18 ];
+        %tmp.172 = 1;
+        %tmp.173 = eq %tmp.171 %tmp.172;
+        bf %tmp.173 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_12_431_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_27_430_34_true:
+        %tmp.174 = lgetv %day;
+        symbol [ day %tmp.174 430 27 30 ];
+        %tmp.175 = 20;
+        %tmp.176 = gte %tmp.174 %tmp.175;
+        push %tmp.176;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_27_430_34_end:
+        %tmp.177 = phi [%tmp.173 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_13_430_34_begin] [%tmp.176 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_27_430_34_true] [%tmp.177 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_27_430_34_end];
+        bt %tmp.177 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_12_431_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_13_431_34_begin:
+        %tmp.178 = lgetv %month;
+        symbol [ month %tmp.178 431 13 18 ];
+        %tmp.179 = 2;
+        %tmp.180 = eq %tmp.178 %tmp.179;
+        bf %tmp.180 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_27_431_34_true:
+        %tmp.181 = lgetv %day;
+        symbol [ day %tmp.181 431 27 30 ];
+        %tmp.182 = 18;
+        %tmp.183 = lte %tmp.181 %tmp.182;
+        push %tmp.183;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_27_431_34_end:
+        %tmp.184 = phi [%tmp.180 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_13_431_34_begin] [%tmp.183 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_27_431_34_true] [%tmp.184 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_27_431_34_end];
+        push %tmp.184;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_12_431_36_end:
+        %tmp.185 = phi [%tmp.177 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_12_431_36_begin] [%tmp.184 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_12_431_36_false] [%tmp.185 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_12_431_36_end];
+        bf %tmp.185 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_39_434_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 433 12 ]
+        symbol [ ZODIAC_AQUARIUS %tmp.187 433 19 34 ];
+        %tmp.187 = getv ? :ZODIAC_AQUARIUS;
+        ret %tmp.187;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_431_39_434_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_430_8_434_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 436 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_stmt:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_12_437_36_begin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_13_436_34_begin:
+        %tmp.188 = lgetv %month;
+        symbol [ month %tmp.188 436 13 18 ];
+        %tmp.189 = 2;
+        %tmp.190 = eq %tmp.188 %tmp.189;
+        bf %tmp.190 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_12_437_36_false;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_27_436_34_true:
+        %tmp.191 = lgetv %day;
+        symbol [ day %tmp.191 436 27 30 ];
+        %tmp.192 = 19;
+        %tmp.193 = gte %tmp.191 %tmp.192;
+        push %tmp.193;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_27_436_34_end:
+        %tmp.194 = phi [%tmp.190 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_13_436_34_begin] [%tmp.193 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_27_436_34_true] [%tmp.194 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_27_436_34_end];
+        bt %tmp.194 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_true;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_12_437_36_false:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_13_437_34_begin:
+        %tmp.195 = lgetv %month;
+        symbol [ month %tmp.195 437 13 18 ];
+        %tmp.196 = 3;
+        %tmp.197 = eq %tmp.195 %tmp.196;
+        bf %tmp.197 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_27_437_34_true:
+        %tmp.198 = lgetv %day;
+        symbol [ day %tmp.198 437 27 30 ];
+        %tmp.199 = 20;
+        %tmp.200 = lte %tmp.198 %tmp.199;
+        push %tmp.200;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_27_437_34_end:
+        %tmp.201 = phi [%tmp.197 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_13_437_34_begin] [%tmp.200 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_27_437_34_true] [%tmp.201 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_27_437_34_end];
+        push %tmp.201;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_12_437_36_end:
+        %tmp.202 = phi [%tmp.194 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_12_437_36_begin] [%tmp.201 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_12_437_36_false] [%tmp.202 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_12_437_36_end];
+        bf %tmp.202 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_39_440_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 439 12 ]
+        symbol [ ZODIAC_PISCES %tmp.204 439 19 32 ];
+        %tmp.204 = getv ? :ZODIAC_PISCES;
+        ret %tmp.204;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_437_39_440_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_436_8_440_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 442 8 ]
+        %tmp.205 = null;
+        ret %tmp.205;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_368_45_443_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 453; @symbol_functiondef = [getMoonResource,453,13,28]; ]
+    function getMoonResource() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 459 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_stop" ]
+        %sunEvent.1 = local;
+        symbol [ sunEvent %sunEvent.1 459 12 20 ];
+        %tmp.1 = self;
+        symbol [ getSunEvent %tmp.2 459 23 34 ];
+        %tmp.2 = getv function %tmp.1 :getSunEvent;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %sunEvent.1 %tmp.3;
+        symbol [ sunEvent %sunEvent.1 459 12 20 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 461 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_8_463_8_if_stmt:
+        %tmp.4 = lgetv %sunEvent.1;
+        symbol [ sunEvent %tmp.4 461 12 20 ];
+        symbol [ SUN_EVENT_SUNRISE %tmp.6 461 24 41 ];
+        %tmp.6 = getv ? :SUN_EVENT_SUNRISE;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_8_463_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_8_463_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_43_463_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 462 12 ]
+        symbol [ Rez %tmp.9 462 19 22 ];
+        %tmp.9 = getv ? :Rez;
+        symbol [ Drawables %tmp.10 462 23 32 ];
+        %tmp.10 = getv %tmp.9 :Drawables;
+        symbol [ sunrise %tmp.11 462 33 40 ];
+        %tmp.11 = getv %tmp.10 :sunrise;
+        ret %tmp.11;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_43_463_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_8_463_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_461_8_463_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 465 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_8_467_8_if_stmt:
+        %tmp.12 = lgetv %sunEvent.1;
+        symbol [ sunEvent %tmp.12 465 12 20 ];
+        symbol [ SUN_EVENT_SUNSET %tmp.14 465 24 40 ];
+        %tmp.14 = getv ? :SUN_EVENT_SUNSET;
+        %tmp.15 = eq %tmp.12 %tmp.14;
+        bf %tmp.15 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_8_467_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_8_467_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_42_467_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 466 12 ]
+        symbol [ Rez %tmp.17 466 19 22 ];
+        %tmp.17 = getv ? :Rez;
+        symbol [ Drawables %tmp.18 466 23 32 ];
+        %tmp.18 = getv %tmp.17 :Drawables;
+        symbol [ sunset %tmp.19 466 33 39 ];
+        %tmp.19 = getv %tmp.18 :sunset;
+        ret %tmp.19;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_42_467_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_8_467_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_465_8_467_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 474 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_stop" ]
+        %specialEvent.2 = local;
+        symbol [ specialEvent %specialEvent.2 474 12 24 ];
+        symbol [ SpecialEvents %tmp.21 474 27 40 ];
+        %tmp.21 = getv ? :SpecialEvents;
+        symbol [ getActiveEvent %tmp.22 474 41 55 ];
+        %tmp.22 = getv function %tmp.21 :getActiveEvent;
+        symbol [ SpecialEvents %tmp.24 475 12 25 ];
+        %tmp.24 = getv ? :SpecialEvents;
+        symbol [ getMoonEvents %tmp.25 475 26 39 ];
+        %tmp.25 = getv function %tmp.24 :getMoonEvents;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        %tmp.27 = invoke %tmp.21 %tmp.22(%tmp.26);
+        lputv %specialEvent.2 %tmp.27;
+        symbol [ specialEvent %specialEvent.2 474 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 478 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_8_480_8_if_stmt:
+        %tmp.28 = lgetv %specialEvent.2;
+        symbol [ specialEvent %tmp.28 478 12 24 ];
+        %tmp.29 = null;
+        %tmp.30 = ne %tmp.28 %tmp.29;
+        bf %tmp.30 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_8_480_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_8_480_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_34_480_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 479 12 ]
+        %tmp.31 = lgetv %specialEvent.2;
+        symbol [ specialEvent %tmp.31 479 19 31 ];
+        %tmp.32 = as %tmp.31 { (!Null) };
+        %tmp.34 = const :resource;
+        symbol [ resource %tmp.34 479 33 41 const ];
+        %tmp.35 = agetv %tmp.32 %tmp.34;
+        ret %tmp.35;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_34_480_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_8_480_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_478_8_480_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 491 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_stop" ]
+        %nightState.3 = local;
+        symbol [ nightState %nightState.3 491 12 22 ];
+        %tmp.36 = self;
+        symbol [ isNight %tmp.37 491 25 32 ];
+        %tmp.37 = getv function %tmp.36 :isNight;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        lputv %nightState.3 %tmp.38;
+        symbol [ nightState %nightState.3 491 12 22 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 493 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_8_495_8_if_stmt:
+        %tmp.39 = lgetv %nightState.3;
+        symbol [ nightState %tmp.39 493 12 22 ];
+        %tmp.40 = true;
+        %tmp.41 = ne %tmp.39 %tmp.40;
+        bf %tmp.41 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_8_495_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_8_495_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_32_495_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 494 12 ]
+        %tmp.42 = null;
+        ret %tmp.42;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_32_495_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_8_495_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_493_8_495_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 497 8 ]
+        symbol [ moonPhase %tmp.44 497 16 25 ];
+        %tmp.44 = getv ? :moonPhase;
+        push %tmp.44;
+        switch %tmp.44 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_switchStmtEnd;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_switchStmtBegin:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 499 12 ]
+        %tmp.45 = dup %tmp.44;
+        symbol [ MOON_NEW %tmp.47 499 17 25 ];
+        %tmp.47 = getv ? :MOON_NEW;
+        %tmp.48 = getv function %tmp.45 :equals;
+        %tmp.49 = invoke %tmp.45 %tmp.48 (%tmp.47);
+        bt %tmp.49 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_499_12_500_44_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 502 12 ]
+        %tmp.50 = dup %tmp.44;
+        symbol [ MOON_WAXING_CRESCENT %tmp.52 502 17 37 ];
+        %tmp.52 = getv ? :MOON_WAXING_CRESCENT;
+        %tmp.53 = getv function %tmp.50 :equals;
+        %tmp.54 = invoke %tmp.50 %tmp.53 (%tmp.52);
+        bt %tmp.54 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_502_12_503_55_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 505 12 ]
+        %tmp.55 = dup %tmp.44;
+        symbol [ MOON_FIRST_QUARTER %tmp.57 505 17 35 ];
+        %tmp.57 = getv ? :MOON_FIRST_QUARTER;
+        %tmp.58 = getv function %tmp.55 :equals;
+        %tmp.59 = invoke %tmp.55 %tmp.58 (%tmp.57);
+        bt %tmp.59 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_505_12_506_53_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 508 12 ]
+        %tmp.60 = dup %tmp.44;
+        symbol [ MOON_WAXING_GIBBOUS %tmp.62 508 17 36 ];
+        %tmp.62 = getv ? :MOON_WAXING_GIBBOUS;
+        %tmp.63 = getv function %tmp.60 :equals;
+        %tmp.64 = invoke %tmp.60 %tmp.63 (%tmp.62);
+        bt %tmp.64 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_508_12_509_54_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 511 12 ]
+        %tmp.65 = dup %tmp.44;
+        symbol [ MOON_FULL %tmp.67 511 17 26 ];
+        %tmp.67 = getv ? :MOON_FULL;
+        %tmp.68 = getv function %tmp.65 :equals;
+        %tmp.69 = invoke %tmp.65 %tmp.68 (%tmp.67);
+        bt %tmp.69 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_511_12_512_45_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 514 12 ]
+        %tmp.70 = dup %tmp.44;
+        symbol [ MOON_WANING_GIBBOUS %tmp.72 514 17 36 ];
+        %tmp.72 = getv ? :MOON_WANING_GIBBOUS;
+        %tmp.73 = getv function %tmp.70 :equals;
+        %tmp.74 = invoke %tmp.70 %tmp.73 (%tmp.72);
+        bt %tmp.74 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_514_12_515_54_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 517 12 ]
+        %tmp.75 = dup %tmp.44;
+        symbol [ MOON_LAST_QUARTER %tmp.77 517 17 34 ];
+        %tmp.77 = getv ? :MOON_LAST_QUARTER;
+        %tmp.78 = getv function %tmp.75 :equals;
+        %tmp.79 = invoke %tmp.75 %tmp.78 (%tmp.77);
+        bt %tmp.79 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_517_12_518_52_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 520 12 ]
+        %tmp.80 = dup %tmp.44;
+        symbol [ MOON_WANING_CRESCENT %tmp.82 520 17 37 ];
+        %tmp.82 = getv ? :MOON_WANING_CRESCENT;
+        %tmp.83 = getv function %tmp.80 :equals;
+        %tmp.84 = invoke %tmp.80 %tmp.83 (%tmp.82);
+        bt %tmp.84 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_520_12_521_55_switchCase;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_switchStmtDefault:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_defaultCodeBegin;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_499_12_500_44_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 500 16 ]
+        symbol [ Rez %tmp.86 500 23 26 ];
+        %tmp.86 = getv ? :Rez;
+        symbol [ Drawables %tmp.87 500 27 36 ];
+        %tmp.87 = getv %tmp.86 :Drawables;
+        symbol [ moonNew %tmp.88 500 37 44 ];
+        %tmp.88 = getv %tmp.87 :moonNew;
+        ret %tmp.88;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_502_12_503_55_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 503 16 ]
+        symbol [ Rez %tmp.90 503 23 26 ];
+        %tmp.90 = getv ? :Rez;
+        symbol [ Drawables %tmp.91 503 27 36 ];
+        %tmp.91 = getv %tmp.90 :Drawables;
+        symbol [ moonWaxingCrescent %tmp.92 503 37 55 ];
+        %tmp.92 = getv %tmp.91 :moonWaxingCrescent;
+        ret %tmp.92;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_505_12_506_53_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 506 16 ]
+        symbol [ Rez %tmp.94 506 23 26 ];
+        %tmp.94 = getv ? :Rez;
+        symbol [ Drawables %tmp.95 506 27 36 ];
+        %tmp.95 = getv %tmp.94 :Drawables;
+        symbol [ moonQuarterFirst %tmp.96 506 37 53 ];
+        %tmp.96 = getv %tmp.95 :moonQuarterFirst;
+        ret %tmp.96;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_508_12_509_54_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 509 16 ]
+        symbol [ Rez %tmp.98 509 23 26 ];
+        %tmp.98 = getv ? :Rez;
+        symbol [ Drawables %tmp.99 509 27 36 ];
+        %tmp.99 = getv %tmp.98 :Drawables;
+        symbol [ moonWaxingGibbous %tmp.100 509 37 54 ];
+        %tmp.100 = getv %tmp.99 :moonWaxingGibbous;
+        ret %tmp.100;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_511_12_512_45_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 512 16 ]
+        symbol [ Rez %tmp.102 512 23 26 ];
+        %tmp.102 = getv ? :Rez;
+        symbol [ Drawables %tmp.103 512 27 36 ];
+        %tmp.103 = getv %tmp.102 :Drawables;
+        symbol [ moonFull %tmp.104 512 37 45 ];
+        %tmp.104 = getv %tmp.103 :moonFull;
+        ret %tmp.104;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_514_12_515_54_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 515 16 ]
+        symbol [ Rez %tmp.106 515 23 26 ];
+        %tmp.106 = getv ? :Rez;
+        symbol [ Drawables %tmp.107 515 27 36 ];
+        %tmp.107 = getv %tmp.106 :Drawables;
+        symbol [ moonWaningGibbous %tmp.108 515 37 54 ];
+        %tmp.108 = getv %tmp.107 :moonWaningGibbous;
+        ret %tmp.108;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_517_12_518_52_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 518 16 ]
+        symbol [ Rez %tmp.110 518 23 26 ];
+        %tmp.110 = getv ? :Rez;
+        symbol [ Drawables %tmp.111 518 27 36 ];
+        %tmp.111 = getv %tmp.110 :Drawables;
+        symbol [ moonQuarterLast %tmp.112 518 37 52 ];
+        %tmp.112 = getv %tmp.111 :moonQuarterLast;
+        ret %tmp.112;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_520_12_521_55_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 521 16 ]
+        symbol [ Rez %tmp.114 521 23 26 ];
+        %tmp.114 = getv ? :Rez;
+        symbol [ Drawables %tmp.115 521 27 36 ];
+        %tmp.115 = getv %tmp.114 :Drawables;
+        symbol [ moonWaningCrescent %tmp.116 521 37 55 ];
+        %tmp.116 = getv %tmp.115 :moonWaningCrescent;
+        ret %tmp.116;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_defaultCodeBegin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_497_8_522_8_switchStmtEnd:
+        pop;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 524 8 ]
+        %tmp.117 = null;
+        ret %tmp.117;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_453_31_525_4_stop:
+    }
+    [ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 535; @symbol_functiondef = [getZodiacResource,535,13,30]; ]
+    function getZodiacResource() {
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_535_33_598_4_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 541 8 ]
+        [ "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_535_33_598_4_start" "C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_535_33_598_4_stop" ]
+        %specialEvent.1 = local;
+        symbol [ specialEvent %specialEvent.1 541 12 24 ];
+        symbol [ SpecialEvents %tmp.2 541 27 40 ];
+        %tmp.2 = getv ? :SpecialEvents;
+        symbol [ getActiveEvent %tmp.3 541 41 55 ];
+        %tmp.3 = getv function %tmp.2 :getActiveEvent;
+        symbol [ SpecialEvents %tmp.5 542 12 25 ];
+        %tmp.5 = getv ? :SpecialEvents;
+        symbol [ getZodiacEvents %tmp.6 542 26 41 ];
+        %tmp.6 = getv function %tmp.5 :getZodiacEvents;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = invoke %tmp.2 %tmp.3(%tmp.7);
+        lputv %specialEvent.1 %tmp.8;
+        symbol [ specialEvent %specialEvent.1 541 12 24 ];
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 545 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_8_547_8_if_stmt:
+        %tmp.9 = lgetv %specialEvent.1;
+        symbol [ specialEvent %tmp.9 545 12 24 ];
+        %tmp.10 = null;
+        %tmp.11 = ne %tmp.9 %tmp.10;
+        bf %tmp.11 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_8_547_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_8_547_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_34_547_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 546 12 ]
+        %tmp.12 = lgetv %specialEvent.1;
+        symbol [ specialEvent %tmp.12 546 19 31 ];
+        %tmp.13 = as %tmp.12 { (!Null) };
+        %tmp.15 = const :resource;
+        symbol [ resource %tmp.15 546 33 41 const ];
+        %tmp.16 = agetv %tmp.13 %tmp.15;
+        ret %tmp.16;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_34_547_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_8_547_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_545_8_547_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 554 8 ]
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_8_556_8_if_stmt:
+        %tmp.17 = self;
+        symbol [ isZodiacStartDay %tmp.18 554 13 29 ];
+        %tmp.18 = getv function %tmp.17 :isZodiacStartDay;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = not %tmp.19;
+        bf %tmp.20 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_8_556_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_8_556_8_if_true:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_33_556_8_start:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 555 12 ]
+        %tmp.21 = null;
+        ret %tmp.21;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_33_556_8_stop:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_8_556_8_if_end;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_554_8_556_8_if_end:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 558 8 ]
+        symbol [ zodiacSign %tmp.23 558 16 26 ];
+        %tmp.23 = getv ? :zodiacSign;
+        push %tmp.23;
+        switch %tmp.23 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_switchStmtEnd;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_switchStmtBegin:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 560 12 ]
+        %tmp.24 = dup %tmp.23;
+        symbol [ ZODIAC_ARIES %tmp.26 560 17 29 ];
+        %tmp.26 = getv ? :ZODIAC_ARIES;
+        %tmp.27 = getv function %tmp.24 :equals;
+        %tmp.28 = invoke %tmp.24 %tmp.27 (%tmp.26);
+        bt %tmp.28 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_560_12_561_48_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 563 12 ]
+        %tmp.29 = dup %tmp.23;
+        symbol [ ZODIAC_TAURUS %tmp.31 563 17 30 ];
+        %tmp.31 = getv ? :ZODIAC_TAURUS;
+        %tmp.32 = getv function %tmp.29 :equals;
+        %tmp.33 = invoke %tmp.29 %tmp.32 (%tmp.31);
+        bt %tmp.33 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_563_12_564_49_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 566 12 ]
+        %tmp.34 = dup %tmp.23;
+        symbol [ ZODIAC_GEMINI %tmp.36 566 17 30 ];
+        %tmp.36 = getv ? :ZODIAC_GEMINI;
+        %tmp.37 = getv function %tmp.34 :equals;
+        %tmp.38 = invoke %tmp.34 %tmp.37 (%tmp.36);
+        bt %tmp.38 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_566_12_567_49_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 569 12 ]
+        %tmp.39 = dup %tmp.23;
+        symbol [ ZODIAC_CANCER %tmp.41 569 17 30 ];
+        %tmp.41 = getv ? :ZODIAC_CANCER;
+        %tmp.42 = getv function %tmp.39 :equals;
+        %tmp.43 = invoke %tmp.39 %tmp.42 (%tmp.41);
+        bt %tmp.43 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_569_12_570_49_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 572 12 ]
+        %tmp.44 = dup %tmp.23;
+        symbol [ ZODIAC_LEO %tmp.46 572 17 27 ];
+        %tmp.46 = getv ? :ZODIAC_LEO;
+        %tmp.47 = getv function %tmp.44 :equals;
+        %tmp.48 = invoke %tmp.44 %tmp.47 (%tmp.46);
+        bt %tmp.48 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_572_12_573_46_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 575 12 ]
+        %tmp.49 = dup %tmp.23;
+        symbol [ ZODIAC_VIRGO %tmp.51 575 17 29 ];
+        %tmp.51 = getv ? :ZODIAC_VIRGO;
+        %tmp.52 = getv function %tmp.49 :equals;
+        %tmp.53 = invoke %tmp.49 %tmp.52 (%tmp.51);
+        bt %tmp.53 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_575_12_576_48_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 578 12 ]
+        %tmp.54 = dup %tmp.23;
+        symbol [ ZODIAC_LIBRA %tmp.56 578 17 29 ];
+        %tmp.56 = getv ? :ZODIAC_LIBRA;
+        %tmp.57 = getv function %tmp.54 :equals;
+        %tmp.58 = invoke %tmp.54 %tmp.57 (%tmp.56);
+        bt %tmp.58 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_578_12_579_48_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 581 12 ]
+        %tmp.59 = dup %tmp.23;
+        symbol [ ZODIAC_SCORPIO %tmp.61 581 17 31 ];
+        %tmp.61 = getv ? :ZODIAC_SCORPIO;
+        %tmp.62 = getv function %tmp.59 :equals;
+        %tmp.63 = invoke %tmp.59 %tmp.62 (%tmp.61);
+        bt %tmp.63 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_581_12_582_50_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 584 12 ]
+        %tmp.64 = dup %tmp.23;
+        symbol [ ZODIAC_SAGITTARIUS %tmp.66 584 17 35 ];
+        %tmp.66 = getv ? :ZODIAC_SAGITTARIUS;
+        %tmp.67 = getv function %tmp.64 :equals;
+        %tmp.68 = invoke %tmp.64 %tmp.67 (%tmp.66);
+        bt %tmp.68 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_584_12_585_54_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 587 12 ]
+        %tmp.69 = dup %tmp.23;
+        symbol [ ZODIAC_CAPRICORN %tmp.71 587 17 33 ];
+        %tmp.71 = getv ? :ZODIAC_CAPRICORN;
+        %tmp.72 = getv function %tmp.69 :equals;
+        %tmp.73 = invoke %tmp.69 %tmp.72 (%tmp.71);
+        bt %tmp.73 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_587_12_588_52_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 590 12 ]
+        %tmp.74 = dup %tmp.23;
+        symbol [ ZODIAC_AQUARIUS %tmp.76 590 17 32 ];
+        %tmp.76 = getv ? :ZODIAC_AQUARIUS;
+        %tmp.77 = getv function %tmp.74 :equals;
+        %tmp.78 = invoke %tmp.74 %tmp.77 (%tmp.76);
+        bt %tmp.78 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_590_12_591_51_switchCase;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 593 12 ]
+        %tmp.79 = dup %tmp.23;
+        symbol [ ZODIAC_PISCES %tmp.81 593 17 30 ];
+        %tmp.81 = getv ? :ZODIAC_PISCES;
+        %tmp.82 = getv function %tmp.79 :equals;
+        %tmp.83 = invoke %tmp.79 %tmp.82 (%tmp.81);
+        bt %tmp.83 @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_593_12_594_49_switchCase;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_switchStmtDefault:
+        goto @C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_defaultCodeBegin;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_560_12_561_48_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 561 16 ]
+        symbol [ Rez %tmp.85 561 23 26 ];
+        %tmp.85 = getv ? :Rez;
+        symbol [ Drawables %tmp.86 561 27 36 ];
+        %tmp.86 = getv %tmp.85 :Drawables;
+        symbol [ zodiacAries %tmp.87 561 37 48 ];
+        %tmp.87 = getv %tmp.86 :zodiacAries;
+        ret %tmp.87;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_563_12_564_49_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 564 16 ]
+        symbol [ Rez %tmp.89 564 23 26 ];
+        %tmp.89 = getv ? :Rez;
+        symbol [ Drawables %tmp.90 564 27 36 ];
+        %tmp.90 = getv %tmp.89 :Drawables;
+        symbol [ zodiacTaurus %tmp.91 564 37 49 ];
+        %tmp.91 = getv %tmp.90 :zodiacTaurus;
+        ret %tmp.91;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_566_12_567_49_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 567 16 ]
+        symbol [ Rez %tmp.93 567 23 26 ];
+        %tmp.93 = getv ? :Rez;
+        symbol [ Drawables %tmp.94 567 27 36 ];
+        %tmp.94 = getv %tmp.93 :Drawables;
+        symbol [ zodiacGemini %tmp.95 567 37 49 ];
+        %tmp.95 = getv %tmp.94 :zodiacGemini;
+        ret %tmp.95;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_569_12_570_49_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 570 16 ]
+        symbol [ Rez %tmp.97 570 23 26 ];
+        %tmp.97 = getv ? :Rez;
+        symbol [ Drawables %tmp.98 570 27 36 ];
+        %tmp.98 = getv %tmp.97 :Drawables;
+        symbol [ zodiacCancer %tmp.99 570 37 49 ];
+        %tmp.99 = getv %tmp.98 :zodiacCancer;
+        ret %tmp.99;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_572_12_573_46_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 573 16 ]
+        symbol [ Rez %tmp.101 573 23 26 ];
+        %tmp.101 = getv ? :Rez;
+        symbol [ Drawables %tmp.102 573 27 36 ];
+        %tmp.102 = getv %tmp.101 :Drawables;
+        symbol [ zodiacLeo %tmp.103 573 37 46 ];
+        %tmp.103 = getv %tmp.102 :zodiacLeo;
+        ret %tmp.103;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_575_12_576_48_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 576 16 ]
+        symbol [ Rez %tmp.105 576 23 26 ];
+        %tmp.105 = getv ? :Rez;
+        symbol [ Drawables %tmp.106 576 27 36 ];
+        %tmp.106 = getv %tmp.105 :Drawables;
+        symbol [ zodiacVirgo %tmp.107 576 37 48 ];
+        %tmp.107 = getv %tmp.106 :zodiacVirgo;
+        ret %tmp.107;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_578_12_579_48_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 579 16 ]
+        symbol [ Rez %tmp.109 579 23 26 ];
+        %tmp.109 = getv ? :Rez;
+        symbol [ Drawables %tmp.110 579 27 36 ];
+        %tmp.110 = getv %tmp.109 :Drawables;
+        symbol [ zodiacLibra %tmp.111 579 37 48 ];
+        %tmp.111 = getv %tmp.110 :zodiacLibra;
+        ret %tmp.111;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_581_12_582_50_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 582 16 ]
+        symbol [ Rez %tmp.113 582 23 26 ];
+        %tmp.113 = getv ? :Rez;
+        symbol [ Drawables %tmp.114 582 27 36 ];
+        %tmp.114 = getv %tmp.113 :Drawables;
+        symbol [ zodiacScorpio %tmp.115 582 37 50 ];
+        %tmp.115 = getv %tmp.114 :zodiacScorpio;
+        ret %tmp.115;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_584_12_585_54_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 585 16 ]
+        symbol [ Rez %tmp.117 585 23 26 ];
+        %tmp.117 = getv ? :Rez;
+        symbol [ Drawables %tmp.118 585 27 36 ];
+        %tmp.118 = getv %tmp.117 :Drawables;
+        symbol [ zodiacSagittarius %tmp.119 585 37 54 ];
+        %tmp.119 = getv %tmp.118 :zodiacSagittarius;
+        ret %tmp.119;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_587_12_588_52_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 588 16 ]
+        symbol [ Rez %tmp.121 588 23 26 ];
+        %tmp.121 = getv ? :Rez;
+        symbol [ Drawables %tmp.122 588 27 36 ];
+        %tmp.122 = getv %tmp.121 :Drawables;
+        symbol [ zodiacCapricorn %tmp.123 588 37 52 ];
+        %tmp.123 = getv %tmp.122 :zodiacCapricorn;
+        ret %tmp.123;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_590_12_591_51_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 591 16 ]
+        symbol [ Rez %tmp.125 591 23 26 ];
+        %tmp.125 = getv ? :Rez;
+        symbol [ Drawables %tmp.126 591 27 36 ];
+        %tmp.126 = getv %tmp.125 :Drawables;
+        symbol [ zodiacAquarius %tmp.127 591 37 51 ];
+        %tmp.127 = getv %tmp.126 :zodiacAquarius;
+        ret %tmp.127;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_593_12_594_49_switchCase:
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 594 16 ]
+        symbol [ Rez %tmp.129 594 23 26 ];
+        %tmp.129 = getv ? :Rez;
+        symbol [ Drawables %tmp.130 594 27 36 ];
+        %tmp.130 = getv %tmp.129 :Drawables;
+        symbol [ zodiacPisces %tmp.131 594 37 49 ];
+        %tmp.131 = getv %tmp.130 :zodiacPisces;
+        ret %tmp.131;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_defaultCodeBegin:
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_558_8_595_8_switchStmtEnd:
+        pop;
+[ "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc" 597 8 ]
+        %tmp.132 = null;
+        ret %tmp.132;
+C__Users_danie_Documents_GitHub_garmin_osrs_source_Astrology_mc_535_33_598_4_stop:
+    }
+}
+[ @file = "C:\Users\danie\Documents\GitHub\garmin-osrs\source\Astrology.mc"; @line = 14; ]
+<init> {
+}
