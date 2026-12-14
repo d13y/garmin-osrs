@@ -231,7 +231,7 @@ Potential future improvements include:
 
 ### A. Code
 
-Developed by **[RSN: d13y]**, with teachings and code refactoring from ChatGPT.
+Developed by **[RSN: d13y]**, with teachings and code refactoring from AI.
 
 ### B. RuneScape / OSRS
 
